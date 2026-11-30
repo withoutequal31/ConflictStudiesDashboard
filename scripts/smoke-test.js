@@ -91,11 +91,11 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   check("watches: definitions carry the two watch kinds (label, title, feed title) and the four outcome types (succeeded, failed, superseded, contested) only", ["shadow-war", "operation"].every(k => { const d = wl.definitions.watches.kinds[k]; return d && d.label && d.title && d.feedTitle; }) && Object.keys(wl.definitions.watches.kinds).length === 2 &&
     Object.keys(wl.definitions.watches.types).join() === "succeeded,failed,superseded,contested" && !("infoOps" in wl.definitions));
   check("watches: each watch records tactical lessons on both sides of the ledger (at least one succeeded and one failed or superseded finding)", wl.items.every(i => (i.watches || []).every(w => w.findings.some(f => f.type === "succeeded") && w.findings.some(f => f.type === "failed" || f.type === "superseded"))));
-  check("watches: Russia–Ukraine carries the shadow-war watch only (the Operation Vivaldi watch was closed after the operation ended); Taiwan Strait carries none; no legacy infoOps blocks", (() => {
-    const ru = wl.items.find(i => i.id === "RU_UA"), tw = wl.items.find(i => i.id === "TW");
+  check("watches: Russia–Europe tensions carries the shadow-war watch (moved from Russia–Ukraine on 30 Nov 2026; the Operation Vivaldi watch was closed after the operation ended); Russia–Ukraine carries none; Taiwan Strait carries none; no legacy infoOps blocks", (() => {
+    const ru = wl.items.find(i => i.id === "RU_EU"), tw = wl.items.find(i => i.id === "TW");
     const sw = (ru.watches || []).find(w => w.id === "shadow-war");
     return !!sw && sw.kind === "shadow-war" && sw.label && sw.title && sw.feedTitle && /succeeding|failing|superseded/.test(sw.question) &&
-      !(ru.watches || []).some(w => w.id === "vivaldi") && !(tw.watches || []).length && wl.items.every(i => !("infoOps" in i));
+      !(ru.watches || []).some(w => w.id === "vivaldi") && !(wl.items.find(i => i.id === "RU_UA").watches || []).length && !(tw.watches || []).length && wl.items.every(i => !("infoOps" in i));
   })());
   check("every item carries a current-status summary with 2+ article links", wl.items.every(i => i.status && i.status.summary.length > 80 && i.status.sources.length >= 2 && i.status.sources.every(s => /^https?:/.test(s.url))));
   check("watchlist meta carries review dates + cadence", !!(wl.meta && wl.meta.reviewDate && wl.meta.previousReviewDate && wl.meta.cadenceDays));
@@ -122,12 +122,12 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
     Array.isArray(i.changes) && Array.isArray(i.next) && i.next.every(n => wl.definitions.indicatorTypes.includes(n.type) && n.text) &&
     i.ignore && typeof i.ignore.flag === "boolean" && Array.isArray(i.history) && i.history.length >= 1);
   check("every watchlist item has state, geo, 5 dims, snapshots, changes, typed indicators, ignore verdict, history", wlOk);
-  check("Tier 1 = Russia-Ukraine / Israel-Palestine / US-Israel-Iran / Israel-Lebanon / Thailand-Cambodia",
-    wl.items.filter(i => i.tier === 1).map(i => i.id).sort().join(",") === "IL_GZ,IL_LB,IL_US_IR,RU_UA,TH_KH");
-  check("Tier 2 = US-Venezuela / South China Sea / Taiwan Strait / China-Japan",
-    wl.items.filter(i => i.tier === 2).map(i => i.id).sort().join(",") === "CN_JP,SCS,TW,US_VE");
-  check("Tier 3 = India-Pakistan / Myanmar / other Middle East spillover",
-    wl.items.filter(i => i.tier === 3).map(i => i.id).sort().join(",") === "IN_PK,ME_SPILL,MM");
+  check("Tier 1 = Russia-Ukraine / Israel-Palestine / US-Israel-Iran / Israel-Lebanon / Thailand-Cambodia / Russia-Europe",
+    wl.items.filter(i => i.tier === 1).map(i => i.id).sort().join(",") === "IL_GZ,IL_LB,IL_US_IR,RU_EU,RU_UA,TH_KH");
+  check("Tier 2 = US-Venezuela / South China Sea / Taiwan Strait / China-Japan / Korean Peninsula",
+    wl.items.filter(i => i.tier === 2).map(i => i.id).sort().join(",") === "CN_JP,KR,SCS,TW,US_VE");
+  check("Tier 3 = India-Pakistan / Myanmar / other Middle East spillover / Sudan",
+    wl.items.filter(i => i.tier === 3).map(i => i.id).sort().join(",") === "IN_PK,ME_SPILL,MM,SD");
   check("no item is linked to a weekly-brief theatre", wl.items.every(i => !i.briefTheatre));
   const world = JSON.parse(worldRaw);
   check("base map asset: >150 countries with rings; watchlist country ids resolve",
@@ -326,12 +326,12 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   {
     const nWatches = wl.items.reduce((n, i) => n + (i.watches || []).filter(w => w.enabled).length, 0);
     check("watches: one badge per enabled watch, none on the Taiwan row", reg.querySelectorAll(".wl-io-badge").length === nWatches && !reg.querySelector(`tr[data-wl-row="TW"] .wl-io-badge`));
-    const ru = wl.items.find(i => i.id === "RU_UA");
-    const ruRow = reg.querySelector(`tr[data-wl-row="RU_UA"]`);
-    check("watches: the Russia–Ukraine row shows both watch badges with their labels", !!ruRow && [...ruRow.querySelectorAll(".wl-io-badge")].map(b => b.textContent.trim()).join("|") === ru.watches.map(w => w.label).join("|"));
-    if (!doc.querySelector(`tr[data-wl-detail="RU_UA"]`)) { reg.querySelector(`[data-wl-toggle="RU_UA"]`).click(); await sleep(40); }
-    const ruCards = [...doc.querySelectorAll(`tr[data-wl-detail="RU_UA"] .wl-io`)];
-    check("watches: the expanded Russia–Ukraine row shows one card per watch (title, question, findings grouped by outcome with tactic names and counts, assessment, feed heading)", ruCards.length === ru.watches.length && ru.watches.every((w, k) => {
+    const ru = wl.items.find(i => i.id === "RU_EU");
+    const ruRow = reg.querySelector(`tr[data-wl-row="RU_EU"]`);
+    check("watches: the Russia–Europe row shows both watch badges with their labels", !!ruRow && [...ruRow.querySelectorAll(".wl-io-badge")].map(b => b.textContent.trim()).join("|") === ru.watches.map(w => w.label).join("|"));
+    if (!doc.querySelector(`tr[data-wl-detail="RU_EU"]`)) { reg.querySelector(`[data-wl-toggle="RU_EU"]`).click(); await sleep(40); }
+    const ruCards = [...doc.querySelectorAll(`tr[data-wl-detail="RU_EU"] .wl-io`)];
+    check("watches: the expanded Russia–Europe row shows one card per watch (title, question, findings grouped by outcome with tactic names and counts, assessment, feed heading)", ruCards.length === ru.watches.length && ru.watches.every((w, k) => {
       const c = ruCards[k];
       return c.dataset.wlWatch === w.id && c.textContent.includes(w.title) && c.textContent.includes(w.question) && c.textContent.includes(w.feedTitle) &&
         c.querySelectorAll(".wl-io-list li").length === w.findings.length && c.querySelectorAll(".wl-io-tactic").length === w.findings.length && /Tactical lessons/.test(c.textContent) &&
@@ -342,7 +342,7 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
     if (!doc.querySelector(`tr[data-wl-detail="TW"]`)) { reg.querySelector(`[data-wl-toggle="TW"]`).click(); await sleep(40); }
     check("watches: the expanded Taiwan row has no watch card", !!doc.querySelector(`tr[data-wl-detail="TW"]`) && !doc.querySelector(`tr[data-wl-detail="TW"] .wl-io`));
     reg.querySelector(`[data-wl-toggle="TW"]`).click(); await sleep(40);
-    reg.querySelector(`[data-wl-toggle="RU_UA"]`).click(); await sleep(40);
+    reg.querySelector(`[data-wl-toggle="RU_EU"]`).click(); await sleep(40);
   }
   check("detail: without a live feed the reporting block explains the daily sync", /Latest open-source reporting/.test(det.textContent) && /No live feed loaded/.test(det.textContent));
   check("register: Coverage column present, empty without a feed", [...reg.querySelectorAll("thead th")].some(th => /Coverage/.test(th.textContent)) && reg.querySelectorAll("td.wl-feed-cell .wl-spark").length === 0);
@@ -779,7 +779,7 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
     check("feed screen: JSON wrapped in prose is still parsed", r5.screened && r5.kept.length === 1 && r5.kept[0].url === "u3");
     const seen = [];
     const ioJudge = Object.assign(async (system, user) => { seen.push({ system, user }); return JSON.stringify({ keep: [0] }); }, { label: "io" });
-    const ruw = wl.items.find(i => i.id === "RU_UA"); const sw = ruw.watches.find(w => w.id === "shadow-war");
+    const ruw = wl.items.find(i => i.id === "RU_EU"); const sw = ruw.watches.find(w => w.id === "shadow-war");
     // an operation watch (none open now) for the per-kind prompt checks
     const vv = { id: "op-test", kind: "operation", title: "Test operation watch", since: "2026-09-15", trigger: "test trigger", question: "Which tactics are working in the Lyman sector operation?", feed: { query: "Lyman", terms: ["lyman"], require: [["ukrain", "russia", "offensive", "forces", "army"]], exclude: ["concert"] } };
     check("watches feed: itemWatches lists the enabled watches with a feed; Taiwan has none", feed.itemWatches(ruw).map(w => w.id).join() === ruw.watches.map(w => w.id).join() && feed.itemWatches(wl.items.find(i => i.id === "TW")).length === 0);
@@ -865,9 +865,9 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
     return !!det2 && /Latest open-source reporting/.test(det2.textContent) && !!det2.querySelector(".wl-art-list a[href='https://example.org/feed/" + liveProbe.id + "']") && /FEED-HEADLINE/.test(det2.textContent) && det2.querySelector(".wl-art-list li a").textContent === "FEED-HEADLINE " + liveProbe.id;
   })());
   check("feed: each watch card lists its own live sub-feed headlines", await (async () => {
-    const ru = wl.items.find(i => i.id === "RU_UA");
-    if (!d2.querySelector(`#view-watchlist tr[data-wl-detail="RU_UA"]`)) { d2.querySelector(`#view-watchlist [data-wl-toggle="RU_UA"]`).click(); await sleep(40); }
-    const cards = [...d2.querySelectorAll(`#view-watchlist tr[data-wl-detail="RU_UA"] .wl-io`)];
+    const ru = wl.items.find(i => i.id === "RU_EU");
+    if (!d2.querySelector(`#view-watchlist tr[data-wl-detail="RU_EU"]`)) { d2.querySelector(`#view-watchlist [data-wl-toggle="RU_EU"]`).click(); await sleep(40); }
+    const cards = [...d2.querySelectorAll(`#view-watchlist tr[data-wl-detail="RU_EU"] .wl-io`)];
     return cards.length === ru.watches.length && ru.watches.every((w, k) => { const links = [...cards[k].querySelectorAll(".wl-art-list a")]; return links.length === 1 && links[0].textContent === "WATCH-HEADLINE " + w.id && /● LIVE/.test(cards[k].textContent); });
   })());
   check("feed: every status cell opens with the newest of the stored relevant headlines (not the first in relevance order); no 'Latest' line", (() => {

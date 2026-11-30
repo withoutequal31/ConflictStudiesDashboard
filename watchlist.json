@@ -606,226 +606,6 @@
             "text": "watch whether dispersed support preserves operational tempo under repeated targeting."
           }
         }
-      ],
-      "watches": [
-        {
-          "id": "shadow-war",
-          "enabled": true,
-          "kind": "shadow-war",
-          "label": "Shadow-war watch",
-          "title": "Russia–Europe shadow-war watch: tactics and countermeasures",
-          "feedTitle": "Latest shadow-war reporting",
-          "since": "2026-09-23",
-          "trigger": "Russian helicopter and drone incursions into Poland, Romania and Moldova, 23–24 Sep 2026",
-          "question": "Which Russian tactics below the threshold of open war against Europe (drone and aircraft incursions, sabotage and arson through recruited proxies, undersea cable and pipeline damage, shadow-fleet operations, GPS jamming, cyber attacks with real-world effect) are succeeding, which are failing or being countered, and which have been superseded; and how are European and NATO countermeasures (air policing and counter-drone defence, rules of engagement, maritime interdiction, arrests and expulsions) adapting?",
-          "feed": {
-            "query": "(Russia OR Russian OR Kremlin OR GRU) (sabotage OR \"hybrid attack\" OR \"shadow fleet\" OR \"drone incursion\" OR \"airspace violation\" OR \"undersea cable\" OR arson OR \"GPS jamming\" OR cyberattack OR \"shot down\" OR intercepted OR \"counter-drone\" OR \"drone wall\" OR \"Eastern Sentry\" OR tanker OR espionage) (Europe OR European OR NATO OR Poland OR Germany OR Baltic OR Romania OR Finland OR Britain OR France OR Denmark OR Moldova OR Estonia OR Latvia OR Lithuania)",
-            "rssQueries": [
-              "Russia sabotage Europe",
-              "Russian drone incursion airspace NATO",
-              "\"shadow fleet\" tanker",
-              "Russia hybrid attack",
-              "undersea cable damage Baltic",
-              "GPS jamming Russia",
-              "Russian spy arrested Europe",
-              "Russia cyberattack Europe"
-            ],
-            "terms": [
-              "russia",
-              "russian",
-              "kremlin",
-              "gru",
-              "moscow"
-            ],
-            "require": [
-              [
-                "russia",
-                "russian",
-                "kremlin",
-                "gru",
-                "moscow",
-                "putin"
-              ],
-              [
-                "sabotage",
-                "hybrid",
-                "shadow war",
-                "shadow fleet",
-                "drone",
-                "airspace",
-                "incursion",
-                "violat",
-                "cable",
-                "pipeline",
-                "arson",
-                "explosion",
-                "cyber",
-                "hack",
-                "jamming",
-                "gps",
-                "spoof",
-                "spy",
-                "spies",
-                "espionage",
-                "assassinat",
-                "article 4",
-                "expel",
-                "expulsion",
-                "arrest",
-                "detain",
-                "sanction",
-                "shot down",
-                "shoot down",
-                "intercept",
-                "scrambl",
-                "air defen",
-                "counter-drone",
-                "drone wall",
-                "eastern sentry",
-                "tanker"
-              ]
-            ],
-            "exclude": [
-              "stock",
-              "shares",
-              "ballet",
-              "football",
-              "tennis",
-              "olympic",
-              "brent fell",
-              "propaganda drone aimed at kyiv",
-              "tanker giant for"
-            ]
-          },
-          "findings": [
-            {
-              "date": "2026-11-26",
-              "actor": "European governments (arrests, expulsions, consulate closures)",
-              "tactic": "Arrests and expulsions as sabotage deterrent",
-              "type": "contested",
-              "text": "An IISS report released on 26 Nov 2026 finds explosive and arson attacks roughly doubled over the past year, with Germany and Poland accounting for more than half of incidents from Oct 2025 to Sep 2026, and recruited proxies moving to timed improvised explosive devices. It concludes there is no clear evidence that arrests, expulsions of intelligence officers and consulate closures have made sabotage less attractive to the Kremlin, and that disrupting one proxy network may not stop competing ones; this is the think tank's assessment, not a measured result.",
-              "url": "https://www.cp24.com/news/world/2026/11/26/alleged-russia-directed-sabotage-in-europe-risks-mass-casualty-event-think-tank-warns/"
-            },
-            {
-              "date": "2026-11-25",
-              "actor": "Russian intelligence services",
-              "tactic": "Local proxies replacing state officers",
-              "type": "superseded",
-              "text": "Dragonfly data reported on 25 Nov 2026 count 194 suspected Russia-linked sabotage incidents in the first eight months of 2026, up 62% year on year, with half of incidents from June to September aimed at military or defence-industrial sites. Russian state officers carried out 64% of incidents before 2022 but fewer than one in ten since 2024: after mass expulsions of intelligence officers, direct state action has been superseded by locally recruited proxies, often criminals or people hired online, which obscures attribution (one firm's count).",
-              "url": "https://www.newsweek.com/russian-sabotage-cyber-attacks-have-hit-all-time-high-12766536"
-            },
-            {
-              "date": "2026-11-25",
-              "actor": "Russian navy (suspected escort warship)",
-              "tactic": "Ship-borne GPS jamming over the North Sea",
-              "type": "contested",
-              "text": "Reported on 25 Nov 2026: aviation intelligence group Hexbird traced GPS interference on 9 Nov, lasting about 20 minutes and affecting an estimated 140 flights including British Airways, Ryanair and easyJet services, to a point about 190 miles off England where a Russian warship was escorting three cargo ships. Hexbird neither confirmed nor ruled out the convoy as the source, NATS received no pilot reports and the flights saw no operational impact, while the UK government declined to comment; the attribution remains a claim.",
-              "url": "https://hromadske.ua/en/europa/274961-russian-warship-suspected-of-jamming-gps-signals-of-140-flights-near-uk"
-            },
-            {
-              "date": "2026-11-24",
-              "actor": "Russian forces (jet-powered reconnaissance drone)",
-              "tactic": "Drone incursion into eastern Poland",
-              "type": "succeeded",
-              "text": "Late on 23 Nov 2026 a Russian drone, reported by PAP to be a jet-powered reconnaissance type, briefly entered Polish airspace during a night attack on western Ukraine. Radar tracked it throughout and commanders cleared a shoot-down, but held fire when it turned east, citing risk to civilians from debris, so the incursion again went unintercepted; Poland is now preparing a no-fly zone along its eastern border, which a deputy minister hopes takes effect in late December or early January.",
-              "url": "https://www.upi.com/Top_News/World-News/2026/11/24/poland-Russian-drone-airspace-violation/6081795573623/"
-            },
-            {
-              "date": "2026-11-23",
-              "actor": "Polish government and NATO",
-              "tactic": "Intercepting Russian missiles over Ukraine; AWACS reinforcement",
-              "type": "contested",
-              "text": "On 23 Nov 2026 Poland asked allies in Brussels to consider shooting down Russian missiles over Ukraine when they head for NATO territory, which Sikorski called self-defence, but Deputy Defence Minister Tomczyk said NATO is 'in no way favorable' and Romania reportedly balked. The same day NATO authorised a forward AWACS deployment to Poland while not answering the request for allied F-35s, so the forward-defence idea is stalled and the added surveillance is untested.",
-              "url": "https://euromaidanpress.com/2026/11/26/polands-top-diplomat-calls-russian-missiles-near-its-border-a-direct-threat-nato-is-cool-on-shooting-them-over-ukraine/"
-            },
-            {
-              "date": "2026-11-21",
-              "actor": "Unidentified drones (Finnish military says likely Ukraine)",
-              "tactic": "Drone strike on Russian military cargo ship",
-              "type": "succeeded",
-              "text": "On the morning of 21 Nov 2026 drones struck the Sparta II, operated by Russian defence-ministry contractor Oboronlogistika and bound for Kaliningrad, west of Suursaari; it burned and drifted into Finnish waters near Loviisa, the crew was evacuated and Finland warned it could sink and imposed air and sea restrictions. Ukraine has not claimed it, though a Finnish military spokesman said Ukraine was likely responsible; a Russian helicopter allegedly entered Finnish airspace up to 4.1 km during the response, which Finland is investigating.",
-              "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
-            },
-            {
-              "date": "2026-11-20",
-              "actor": "Polish and allied air policing",
-              "tactic": "Intercepting cruise missiles crossing Poland",
-              "type": "failed",
-              "text": "On the night of 19-20 Nov 2026 Russian Kh-101 cruise missiles and a suspected drone crossed into south-eastern Poland during a mass strike on Ukraine and came down in rural areas without casualties; neither Polish nor allied forces shot any down, and a Swedish Gripen pilot cleared by NATO held fire because thick cloud hid the missile. Poland summoned the Russian ambassador and asked for AWACS and F-35 reinforcement, conceding that the existing air-policing posture did not stop the overflight.",
-              "url": "https://www.stripes.com/theaters/europe/2026-11-24/nato-authorizes-awacs-deployment-poland-23564156.html"
-            },
-            {
-              "date": "2026-11-18",
-              "actor": "Polish government, police, Border Guard and army",
-              "tactic": "Public threat disclosure and border surge",
-              "type": "succeeded",
-              "text": "Rzeczpospolita reported on 18 Nov 2026, citing government and intelligence sources, that the plot Poland's 2-15 Nov Kaliningrad-border operation was guarding against was never executed; special services coordinator Siemoniak would not confirm a false flag but said the deployment answered a real threat. ISW assesses that Tusk's public warnings and the surge of police, counter-terrorism and army units likely deterred or disrupted the operation, an assessment rather than proof of deterrence.",
-              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026"
-            },
-            {
-              "date": "2026-11-17",
-              "actor": "Russian forces (Geran-2 strike drones)",
-              "tactic": "Drone overflights of Moldova during Ukraine strikes",
-              "type": "succeeded",
-              "text": "On the evening of 17 Nov 2026 seven drones violated Moldovan airspace, one flying over Chisinau according to President Sandu; the defence ministry said five crashed near villages, a sixth possibly in Ocnita and a seventh vanished from radar near Leova heading for Romania, and civilian flights were briefly suspended. No drone was reported shot down, so the incursion again achieved disruption without interception; Russia denies its drones enter Moldova.",
-              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-17-2026"
-            },
-            {
-              "date": "2026-11-15",
-              "actor": "Estonian government (KAPO, police, prosecutors)",
-              "tactic": "Arresting contract saboteurs and closing border",
-              "type": "succeeded",
-              "text": "Estonia's chief prosecutor said on 15 Nov 2026 that eight Latvian residents had been detained over the Threod Systems attack, which Prime Minister Michal attributed to Russian intelligence, and Tallinn announced it will close its border crossings with Russia from 1 Dec. The swift arrests contained the attack; whether closing the crossings stops recruitment of disposable proxies from third countries is untested.",
-              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-15-2026"
-            },
-            {
-              "date": "2026-11-14",
-              "actor": "Unidentified drones (possibly Russian)",
-              "tactic": "Drone strikes on merchant ships off Sulina",
-              "type": "succeeded",
-              "text": "Late on 13 Nov 2026 drones hit the cargo ship Larissa 1 and late on 14 Nov the tankers Evia Petrol V and Ali Najafov and the bulk carrier Marsol near Romania's Sulina canal, two of them inside Romanian territorial waters; fires were put out and no one was hurt, Reuters reported. ISW calls Evia Petrol V the first NATO-flagged vessel struck; the strikes landed despite two fighter scrambles, while the drones' origin is unconfirmed and Russia denies targeting Ukraine's neighbours.",
-              "url": "https://www.timeslive.co.za/news/world/2026-11-15-three-more-merchant-ships-struck-by-drones-in-black-sea/"
-            },
-            {
-              "date": "2026-11-14",
-              "actor": "Russian intelligence (per Estonian PM); eight Latvian-resident proxies",
-              "tactic": "Explosive arson attack on drone maker",
-              "type": "failed",
-              "text": "In the early hours of 14 Nov 2026 an attempt to cause an explosion and fire hit Threod Systems, a drone maker near Tallinn, following the August arson at Milrem Robotics. PM Michal said heightened security and a swift police reaction averted extensive damage and the attackers were detained; the GRU attribution rests on Estonian officials, who have not shown their evidence.",
-              "url": "https://www.euronews.com/2026/11/15/estonian-drone-maker-targeted-by-gru-ordered-sabotage-attempt-pm-says"
-            }
-          ],
-          "assessment": {
-            "date": "2026-11-27",
-            "text": "From 13 to 27 Nov cheap stand-off tools kept working while Europe's air defences held fire. Kh-101 missiles crossed Poland on 19-20 Nov with nothing shot down (a Gripen pilot held fire in cloud) and a Russian reconnaissance drone left on 23 Nov after commanders cleared but withheld a shot over debris fears, echoing unintercepted drones over Moldova (17 Nov) and off Sulina (13-14 Nov). Defenders are adapting slowly: NATO authorised an AWACS for Poland on 23 Nov and Warsaw plans an eastern no-fly zone, but its call to down missiles over Ukraine met NATO resistance. Close-in sabotage is still often foiled, as at Threod Systems on 14 Nov, yet IISS (26 Nov) finds explosive and arson attacks doubled with no clear deterrent effect from arrests and expulsions, while Dragonfly data show state officers superseded by disposable local proxies. At sea the contest is widening: a suspected warship jammed GPS off England (claim) and drones burned a Russian military cargo ship in the Gulf of Finland on 21 Nov.",
-            "sources": [
-              {
-                "label": "CNN via CP24 · Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns · 26 Nov 2026",
-                "url": "https://www.cp24.com/news/world/2026/11/26/alleged-russia-directed-sabotage-in-europe-risks-mass-casualty-event-think-tank-warns/"
-              },
-              {
-                "label": "Euromaidan Press · Poland's top diplomat calls Russian missiles near its border a direct threat; NATO is cool on shooting them over Ukraine · 26 Nov 2026",
-                "url": "https://euromaidanpress.com/2026/11/26/polands-top-diplomat-calls-russian-missiles-near-its-border-a-direct-threat-nato-is-cool-on-shooting-them-over-ukraine/"
-              },
-              {
-                "label": "Hromadske · Russian warship suspected of jamming GPS signals of 140 flights near UK · 25 Nov 2026",
-                "url": "https://hromadske.ua/en/europa/274961-russian-warship-suspected-of-jamming-gps-signals-of-140-flights-near-uk"
-              },
-              {
-                "label": "Newsweek · Russian sabotage and cyber attacks have hit all-time high · 25 Nov 2026",
-                "url": "https://www.newsweek.com/russian-sabotage-cyber-attacks-have-hit-all-time-high-12766536"
-              },
-              {
-                "label": "Stars and Stripes · NATO to bolster Poland's air defenses with radar aircraft after Russian incursions · 24 Nov 2026",
-                "url": "https://www.stripes.com/theaters/europe/2026-11-24/nato-authorizes-awacs-deployment-poland-23564156.html"
-              },
-              {
-                "label": "Kyiv Independent · Russian military-linked cargo ship could sink after drone strike in Gulf of Finland · 21 Nov 2026",
-                "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
-              }
-            ]
-          }
-        }
       ]
     },
     {
@@ -2574,6 +2354,579 @@
           "watch": {
             "status": "Background monitor",
             "text": "watch for breakdown in diplomatic engagement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "RU_EU",
+      "name": "Russia–Europe tensions",
+      "short": "RUS–EUR",
+      "tier": 1,
+      "state": "Priority",
+      "region": "Northern & Eastern Europe",
+      "geo": {
+        "lat": 56,
+        "lon": 24,
+        "countries": [
+          "233",
+          "428",
+          "440",
+          "616",
+          "246"
+        ],
+        "labelDx": 10,
+        "labelDy": -10,
+        "zones": [
+          {
+            "lat": 54.7,
+            "lon": 21.5,
+            "r": 120,
+            "label": "Kaliningrad / Suwałki"
+          },
+          {
+            "lat": 59.9,
+            "lon": 26.5,
+            "r": 120,
+            "label": "Gulf of Finland"
+          }
+        ]
+      },
+      "dims": {
+        "phase": {
+          "now": "Grey-zone contest at the threshold of war: Russian cruise missiles and a deliberate drone in Polish airspace answered with AWACS and a planned no-fly zone, record Baltic GPS jamming and rising sabotage, and Estonia closing its border, while Moscow presses to roll back NATO's eastern posture in US-brokered talks"
+        },
+        "escalation": {
+          "now": "Moderate"
+        },
+        "tempo": {
+          "now": "Medium"
+        },
+        "adaptation": {
+          "now": "Medium"
+        },
+        "sgExposure": {
+          "now": "Low"
+        }
+      },
+      "snapshots": [
+        {
+          "date": "2026-11-27",
+          "state": "Priority",
+          "phase": "Grey-zone contest at the threshold of war: Russian cruise missiles and a deliberate drone in Polish airspace answered with AWACS and a planned no-fly zone, record Baltic GPS jamming and rising sabotage, and Estonia closing its border, while Moscow presses to roll back NATO's eastern posture in US-brokered talks",
+          "escalation": "Moderate",
+          "tempo": "Medium",
+          "adaptation": "Medium",
+          "sgExposure": "Low"
+        }
+      ],
+      "whyNow": "Three Russian Kh-101 cruise missiles came down in south-east Poland on 20 Nov and a jet-powered drone flew about 20 km into Polish airspace on 23 Nov; Warsaw calls both deliberate and now plans a no-fly zone in which aircraft can be fired on by radar track alone. At the same time Moscow is using US-brokered talks to revive its 2021 demands to limit NATO deployments in the eastern states, so the alliance's response to these incidents is also a test of its posture.",
+      "changes": [
+        "29 Nov: Onet, citing two unnamed Polish ministers, reported that Poland would send forces, more likely special operations units than tanks, to a Baltic state under limited Russian attack without waiting for an Article 5 decision; intelligence it cites judges Russia unable to invade a NATO state but able to stage a localised provocation, and the government has announced nothing (Militarnyi citing Onet, single source).",
+        "27 Nov: A drone briefly crossed into Ludza municipality in eastern Latvia overnight; NATO jets were scrambled and Latvia launched its own interceptor drone, which returned to base, with no shoot-down and no stated origin. On 26 Nov an IISS study found Russia-linked sabotage in Europe up 16% in the year to September 2026, with arson and explosives nearly doubling and more than half of incidents in Poland and Germany (Euronews; IISS via ProtoThema).",
+        "26 Nov: Trump said he had asked Putin, during their talks in China, to 'pull back all military aggression' against territories throughout Europe, after briefing NATO's Mark Rutte at Mar-a-Lago the night before; he did not say what conduct he meant (US News/Reuters; Al Jazeera).",
+        "25 Nov: Deputy Defence Minister Cezary Tomczyk said Poland will set up a no-fly zone a dozen to a few dozen kilometres deep along its eastern border, where aircraft entering from Ukraine at set altitudes and speeds can be fired on once detected on radar, hoped for by late December or early January; Sikorski said shooting down missiles over Ukraine at Kyiv's request would be self-defence but needs NATO agreement (Notes from Poland).",
+        "24 Nov: Poland said a Russian jet-powered drone that entered from Ukraine shortly before midnight on 23 Nov, flying about 20 km in for some nine minutes, was deliberate; fire was authorised but withheld when it turned back. An extraordinary North Atlantic Council met on 23 Nov, SACEUR forward-deployed an AWACS and Poland did not invoke Article 4, while Warsaw again raised permanent US troops with the White House (Notes from Poland; UPI; Fox News; NBC/Reuters).",
+        "21 Nov: Severe GPS interference spread across Stockholm, Gotland, Åland, Helsinki and Tallinn on 21–23 Nov, which Sweden's transport agency called unprecedented in scale and duration, as a Ukrainian drone struck the Russian cargo ship Sparta II in the Gulf of Finland; Sweden named no state, while Denmark's navy chief said suspicion 'most likely' falls on Russia (Ukrainska Pravda citing Yle and Dagens Nyheter)."
+      ],
+      "next": [
+        {
+          "type": "Escalation indicator",
+          "text": "The next Russian mass strike on Ukraine putting missiles or drones into Polish, Romanian, Moldovan or Baltic airspace after 20 and 23 Nov in Poland and 17 Nov in Moldova; a first NATO shoot-down of a Russian missile over Allied territory; or a formal Article 4 request.",
+          "due": null,
+          "ifSeen": "Shoot-down of a Russian missile or aircraft, a strike causing casualties or an Article 4 request → escalate; a new incursion without engagement → flag today; stray drones from Ukraine's strikes on Russia → track only.",
+          "topic": 0
+        },
+        {
+          "type": "Threshold",
+          "text": "Poland's eastern-border no-fly zone allowing fire on radar track alone, targeted for late December or early January, the 'additional assets' SACEUR is examining after the AWACS deployment, and whether NATO revisits intercepting Russian missiles over Ukraine as Sikorski proposed on 25 Nov.",
+          "due": "2026-12-31",
+          "ifSeen": "Zone in force or a first engagement under it → flag today and re-check adaptation; NATO agreeing to intercepts over Ukraine → escalate; regulation delayed → track only.",
+          "topic": 0
+        },
+        {
+          "type": "Deadline",
+          "text": "Estonia closes its Narva, Luhamaa and Koidula road crossings with Russia from 1 Dec after the foiled arson attack on drone maker Threod Systems that it attributes to the GRU; watch Russian retaliation, crowds or incidents at Narva, and any extension to rail crossings.",
+          "due": "2026-12-01",
+          "ifSeen": "Russian countermeasures at the border or security incidents in Narva → flag today; closure proceeds quietly → note for the monthly pattern set on hybrid-pressure responses.",
+          "topic": 1
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "Baltic Sea: another region-wide GPS jamming episode like 21–23 Nov, further Ukrainian drone strikes on Russian ships in the Gulf of Finland after 11 and 21 Nov, Russian naval escorts or action against Allied shipping, or new damage to cables or pipelines.",
+          "due": null,
+          "ifSeen": "Seabed damage, or Russian naval action against an Allied or commercial vessel → flag today; jamming or strike episodes without Allied involvement → note for the monthly pattern set.",
+          "topic": 1
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "A sabotage attack in Europe with explosives or arson that kills people or hits rail lines, defence plants or Ukraine supply routes, the mass-casualty risk the IISS flagged on 26 Nov, with Poland and Germany the main targets.",
+          "due": null,
+          "ifSeen": "Mass-casualty attack attributed to Russian services → escalate; damaging attack on military logistics → flag today; arrests and foiled plots → track only.",
+          "topic": 1
+        },
+        {
+          "type": "Diplomatic decision",
+          "text": "Whether US–Russia talks after Trump's 26 Nov 'pull back' call carry Moscow's revived 2021 demands to limit NATO deployments in states that joined after 1997, and the US answer to Poland's 24 Nov request for permanent American troops.",
+          "due": null,
+          "ifSeen": "Any deal text limiting eastern-flank deployments → flag today and re-check escalation; a permanent US troop commitment to Poland → note for the monthly pattern set on posture; rhetoric only → track only.",
+          "topic": 2
+        },
+        {
+          "type": "Mobilisation sign",
+          "text": "Signs of the 'localised provocation' Polish officials warn of: unannounced Russian or Belarusian concentrations or snap exercises near Narva, Latgale or the Suwałki gap, helicopter or aircraft border crossings from Kaliningrad or Belarus, or Oreshnik activity in Belarus.",
+          "due": null,
+          "ifSeen": "Unannounced force concentration or an armed border incident → escalate; routine exercises or rhetoric → track only.",
+          "topic": 2
+        }
+      ],
+      "ignore": {
+        "flag": false,
+        "reasons": [],
+        "note": "Web-researched entry. The drone incursion is dated 23 Nov (shortly before midnight, Notes from Poland) or 24 Nov (when announced, UPI and Fox); the missile count moved from two missiles and a drone in early reports to three Kh-101s after prosecutors' findings on 22 Nov. The Onet report on Baltic contingency plans and the Bild report (via Al Jazeera, 13 Nov) that Russian negotiators proposed Finland leave NATO are single-source. The IISS figures were read through ProtoThema and headlines from NBC, US News and The Guardian, not the report itself. Feed headlines on Finland summoning Russia's ambassador (23 Nov), Romania asking NATO for help against hybrid attacks (27 Nov), Canada summoning Russia's ambassador and Estonia closing its rail crossings were not verified and are not used. No shadow-fleet boarding in the Baltic was found in the window (EU forces boarded the Midag in the Mediterranean on 13 Nov), and no new EU decision on frozen Russian assets or a new sanctions package was found; the 21st package dates from 23 Jul. Moldova's 17 Nov airspace closure is reported by Ukrainian outlets; later Moldovan incidents on 20 and 28 Nov rest on search snippets. Feed items on a drone crash in Turkey and Ukrainian strikes off Libya are outside this theatre."
+      },
+      "confidence": "Medium",
+      "learningValue": "High",
+      "sources": [
+        {
+          "label": "Militarnyi — Poland ready to send troops to Baltic states if Russia attacks, Onet reports (29 Nov)",
+          "url": "https://militarnyi.com/en/news/poland-ready-to-send-troops-to-baltic-states-if-russia-attacks-onet-reports/"
+        },
+        {
+          "label": "Euronews — NATO jets scrambled after drone briefly enters Latvian airspace (27 Nov)",
+          "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace"
+        },
+        {
+          "label": "ProtoThema — Europe faces growing risk of deadly Russian sabotage, with Poland and Germany at the centre of the warning (27 Nov)",
+          "url": "https://en.protothema.gr/2026/11/27/europe-faces-growing-risk-of-deadly-russian-sabotage-with-poland-and-germany-at-the-centre-of-the-warning/"
+        },
+        {
+          "label": "Al Jazeera — Zelenskyy warns of major Russian attack as Trump urges Putin to 'pull back' (27 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+        },
+        {
+          "label": "Ukrainska Pravda (via Yahoo) — GPS disruptions reported in Estonia, Sweden and Finland when drone attacked Russian vessel (26 Nov)",
+          "url": "https://www.yahoo.com/news/world/articles/gps-disruptions-reported-estonia-sweden-141700151.html"
+        },
+        {
+          "label": "Notes from Poland — Poland plans no-fly zone on eastern border to aid downing of Russian missiles (25 Nov)",
+          "url": "https://notesfrompoland.com/2026/11/25/poland-plans-no-fly-zone-on-eastern-border-to-aid-downing-of-russian-missiles/"
+        },
+        {
+          "label": "Notes from Poland — NATO to send surveillance aircraft to Poland after Russian missile strikes (24 Nov)",
+          "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+        },
+        {
+          "label": "Fox News (via Yahoo) — NATO fighter jet cleared to shoot down Russian missile over Poland as Warsaw pushes for US troops (24 Nov)",
+          "url": "https://www.yahoo.com/news/us/articles/nato-fighter-jet-cleared-shoot-205651324.html"
+        },
+        {
+          "label": "UPI — Russian drone violates Polish airspace days after missile incursions (24 Nov)",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/24/poland-Russian-drone-airspace-violation/6081795573623"
+        },
+        {
+          "label": "NBC News (Reuters) — Poland receives NATO early-warning aircraft after Russian missiles cross border (23 Nov)",
+          "url": "https://www.nbcnews.com/world/russia/poland-nato-early-warning-aircraft-russia-missiles-cross-border-rcna610957"
+        },
+        {
+          "label": "EU Insider — Russian missiles land in Poland as coalition troops train nearby (22 Nov)",
+          "url": "https://www.euinsider.eu/news/russian-kh-101-missiles-poland-bilgoraj-eastern-sentry-2026"
+        },
+        {
+          "label": "Al Jazeera — Estonia to close border crossings with Russia after attack on drone maker (15 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-27",
+          "state": "Priority",
+          "note": "Added to the watchlist at the owner's request (30 Nov 2026); baseline: missiles and drones over Poland, rising hybrid pressure, posture contested in talks."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-11",
+          "text": "A drone entering from Belarus crossed Lithuania, Latvia and Estonia overnight after two failed NATO intercept attempts near Biržai, as all three Baltic states told residents to take shelter and Finland restricted traffic in the eastern Gulf of Finland.",
+          "url": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Putin told US envoys that European troops deployed in Ukraine after a peace deal would be legitimate targets, as Russian negotiators revived Moscow's December 2021 demands to halt NATO enlargement and limit deployments in states that joined after 1997.",
+          "url": "https://www.kyivpost.com/post/89979"
+        },
+        {
+          "date": "2026-11-15",
+          "text": "Estonia said it would close all road crossings with Russia from 1 December after a foiled arson attack on drone maker Threod Systems that it attributes to Russian military intelligence.",
+          "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Three Russian Kh-101 cruise missiles from a mass strike on Ukraine came down in south-east Poland near a Coalition of the Willing exercise after about three minutes in Polish airspace; Swedish Gripens cleared to fire could not identify them in bad weather.",
+          "url": "https://www.euinsider.eu/news/russian-kh-101-missiles-poland-bilgoraj-eastern-sentry-2026"
+        },
+        {
+          "date": "2026-11-21",
+          "text": "A Ukrainian drone struck the Russian cargo ship Sparta II in the Gulf of Finland as severe GPS interference spread over Stockholm, Gotland, Helsinki and Tallinn for three days.",
+          "url": "https://www.yahoo.com/news/world/articles/gps-disruptions-reported-estonia-sweden-141700151.html"
+        },
+        {
+          "date": "2026-11-23",
+          "text": "An extraordinary North Atlantic Council met on the missile strikes and NATO forward-deployed an AWACS to Poland; that night a Russian jet-powered drone flew about 20 km into Poland before turning back.",
+          "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "Poland announced a no-fly zone along its eastern border in which aircraft entering from Ukraine can be fired on once tracked by radar, targeted for late December or early January.",
+          "url": "https://notesfrompoland.com/2026/11/25/poland-plans-no-fly-zone-on-eastern-border-to-aid-downing-of-russian-missiles/"
+        }
+      ],
+      "assessment": {
+        "date": "2026-11-30",
+        "text": [
+          "On air and missile defence of Allied territory versus spillover from strikes on Ukraine, the Rising · Contested status is borne out: three Kh-101s fell in Poland on 20 Nov after Gripens cleared to fire could not identify them in bad weather, and a jet drone flew 20 km in on 23 Nov while fire was withheld over civilian risk. The response is incremental: an AWACS from 23 Nov and, from 25 Nov, a planned no-fly zone with fire on radar track alone. Identification and authority, not missile supply, are the binding limits. On hybrid pressure versus critical infrastructure and societal resilience, the Rising status holds: the IISS reported on 26 Nov that arson and explosives use nearly doubled, mostly in Poland and Germany, and region-wide GPS jamming hit Sweden, Finland and Estonia on 21–23 Nov.",
+          "On forward defence and alliance cohesion versus limited-incursion risk, the Established · Contested status is sharpening. Moscow revived its 2021 demands on NATO deployments on 12 Nov, Trump asked Putin on 26 Nov to 'pull back' in Europe without saying what he meant, and Polish ministers were reported on 29 Nov to plan help for the Baltic states without waiting for Article 5 (single source). Cohesion is being tested through talks as much as through force."
+        ],
+        "sources": [
+          {
+            "label": "Militarnyi · Poland ready to send troops to Baltic states if Russia attacks, Onet reports · 29 Nov 2026",
+            "url": "https://militarnyi.com/en/news/poland-ready-to-send-troops-to-baltic-states-if-russia-attacks-onet-reports/"
+          },
+          {
+            "label": "ProtoThema · Europe faces growing risk of deadly Russian sabotage, with Poland and Germany at the centre · 27 Nov 2026",
+            "url": "https://en.protothema.gr/2026/11/27/europe-faces-growing-risk-of-deadly-russian-sabotage-with-poland-and-germany-at-the-centre-of-the-warning/"
+          },
+          {
+            "label": "Ukrainska Pravda · GPS disruptions reported in Estonia, Sweden and Finland when drone attacked Russian vessel · 26 Nov 2026",
+            "url": "https://www.yahoo.com/news/world/articles/gps-disruptions-reported-estonia-sweden-141700151.html"
+          },
+          {
+            "label": "Notes from Poland · Poland plans no-fly zone on eastern border to aid downing of Russian missiles · 25 Nov 2026",
+            "url": "https://notesfrompoland.com/2026/11/25/poland-plans-no-fly-zone-on-eastern-border-to-aid-downing-of-russian-missiles/"
+          },
+          {
+            "label": "Notes from Poland · NATO to send surveillance aircraft to Poland after Russian missile strikes · 24 Nov 2026",
+            "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+          }
+        ]
+      },
+      "feed": {
+        "query": "(Russia OR Russian OR Kaliningrad OR Belarus) (NATO OR Poland OR Polish OR Baltic OR Lithuania OR Latvia OR Estonia OR Finland OR Moldova) (airspace OR drone OR missile OR sabotage OR \"shadow fleet\" OR jamming OR AWACS OR \"Eastern Sentry\")",
+        "terms": [
+          "airspace",
+          "drone",
+          "missile",
+          "sabotage",
+          "shadow fleet",
+          "jamming",
+          "awacs",
+          "eastern sentry",
+          "nato",
+          "baltic",
+          "kaliningrad"
+        ],
+        "require": [
+          [
+            "russia",
+            "russian",
+            "moscow",
+            "kremlin",
+            "putin",
+            "kaliningrad",
+            "belarus"
+          ],
+          [
+            "nato",
+            "poland",
+            "polish",
+            "warsaw",
+            "baltic",
+            "lithuania",
+            "latvia",
+            "estonia",
+            "finland",
+            "finnish",
+            "moldova",
+            "romania",
+            "sweden",
+            "germany",
+            "europe"
+          ]
+        ],
+        "exclude": [
+          "libya",
+          "crashes in turkey",
+          "football",
+          "hockey",
+          "basketball",
+          "tennis",
+          "eurovision",
+          "chess"
+        ]
+      },
+      "status": {
+        "summary": "Poland said Russian Kh-101 cruise missiles that fell in its south-east on 20 Nov and a jet drone that flew 20 km into its airspace on 23 Nov were deliberate, and NATO answered with an AWACS on 23 Nov while Warsaw announced on 25 Nov a border no-fly zone in which intruders can be fired on by radar track alone. Over the week the pressure widened rather than intensified, with three days of region-wide GPS jamming over the Baltic, an IISS finding that sabotage is becoming more violent, a drone alert over Latvia on 27 Nov and Estonia's border closure due on 1 Dec, while allies held fire, did not invoke Article 4 and left Russia's demands on NATO posture to US–Russia talks.",
+        "sources": [
+          {
+            "label": "Poland plans eastern no-fly zone (Notes from Poland, 25 Nov)",
+            "url": "https://notesfrompoland.com/2026/11/25/poland-plans-no-fly-zone-on-eastern-border-to-aid-downing-of-russian-missiles/"
+          },
+          {
+            "label": "NATO sends AWACS after missile strikes (Notes from Poland, 24 Nov)",
+            "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+          },
+          {
+            "label": "Baltic GPS disruptions (Ukrainska Pravda, 26 Nov)",
+            "url": "https://www.yahoo.com/news/world/articles/gps-disruptions-reported-estonia-sweden-141700151.html"
+          }
+        ]
+      },
+      "topics": [
+        {
+          "topic": "Air and missile defence of Allied territory versus spillover from strikes on Ukraine",
+          "why": "Russian mass strikes put cruise missiles and jet drones over NATO soil for minutes at a time, testing detection, identification, engagement authority and the cost of interception.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Rising · Contested",
+            "text": "monitor incursions, engagement authorisations and intercept outcomes, and changes to rules of engagement, no-fly zones and airborne sensor cover."
+          }
+        },
+        {
+          "topic": "Hybrid pressure versus critical infrastructure and societal resilience",
+          "why": "Sabotage, arson, GPS jamming and seabed threats target the transport, logistics and defence-industrial base that sustains forces, below the threshold that triggers collective defence.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Rising",
+            "text": "track the rate and lethality of sabotage, large-area jamming and Baltic Sea incidents, and whether arrests, border closures and naval patrols change the pattern."
+          }
+        },
+        {
+          "topic": "Forward defence and alliance cohesion versus limited-incursion risk",
+          "why": "Eastern-flank brigades, air policing and national contingency plans must deter a limited land grab or provocation while Moscow tries to negotiate NATO's posture back through US–Russia talks.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Established · Contested",
+            "text": "monitor eastern-flank force posture, US troop decisions, Russian demands on NATO deployments and signs of a localised provocation near Narva, Latgale or Suwałki."
+          }
+        }
+      ],
+      "watches": [
+        {
+          "id": "shadow-war",
+          "enabled": true,
+          "kind": "shadow-war",
+          "label": "Shadow-war watch",
+          "title": "Russia–Europe shadow-war watch: tactics and countermeasures",
+          "feedTitle": "Latest shadow-war reporting",
+          "since": "2026-09-23",
+          "trigger": "Russian helicopter and drone incursions into Poland, Romania and Moldova, 23–24 Sep 2026",
+          "question": "Which Russian tactics below the threshold of open war against Europe (drone and aircraft incursions, sabotage and arson through recruited proxies, undersea cable and pipeline damage, shadow-fleet operations, GPS jamming, cyber attacks with real-world effect) are succeeding, which are failing or being countered, and which have been superseded; and how are European and NATO countermeasures (air policing and counter-drone defence, rules of engagement, maritime interdiction, arrests and expulsions) adapting?",
+          "feed": {
+            "query": "(Russia OR Russian OR Kremlin OR GRU) (sabotage OR \"hybrid attack\" OR \"shadow fleet\" OR \"drone incursion\" OR \"airspace violation\" OR \"undersea cable\" OR arson OR \"GPS jamming\" OR cyberattack OR \"shot down\" OR intercepted OR \"counter-drone\" OR \"drone wall\" OR \"Eastern Sentry\" OR tanker OR espionage) (Europe OR European OR NATO OR Poland OR Germany OR Baltic OR Romania OR Finland OR Britain OR France OR Denmark OR Moldova OR Estonia OR Latvia OR Lithuania)",
+            "rssQueries": [
+              "Russia sabotage Europe",
+              "Russian drone incursion airspace NATO",
+              "\"shadow fleet\" tanker",
+              "Russia hybrid attack",
+              "undersea cable damage Baltic",
+              "GPS jamming Russia",
+              "Russian spy arrested Europe",
+              "Russia cyberattack Europe"
+            ],
+            "terms": [
+              "russia",
+              "russian",
+              "kremlin",
+              "gru",
+              "moscow"
+            ],
+            "require": [
+              [
+                "russia",
+                "russian",
+                "kremlin",
+                "gru",
+                "moscow",
+                "putin"
+              ],
+              [
+                "sabotage",
+                "hybrid",
+                "shadow war",
+                "shadow fleet",
+                "drone",
+                "airspace",
+                "incursion",
+                "violat",
+                "cable",
+                "pipeline",
+                "arson",
+                "explosion",
+                "cyber",
+                "hack",
+                "jamming",
+                "gps",
+                "spoof",
+                "spy",
+                "spies",
+                "espionage",
+                "assassinat",
+                "article 4",
+                "expel",
+                "expulsion",
+                "arrest",
+                "detain",
+                "sanction",
+                "shot down",
+                "shoot down",
+                "intercept",
+                "scrambl",
+                "air defen",
+                "counter-drone",
+                "drone wall",
+                "eastern sentry",
+                "tanker"
+              ]
+            ],
+            "exclude": [
+              "stock",
+              "shares",
+              "ballet",
+              "football",
+              "tennis",
+              "olympic",
+              "brent fell",
+              "propaganda drone aimed at kyiv",
+              "tanker giant for"
+            ]
+          },
+          "findings": [
+            {
+              "date": "2026-11-26",
+              "actor": "European governments (arrests, expulsions, consulate closures)",
+              "tactic": "Arrests and expulsions as sabotage deterrent",
+              "type": "contested",
+              "text": "An IISS report released on 26 Nov 2026 finds explosive and arson attacks roughly doubled over the past year, with Germany and Poland accounting for more than half of incidents from Oct 2025 to Sep 2026, and recruited proxies moving to timed improvised explosive devices. It concludes there is no clear evidence that arrests, expulsions of intelligence officers and consulate closures have made sabotage less attractive to the Kremlin, and that disrupting one proxy network may not stop competing ones; this is the think tank's assessment, not a measured result.",
+              "url": "https://www.cp24.com/news/world/2026/11/26/alleged-russia-directed-sabotage-in-europe-risks-mass-casualty-event-think-tank-warns/"
+            },
+            {
+              "date": "2026-11-25",
+              "actor": "Russian intelligence services",
+              "tactic": "Local proxies replacing state officers",
+              "type": "superseded",
+              "text": "Dragonfly data reported on 25 Nov 2026 count 194 suspected Russia-linked sabotage incidents in the first eight months of 2026, up 62% year on year, with half of incidents from June to September aimed at military or defence-industrial sites. Russian state officers carried out 64% of incidents before 2022 but fewer than one in ten since 2024: after mass expulsions of intelligence officers, direct state action has been superseded by locally recruited proxies, often criminals or people hired online, which obscures attribution (one firm's count).",
+              "url": "https://www.newsweek.com/russian-sabotage-cyber-attacks-have-hit-all-time-high-12766536"
+            },
+            {
+              "date": "2026-11-25",
+              "actor": "Russian navy (suspected escort warship)",
+              "tactic": "Ship-borne GPS jamming over the North Sea",
+              "type": "contested",
+              "text": "Reported on 25 Nov 2026: aviation intelligence group Hexbird traced GPS interference on 9 Nov, lasting about 20 minutes and affecting an estimated 140 flights including British Airways, Ryanair and easyJet services, to a point about 190 miles off England where a Russian warship was escorting three cargo ships. Hexbird neither confirmed nor ruled out the convoy as the source, NATS received no pilot reports and the flights saw no operational impact, while the UK government declined to comment; the attribution remains a claim.",
+              "url": "https://hromadske.ua/en/europa/274961-russian-warship-suspected-of-jamming-gps-signals-of-140-flights-near-uk"
+            },
+            {
+              "date": "2026-11-24",
+              "actor": "Russian forces (jet-powered reconnaissance drone)",
+              "tactic": "Drone incursion into eastern Poland",
+              "type": "succeeded",
+              "text": "Late on 23 Nov 2026 a Russian drone, reported by PAP to be a jet-powered reconnaissance type, briefly entered Polish airspace during a night attack on western Ukraine. Radar tracked it throughout and commanders cleared a shoot-down, but held fire when it turned east, citing risk to civilians from debris, so the incursion again went unintercepted; Poland is now preparing a no-fly zone along its eastern border, which a deputy minister hopes takes effect in late December or early January.",
+              "url": "https://www.upi.com/Top_News/World-News/2026/11/24/poland-Russian-drone-airspace-violation/6081795573623/"
+            },
+            {
+              "date": "2026-11-23",
+              "actor": "Polish government and NATO",
+              "tactic": "Intercepting Russian missiles over Ukraine; AWACS reinforcement",
+              "type": "contested",
+              "text": "On 23 Nov 2026 Poland asked allies in Brussels to consider shooting down Russian missiles over Ukraine when they head for NATO territory, which Sikorski called self-defence, but Deputy Defence Minister Tomczyk said NATO is 'in no way favorable' and Romania reportedly balked. The same day NATO authorised a forward AWACS deployment to Poland while not answering the request for allied F-35s, so the forward-defence idea is stalled and the added surveillance is untested.",
+              "url": "https://euromaidanpress.com/2026/11/26/polands-top-diplomat-calls-russian-missiles-near-its-border-a-direct-threat-nato-is-cool-on-shooting-them-over-ukraine/"
+            },
+            {
+              "date": "2026-11-21",
+              "actor": "Unidentified drones (Finnish military says likely Ukraine)",
+              "tactic": "Drone strike on Russian military cargo ship",
+              "type": "succeeded",
+              "text": "On the morning of 21 Nov 2026 drones struck the Sparta II, operated by Russian defence-ministry contractor Oboronlogistika and bound for Kaliningrad, west of Suursaari; it burned and drifted into Finnish waters near Loviisa, the crew was evacuated and Finland warned it could sink and imposed air and sea restrictions. Ukraine has not claimed it, though a Finnish military spokesman said Ukraine was likely responsible; a Russian helicopter allegedly entered Finnish airspace up to 4.1 km during the response, which Finland is investigating.",
+              "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
+            },
+            {
+              "date": "2026-11-20",
+              "actor": "Polish and allied air policing",
+              "tactic": "Intercepting cruise missiles crossing Poland",
+              "type": "failed",
+              "text": "On the night of 19-20 Nov 2026 Russian Kh-101 cruise missiles and a suspected drone crossed into south-eastern Poland during a mass strike on Ukraine and came down in rural areas without casualties; neither Polish nor allied forces shot any down, and a Swedish Gripen pilot cleared by NATO held fire because thick cloud hid the missile. Poland summoned the Russian ambassador and asked for AWACS and F-35 reinforcement, conceding that the existing air-policing posture did not stop the overflight.",
+              "url": "https://www.stripes.com/theaters/europe/2026-11-24/nato-authorizes-awacs-deployment-poland-23564156.html"
+            },
+            {
+              "date": "2026-11-18",
+              "actor": "Polish government, police, Border Guard and army",
+              "tactic": "Public threat disclosure and border surge",
+              "type": "succeeded",
+              "text": "Rzeczpospolita reported on 18 Nov 2026, citing government and intelligence sources, that the plot Poland's 2-15 Nov Kaliningrad-border operation was guarding against was never executed; special services coordinator Siemoniak would not confirm a false flag but said the deployment answered a real threat. ISW assesses that Tusk's public warnings and the surge of police, counter-terrorism and army units likely deterred or disrupted the operation, an assessment rather than proof of deterrence.",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026"
+            },
+            {
+              "date": "2026-11-17",
+              "actor": "Russian forces (Geran-2 strike drones)",
+              "tactic": "Drone overflights of Moldova during Ukraine strikes",
+              "type": "succeeded",
+              "text": "On the evening of 17 Nov 2026 seven drones violated Moldovan airspace, one flying over Chisinau according to President Sandu; the defence ministry said five crashed near villages, a sixth possibly in Ocnita and a seventh vanished from radar near Leova heading for Romania, and civilian flights were briefly suspended. No drone was reported shot down, so the incursion again achieved disruption without interception; Russia denies its drones enter Moldova.",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-17-2026"
+            },
+            {
+              "date": "2026-11-15",
+              "actor": "Estonian government (KAPO, police, prosecutors)",
+              "tactic": "Arresting contract saboteurs and closing border",
+              "type": "succeeded",
+              "text": "Estonia's chief prosecutor said on 15 Nov 2026 that eight Latvian residents had been detained over the Threod Systems attack, which Prime Minister Michal attributed to Russian intelligence, and Tallinn announced it will close its border crossings with Russia from 1 Dec. The swift arrests contained the attack; whether closing the crossings stops recruitment of disposable proxies from third countries is untested.",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-15-2026"
+            },
+            {
+              "date": "2026-11-14",
+              "actor": "Unidentified drones (possibly Russian)",
+              "tactic": "Drone strikes on merchant ships off Sulina",
+              "type": "succeeded",
+              "text": "Late on 13 Nov 2026 drones hit the cargo ship Larissa 1 and late on 14 Nov the tankers Evia Petrol V and Ali Najafov and the bulk carrier Marsol near Romania's Sulina canal, two of them inside Romanian territorial waters; fires were put out and no one was hurt, Reuters reported. ISW calls Evia Petrol V the first NATO-flagged vessel struck; the strikes landed despite two fighter scrambles, while the drones' origin is unconfirmed and Russia denies targeting Ukraine's neighbours.",
+              "url": "https://www.timeslive.co.za/news/world/2026-11-15-three-more-merchant-ships-struck-by-drones-in-black-sea/"
+            },
+            {
+              "date": "2026-11-14",
+              "actor": "Russian intelligence (per Estonian PM); eight Latvian-resident proxies",
+              "tactic": "Explosive arson attack on drone maker",
+              "type": "failed",
+              "text": "In the early hours of 14 Nov 2026 an attempt to cause an explosion and fire hit Threod Systems, a drone maker near Tallinn, following the August arson at Milrem Robotics. PM Michal said heightened security and a swift police reaction averted extensive damage and the attackers were detained; the GRU attribution rests on Estonian officials, who have not shown their evidence.",
+              "url": "https://www.euronews.com/2026/11/15/estonian-drone-maker-targeted-by-gru-ordered-sabotage-attempt-pm-says"
+            }
+          ],
+          "assessment": {
+            "date": "2026-11-27",
+            "text": "From 13 to 27 Nov cheap stand-off tools kept working while Europe's air defences held fire. Kh-101 missiles crossed Poland on 19-20 Nov with nothing shot down (a Gripen pilot held fire in cloud) and a Russian reconnaissance drone left on 23 Nov after commanders cleared but withheld a shot over debris fears, echoing unintercepted drones over Moldova (17 Nov) and off Sulina (13-14 Nov). Defenders are adapting slowly: NATO authorised an AWACS for Poland on 23 Nov and Warsaw plans an eastern no-fly zone, but its call to down missiles over Ukraine met NATO resistance. Close-in sabotage is still often foiled, as at Threod Systems on 14 Nov, yet IISS (26 Nov) finds explosive and arson attacks doubled with no clear deterrent effect from arrests and expulsions, while Dragonfly data show state officers superseded by disposable local proxies. At sea the contest is widening: a suspected warship jammed GPS off England (claim) and drones burned a Russian military cargo ship in the Gulf of Finland on 21 Nov.",
+            "sources": [
+              {
+                "label": "CNN via CP24 · Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns · 26 Nov 2026",
+                "url": "https://www.cp24.com/news/world/2026/11/26/alleged-russia-directed-sabotage-in-europe-risks-mass-casualty-event-think-tank-warns/"
+              },
+              {
+                "label": "Euromaidan Press · Poland's top diplomat calls Russian missiles near its border a direct threat; NATO is cool on shooting them over Ukraine · 26 Nov 2026",
+                "url": "https://euromaidanpress.com/2026/11/26/polands-top-diplomat-calls-russian-missiles-near-its-border-a-direct-threat-nato-is-cool-on-shooting-them-over-ukraine/"
+              },
+              {
+                "label": "Hromadske · Russian warship suspected of jamming GPS signals of 140 flights near UK · 25 Nov 2026",
+                "url": "https://hromadske.ua/en/europa/274961-russian-warship-suspected-of-jamming-gps-signals-of-140-flights-near-uk"
+              },
+              {
+                "label": "Newsweek · Russian sabotage and cyber attacks have hit all-time high · 25 Nov 2026",
+                "url": "https://www.newsweek.com/russian-sabotage-cyber-attacks-have-hit-all-time-high-12766536"
+              },
+              {
+                "label": "Stars and Stripes · NATO to bolster Poland's air defenses with radar aircraft after Russian incursions · 24 Nov 2026",
+                "url": "https://www.stripes.com/theaters/europe/2026-11-24/nato-authorizes-awacs-deployment-poland-23564156.html"
+              },
+              {
+                "label": "Kyiv Independent · Russian military-linked cargo ship could sink after drone strike in Gulf of Finland · 21 Nov 2026",
+                "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/"
+              }
+            ]
           }
         }
       ]
@@ -4434,6 +4787,316 @@
       ]
     },
     {
+      "id": "KR",
+      "name": "Korean Peninsula tensions",
+      "short": "KOR PEN",
+      "tier": 2,
+      "state": "Active",
+      "region": "Northeast Asia",
+      "geo": {
+        "lat": 38.3,
+        "lon": 127.5,
+        "countries": [
+          "408",
+          "410"
+        ],
+        "labelDx": 10,
+        "labelDy": -8
+      },
+      "dims": {
+        "phase": {
+          "now": "Armed stand-off under Pyongyang's 'two hostile states' line: no launch found since the 4 Nov salvo ended a month of tests, Kim widening tactical nuclear deployment and heading to Beijing while Trump's summit offer goes unanswered and Kyiv claims a pause in arms to Russia"
+        },
+        "escalation": {
+          "now": "Moderate"
+        },
+        "tempo": {
+          "now": "Medium"
+        },
+        "adaptation": {
+          "now": "Medium"
+        },
+        "sgExposure": {
+          "now": "Low"
+        }
+      },
+      "snapshots": [
+        {
+          "date": "2026-11-27",
+          "state": "Active",
+          "phase": "Armed stand-off under Pyongyang's 'two hostile states' line: no launch found since the 4 Nov salvo ended a month of tests, Kim widening tactical nuclear deployment and heading to Beijing while Trump's summit offer goes unanswered and Kyiv claims a pause in arms to Russia",
+          "escalation": "Moderate",
+          "tempo": "Medium",
+          "adaptation": "Medium",
+          "sgExposure": "Low"
+        }
+      ],
+      "whyNow": "On 26 Nov Kim called for tactical nuclear weapons deployed 'across multiple domains' and said any denial of North Korea's nuclear status would be 'an open declaration of war', a week after the IAEA reported a new Yongbyon enrichment extension and after he ignored Trump's offer to meet at the APEC summit. On 30 Nov Pyongyang and Beijing announced a Kim state visit to China, while Kyiv claims he has paused arms deliveries to Russia (single source).",
+      "changes": [
+        "30 Nov: KCNA and Xinhua announced that Kim Jong Un will make a state visit to China 'soon' at Xi Jinping's invitation, with no date; President Lee had said on 29 Nov that Seoul had information pointing to a visit, screens went up along the Dandong rail line on 28 Nov, and Kyodo reported a meeting with Xi in early December (NK News; Korea Herald).",
+        "26 Nov: KCNA reported Kim inspecting nuclear material production and weapons research facilities, calling for tactical nuclear weapons to be deployed 'across multiple domains for different missions', saying production capacity was being systematically expanded and that any attempt to deny North Korea's nuclear status would be 'an open declaration of war' (Al Jazeera).",
+        "26 Nov: Ukraine's Defence Intelligence claimed Pyongyang had temporarily halted KN-23 missile and artillery shell deliveries to Russia and barred Russian military transport aircraft from its airspace over a row about Moscow offering to ease inter-Korean tensions, and was holding back on a Russian request to grow its contingent from about 8,500 to 50,000; neither Moscow nor Pyongyang confirmed it (NK News; Euronews; single source).",
+        "26 Nov: Unification minister nominee Hong Ihk-pyo said he would pursue 'peaceful coexistence' through small steps and lower-level talks rather than summits; that evening South Korean troops detained a North Korean defector north of the Civilian Control Line in Cheorwon as she moved toward the border fence (NK News).",
+        "25 Nov: NK News reported that North Korea appears to have tested an ICBM engine while Trump was seeking a meeting with Kim during his APEC trip (NK News PRO, headline only; single source).",
+        "24 Nov: President Lee replaced Unification Minister Chung Dong-young and NIS Director Lee Jong-seok, both of the 'pro-autonomy' camp; experts read the reshuffle as repairing ties with Washington rather than changing North Korea policy (NK News)."
+      ],
+      "next": [
+        {
+          "type": "Named event",
+          "text": "Kim Jong Un's state visit to China and summit with Xi, reported for early December: whether the readout mentions denuclearisation, whether Xi relays US or South Korean dialogue proposals, and any economic, tourism or military-technical deliverables.",
+          "due": "2026-12-06",
+          "ifSeen": "Kim signals conditions for US talks or Xi announces a mediation role → flag today; a readout silent on denuclearisation with new aid or trade → note for the monthly pattern set on China's role; routine protocol only → track only.",
+          "topic": null
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "The first North Korean missile launch since the 4 Nov salvo from Sondok, especially an ICBM or satellite launch following the reported late-November engine test, a launch tied to the 'multiple domains' tactical nuclear deployment, or a nuclear test.",
+          "due": null,
+          "ifSeen": "ICBM, satellite launch or nuclear test → escalate; SRBM or cruise missile salvo → note for the monthly pattern set on salvo tactics; KCNA claims without detection by the JCS → track only.",
+          "topic": 2
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "Renewed DMZ or Northern Limit Line incidents after a quiet November: Korean People's Army crossings of the Military Demarcation Line, new mines found south of the line, warning shots, barrier or fence work, or a North Korean vessel crossing the NLL.",
+          "due": null,
+          "ifSeen": "Direct fire or casualties → flag today and re-check escalation; warning shots or new mine finds → note for the monthly pattern set on grey-zone border tactics; barrier work only → track only.",
+          "topic": 1
+        },
+        {
+          "type": "Force movement",
+          "text": "Evidence for or against Kyiv's 26 Nov claim of a pause in North Korean support to Russia: KN-23 strikes in Ukraine, rail or sea munitions shipments, Russian military flights to North Korea, a new troop or construction-worker deployment beyond the about 8,500 Kyiv cites, or Moscow–Wonsan flights.",
+          "due": "2026-12-31",
+          "ifSeen": "Confirmed halt or troop withdrawal → note for the monthly pattern set; new KN-23 use or a larger troop deployment → flag today and re-check adaptation; statements only → track only.",
+          "topic": 0
+        },
+        {
+          "type": "Diplomatic decision",
+          "text": "US–ROK alliance posture: the Kang–Hegseth meeting in Washington planned for December, whether a target year for wartime operational control transfer is set by end-2026, the Security Consultative Meeting pushed to early 2027, and the scale of the spring 2027 combined exercises after August's scaled-back Ulchi Freedom Shield.",
+          "due": "2026-12-31",
+          "ifSeen": "OPCON target year set or further exercise cuts or US troop reductions announced → note for the monthly pattern set on extended deterrence; alliance rift made public → flag today.",
+          "topic": 2
+        },
+        {
+          "type": "Named event",
+          "text": "North Korea's year-end parliamentary session and Workers' Party plenum in late December: any constitutional wording on the southern border or the 'two hostile states' line, nuclear force goals for 2027, and the line toward Washington and Seoul.",
+          "due": "2026-12-31",
+          "ifSeen": "Border codified in the constitution or new nuclear force targets → note for the monthly pattern set; explicit rejection of US talks or new threats to the South → flag today.",
+          "topic": 1
+        },
+        {
+          "type": "Diplomatic decision",
+          "text": "Any North Korean answer to Trump's standing offer to meet Kim after the failed Shenzhen meeting, and whether Trump and Xi discuss Korea at the G20 summit in Miami on 14–15 Dec.",
+          "due": "2026-12-15",
+          "ifSeen": "Pyongyang accepts talks or a summit date is floated → flag today; renewed refusal → track only.",
+          "topic": null
+        }
+      ],
+      "ignore": {
+        "flag": false,
+        "reasons": [],
+        "note": "Web-researched baseline. Yonhap's site could not be fetched and the Washington Post and The Diplomat returned 403; NK News PRO items (ICBM engine test, air base resuming operations) were seen as headlines only and are not used beyond '(single source)'. The halt in arms to Russia rests on one Ukrainian intelligence brief relayed by NK News and Euronews; NK News dates it Thursday 26 Nov, Euronews 'Wednesday', and an expert quoted by NK News questions it. No missile launch was found after the 4 Nov salvo, and no MDL crossing, warning shot or NLL incident was found for 9–30 Nov; tempo is set on the October–early November launch cadence (four launches in a month) and continuing border fortification, and would fall if December stays quiet. Feed headlines on a late-December parliamentary session (NST, Korea JoongAng Daily, 29 Nov) were not opened. Feed items on a school stabbing in Sejong are noise."
+      },
+      "confidence": "Medium",
+      "learningValue": "High",
+      "sources": [
+        {
+          "label": "NK News — Kim Jong Un to visit China 'soon' at Xi's invitation (30 Nov)",
+          "url": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/"
+        },
+        {
+          "label": "Korea Herald — Could Xi bring Kim and Trump back to the table? (29 Nov)",
+          "url": "https://koreaherald.com/article/10952894"
+        },
+        {
+          "label": "Euronews — North Korea halts Russia military aid over Seoul row, Kyiv says (27 Nov)",
+          "url": "https://euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says"
+        },
+        {
+          "label": "NK News — North Korean defector apprehended while moving toward inter-Korean border fence (27 Nov)",
+          "url": "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/"
+        },
+        {
+          "label": "Al Jazeera — Kim Jong Un says North Korea should widen deployment of tactical nukes (26 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes"
+        },
+        {
+          "label": "NK News — Kyiv claims North Korea temporarily halted arms shipments to Russia over dispute (26 Nov)",
+          "url": "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/"
+        },
+        {
+          "label": "NK News — Unification minister nominee seeks 'realistic' ways to ease North Korea tensions (26 Nov)",
+          "url": "https://www.nknews.org/2026/11/unification-minister-nominee-seeks-realistic-ways-to-ease-north-korea-tensions/"
+        },
+        {
+          "label": "NK News — North Korea appears to have tested ICBM engine as Trump sought Kim meeting (25 Nov, NK PRO)",
+          "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/"
+        },
+        {
+          "label": "NK News — Seoul's Cabinet shake-up seeks to repair US ties, not change North Korea policy (24 Nov)",
+          "url": "https://www.nknews.org/2026/11/seouls-cabinet-shake-up-seeks-to-repair-us-ties-not-change-north-korea-policy/"
+        },
+        {
+          "label": "Al Jazeera — North Korea expanding uranium enrichment facility, UN nuclear watchdog says (19 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says"
+        },
+        {
+          "label": "Korea Times — Lee asks Xi's 'constructive role' over Korean Peninsula issues (18 Nov)",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/20261118/lee-asks-xis-constructive-role-over-korean-peninsula-issues"
+        },
+        {
+          "label": "The Star (Reuters) — North Korea fires multiple missiles in fourth weapons launch in a month, Seoul says (4 Nov)",
+          "url": "https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-27",
+          "state": "Active",
+          "note": "Added to the watchlist at the owner's request (30 Nov 2026); baseline: nuclear expansion, quiet DMZ after autumn landmine row, Kim–Xi summit pending."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-16",
+          "text": "South Korean troops fired warning shots for the first time this year after North Korean soldiers crossed the Military Demarcation Line on the eastern front, the start of a run of more than 20 crossings in August.",
+          "url": "https://koreatimes.co.kr/foreignaffairs/northkorea/20260816/s-korean-military-fires-warning-shots-after-n-korean-troops-briefly-cross-mdl"
+        },
+        {
+          "date": "2026-09-21",
+          "text": "A landmine blast in the Demilitarized Zone wounded three South Korean soldiers; a joint South Korea–UN Command investigation later found the mines had been planted by North Korea, which told the Security Council on 26 October that Seoul had fabricated the incident.",
+          "url": "https://www.aljazeera.com/news/2026/10/29/north-korea-fires-missiles-as-row-over-landmine-blast-intensifies"
+        },
+        {
+          "date": "2026-10-29",
+          "text": "North Korea fired about ten short-range ballistic missiles into the Sea of Japan from the Wonsan area, less than a week after Seoul proposed talks on the border dispute.",
+          "url": "https://www.aljazeera.com/news/2026/10/29/north-korea-fires-missiles-as-row-over-landmine-blast-intensifies"
+        },
+        {
+          "date": "2026-11-04",
+          "text": "North Korea fired multiple missiles from Sondok toward the east coast, its fourth weapons launch in a month, hours after Kim Yo Jong ruled out dialogue with Washington.",
+          "url": "https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "IAEA chief Rafael Grossi told the Board of Governors that an extension to the original Yongbyon enrichment plant, under construction since mid-September, was externally complete; the same day Lee Jae Myung asked Xi Jinping in Shenzhen to play a constructive role on the peninsula.",
+          "url": "https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Trump, Xi and Putin met in Shenzhen on the APEC sidelines with Korea reportedly on the agenda, but the Trump–Kim meeting Trump had floated did not happen.",
+          "url": "https://koreaherald.com/article/10952894"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "Kim Jong Un called for tactical nuclear weapons to be deployed across multiple domains and said any denial of North Korea's nuclear status would be an open declaration of war.",
+          "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "North Korean and Chinese state media announced that Kim Jong Un will make a state visit to China soon at Xi Jinping's invitation.",
+          "url": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/"
+        }
+      ],
+      "assessment": {
+        "date": "2026-11-30",
+        "text": [
+          "On tactical nuclear weapons and missile salvos versus allied extended deterrence, the Rising · Contested status is borne out in posture rather than launches: no launch was found after the 4 Nov salvo, but the IAEA said on 18 Nov that a new Yongbyon enrichment extension was externally complete, and on 26 Nov Kim called for tactical nuclear weapons deployed 'across multiple domains' and said any denial of nuclear status would be 'an open declaration of war'. The allied side is not matching that tempo, with the annual Security Consultative Meeting slipping to 2027. On fortified border and grey-zone incidents versus crisis stability, the Established status holds but the line was quiet: no crossing, warning shot or new mine was found, only a defector detained near the fence in Cheorwon on 26 Nov, while nominee Hong Ihk-pyo pledged 'small steps' the same day.",
+          "On expeditionary combat experience and Russian technology transfer, the Contested half is sharpened: Kyiv claimed on 26 Nov that Pyongyang paused KN-23 and shell deliveries and is resisting a larger troop deployment (single source, unconfirmed). Kim's announced China visit (30 Nov) suggests a hedge toward Beijing; whether the Russian channel actually narrows is the test for December."
+        ],
+        "sources": [
+          {
+            "label": "NK News · Kim Jong Un to visit China 'soon' at Xi's invitation · 30 Nov 2026",
+            "url": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/"
+          },
+          {
+            "label": "Al Jazeera · Kim Jong Un says North Korea should widen deployment of tactical nukes · 26 Nov 2026",
+            "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes"
+          },
+          {
+            "label": "NK News · Kyiv claims North Korea temporarily halted arms shipments to Russia over dispute · 26 Nov 2026",
+            "url": "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/"
+          },
+          {
+            "label": "NK News · North Korean defector apprehended while moving toward inter-Korean border fence · 27 Nov 2026",
+            "url": "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/"
+          },
+          {
+            "label": "Al Jazeera · North Korea expanding uranium enrichment facility, UN nuclear watchdog says · 19 Nov 2026",
+            "url": "https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says"
+          }
+        ]
+      },
+      "feed": {
+        "query": "(\"North Korea\" OR \"North Korean\" OR Pyongyang OR \"Kim Jong Un\") (missile OR nuclear OR \"South Korea\" OR Seoul OR DMZ OR Russia OR Trump OR China OR military)",
+        "terms": [
+          "north korea",
+          "north korean",
+          "n. korea",
+          "pyongyang",
+          "kim jong",
+          "dmz",
+          "korean peninsula",
+          "inter-korean"
+        ],
+        "exclude": [
+          "football",
+          "soccer",
+          "world cup",
+          "marathon",
+          "k-pop",
+          "stabbing",
+          "olympic",
+          "recipe"
+        ]
+      },
+      "status": {
+        "summary": "North Korean and Chinese state media announced on 30 Nov that Kim Jong Un will make a state visit to China soon, four days after Kim called on 26 Nov for tactical nuclear weapons deployed across multiple domains and warned that denying North Korea's nuclear status would be a declaration of war, while Ukraine claimed the same day that he had paused arms deliveries to Russia. Over the week the DMZ stayed quiet and no missile launch was found, and the contest ran through nuclear posture, summit diplomacy and Seoul's cabinet reshuffle rather than force.",
+        "sources": [
+          {
+            "label": "Kim to visit China at Xi's invitation (NK News, 30 Nov)",
+            "url": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/"
+          },
+          {
+            "label": "Kim urges wider tactical nuke deployment (Al Jazeera, 26 Nov)",
+            "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes"
+          },
+          {
+            "label": "Kyiv claims arms halt to Russia (NK News, 26 Nov)",
+            "url": "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/"
+          }
+        ]
+      },
+      "topics": [
+        {
+          "topic": "Expeditionary combat experience and Russian technology transfer versus allied readiness",
+          "why": "North Korean troops fought in Kursk and its missiles and shells are used in Ukraine, so the Korean People's Army is gaining modern-war experience (drones, counter-drone, artillery at scale) and Russian technical fixes that change the threat across the DMZ.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Established · Contested",
+            "text": "monitor troop rotations and munitions flows to Russia, Kyiv's claimed pause, and drone, missile or tactical changes returning to the Korean People's Army."
+          }
+        },
+        {
+          "topic": "Fortified border and grey-zone incidents versus crisis stability on the DMZ",
+          "why": "Under the 'two hostile states' doctrine the North is fortifying the line, laying mines and crossing the Military Demarcation Line on patrols, testing South Korean rules of engagement and de-escalation where a small misjudgement can escalate.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Established",
+            "text": "monitor Military Demarcation Line crossings, mine-laying and barrier work, warning shots and Northern Limit Line incidents."
+          }
+        },
+        {
+          "topic": "Tactical nuclear weapons and missile salvos versus allied extended deterrence",
+          "why": "Pyongyang is pairing salvo launches of short-range missiles with tactical nuclear deployment and growing fissile output, while the US–ROK alliance scales back exercises and debates operational control, testing how conventional forces fight under a nuclear shadow.",
+          "adaptability": "Medium",
+          "watch": {
+            "status": "Rising · Contested",
+            "text": "monitor tactical nuclear deployment claims, salvo and ICBM launches, enrichment growth and changes to US–ROK exercises and force posture."
+          }
+        }
+      ]
+    },
+    {
       "id": "IN_PK",
       "name": "India–Pakistan",
       "short": "IND–PAK",
@@ -5781,6 +6444,319 @@
           "watch": {
             "status": "Established · Contested",
             "text": "watch significant attacks, basing restrictions or force-posture changes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "SD",
+      "name": "Sudanese civil war",
+      "short": "SDN",
+      "tier": 3,
+      "state": "Active",
+      "region": "Northeast Africa",
+      "geo": {
+        "lat": 15,
+        "lon": 30,
+        "countries": [
+          "729"
+        ],
+        "labelDx": 10,
+        "labelDy": -8
+      },
+      "dims": {
+        "phase": {
+          "now": "Attritional war shifting west and south-east: the army pushes along the Kordofan roads toward Al Nuhud while the RSF answers with long-range drone salvos on Khartoum and Blue Nile and a ground push from the Ethiopian border, with no live ceasefire track"
+        },
+        "escalation": {
+          "now": "High"
+        },
+        "tempo": {
+          "now": "High"
+        },
+        "adaptation": {
+          "now": "Medium"
+        },
+        "sgExposure": {
+          "now": "Low"
+        }
+      },
+      "snapshots": [
+        {
+          "date": "2026-11-27",
+          "state": "Active",
+          "phase": "Attritional war shifting west and south-east: the army pushes along the Kordofan roads toward Al Nuhud while the RSF answers with long-range drone salvos on Khartoum and Blue Nile and a ground push from the Ethiopian border, with no live ceasefire track",
+          "escalation": "High",
+          "tempo": "High",
+          "adaptation": "Medium",
+          "sgExposure": "Low"
+        }
+      ],
+      "whyNow": "After taking Al-Khuwai on 13 Nov the army is within about 60 km of the RSF hub of Al Nuhud, and the RSF is answering away from that front, with more than 40 suicide drones on Ed Damazin and Roseires on 24 Nov, strikes on Khartoum on 22 Nov and a claimed ground gain in Blue Nile on 25 Nov. On 25 Nov Port Sudan rejected Ethiopia's offer to host talks, accusing it of letting drones launch from its territory, so the war is now tied up with a neighbour's alleged role and no ceasefire process is moving.",
+      "changes": [
+        "29 Nov: Two drone strikes in West Kordofan killed 14 civilians, eight in a vehicle travelling from Fakouki to Gbeish and six in a restaurant at El Khuweirat market; the Kordofan Observatory blamed the army and said drone attacks on vehicles and markets had escalated over three weeks (Radio Dabanga, single source).",
+        "27 Nov: An FAO–WFP hunger-hotspots report listed Sudan among the five countries facing the gravest famine threats, with famine risk in 13 areas of North Darfur and South Kordofan through January 2027; Radio Dabanga relayed a statement from the EU, US, UK and more than 20 other states putting 19.5 million people in acute food insecurity (Al Jazeera; Radio Dabanga).",
+        "25 Nov: Sudan's government rejected Abiy Ahmed's offer to host peace talks, saying Ethiopia lacked neutrality, backed the RSF on the Blue Nile front and let drones launch from its territory, which Ethiopia denies; the RSF-led Tasees alliance welcomed the offer. Separately, Sudan lost its OPCW Executive Council seat in the 24 Nov election amid chemical-weapons allegations (Radio Dabanga).",
+        "25 Nov: Tasees forces claimed the Maqanza area and its military camp in Blue Nile and said they shot down six Turkish-made drones on 24 Nov; displaced people were stranded on the road toward Wad El Mahi (Radio Dabanga; Tasees claim, single source).",
+        "24 Nov: More than 40 suicide drones hit Ed Damazin and Roseires in Blue Nile overnight, killing 17–19 people. Targets included homes, the army's 4th Infantry Division headquarters, power facilities and the Roseires dam area, and authorities imposed a curfew (Al Jazeera; Radio Dabanga).",
+        "22 Nov: Drone strikes on Khartoum, Omdurman and Jebel Aulia killed four people and damaged a UN building with staff inside; an army source said the drones were launched from Bahir Dar airport in Ethiopia, which could not be verified (Al Jazeera)."
+      ],
+      "next": [
+        {
+          "type": "Escalation indicator",
+          "text": "An army assault on Al Nuhud or Abu Zabad after the capture of Al-Khuwai (13 Nov) and more than 30 villages in North and West Kordofan since early November, an RSF pull-back toward Darfur, or an RSF counter-attack on the Kordofan road corridor.",
+          "due": null,
+          "ifSeen": "Al Nuhud falls or the RSF retakes Al-Khuwai → flag today and re-check phase; village-level exchanges → track only.",
+          "topic": 1
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "Blue Nile: RSF and SPLM-N moves from Kurmuk, Geissan and Maqanza toward Wad El Mahi or Ed Damazin, further mass drone salvos on Ed Damazin and Roseires (40+ on 24 Nov), and any hit on the Roseires dam.",
+          "due": null,
+          "ifSeen": "Ground attack on Ed Damazin or damage to the Roseires dam → escalate; repeat salvos without ground movement → note for the monthly pattern set on drone salvos.",
+          "topic": 0
+        },
+        {
+          "type": "Escalation indicator",
+          "text": "Long-range drone strikes reaching Port Sudan's port, airport or fuel depots, the Merowe dam or other national grid nodes, after 29 RSF strikes on power and fuel sites in 11 states between 20 Oct and 4 Nov (UN).",
+          "due": null,
+          "ifSeen": "Strike on Port Sudan port facilities or shipping → flag today and re-check Singapore exposure; further grid strikes → note for the monthly pattern set.",
+          "topic": 0
+        },
+        {
+          "type": "Diplomatic decision",
+          "text": "Follow-up to Sudan's 25 Nov rejection of Ethiopian mediation and its complaints to the UN Security Council and African Union about drones launched from Ethiopia, and any revived US/Quad truce push or Jeddah-format contact.",
+          "due": null,
+          "ifSeen": "Sudanese strike on or near Ethiopian territory, or a Council or AU product on the complaint → flag today; a new truce text accepted by either side → note for the monthly pattern set; statements only → track only.",
+          "topic": 2
+        },
+        {
+          "type": "Deadline",
+          "text": "Famine risk projected in 13 areas of North Darfur and South Kordofan through January 2027 (FAO–WFP, 27 Nov); watch for an IPC famine classification, aid access to Darfur and Kordofan, and the winter planting season.",
+          "due": "2027-01-31",
+          "ifSeen": "New famine classification or a blocked aid corridor → note for the monthly pattern set; routine appeals → track only.",
+          "topic": null
+        },
+        {
+          "type": "Diplomatic decision",
+          "text": "Red Sea and external backers: any ratification or new terms for the Russian naval facility near Port Sudan (still unratified, per Carnegie on 5 Nov), new evidence of UAE supplies to the RSF or Turkish and Egyptian drones with the army, and new US sanctions.",
+          "due": null,
+          "ifSeen": "Base agreement ratified or Russian ships based at Port Sudan → flag today and re-check Singapore exposure; supply evidence or sanctions → note for the monthly pattern set.",
+          "topic": 2
+        },
+        {
+          "type": "Named event",
+          "text": "OPCW Executive Council handling of the chemical-weapons allegations against the army after Sudan lost its council seat on 24 Nov, including whether Sudan shares the findings of its national investigation.",
+          "due": null,
+          "ifSeen": "Formal OPCW finding or new US measures → note for the monthly pattern set; no action → track only.",
+          "topic": null
+        }
+      ],
+      "ignore": {
+        "flag": false,
+        "reasons": [],
+        "note": "Web-researched baseline entry. Sudan Tribune pages returned 403, so its 13–15 Nov reports on Al-Khuwai and the push toward Al Nuhud are used only through Al Jazeera and The National. No drone strike on Port Sudan was found for 9–30 Nov; an India Seatrade News page dated 18 Nov on an Ambrey report of an RSF drone attack on the container terminal matches the May 2025 attack and is not used. The Maqanza capture and the six drones shot down are Tasees claims; the Bahir Dar launch claim is from one army source and Ethiopia denies it; the 29 Nov West Kordofan toll rests on the Kordofan Observatory. Radio Dabanga dates the joint famine statement 26 Oct in its text but published it on 27 Nov, so the date is unclear. Feed headlines on 28–29 Nov (army takes Samsour in Blue Nile, Burhan warning neighbours, a Nyon Process round, a claim that Ukraine trained RSF drone operators, miners killed on the Egypt border) were seen as headlines only and are not used. No November 2026 US/Quad truce initiative was found. The July 2026 start of the Exports Road offensive is reported only as 'July', so its timeline date (15 Jul) is approximate."
+      },
+      "confidence": "Medium",
+      "learningValue": "High",
+      "sources": [
+        {
+          "label": "Radio Dabanga — 14 Sudanese civilians killed in West Kordofan drone strikes (29 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+        },
+        {
+          "label": "Al Jazeera — Famine expect to rise due to global conflict, El Nino, warns UN (27 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un"
+        },
+        {
+          "label": "Radio Dabanga — Int'l partners warn of rising famine risk in Sudan (27 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/intl-partners-warn-of-rising-famine-risk-in-sudan"
+        },
+        {
+          "label": "Radio Dabanga — Tasees forces announce control of Maqanza area in Sudan's Blue Nile state (26 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+        },
+        {
+          "label": "Radio Dabanga — Sudan rejects Ethiopia's initiative to host peace talks (25 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks"
+        },
+        {
+          "label": "Radio Dabanga — Sudan loses OPCW council seat amid chemical weapons allegations (25 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/sudan-loses-opcw-council-seat-amid-chemical-weapons-allegations"
+        },
+        {
+          "label": "Radio Dabanga — Drone attacks kill at least 15 across Blue Nile (25 Nov)",
+          "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+        },
+        {
+          "label": "Al Jazeera — Sudan's RSF kills at least 19 in drone attacks on Blue Nile state (25 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan"
+        },
+        {
+          "label": "Al Jazeera — Drone attacks kill four near Sudan's capital, damage UN building (22 Nov)",
+          "url": "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum"
+        },
+        {
+          "label": "The National — Al Burhan's forces push towards RSF stronghold as UN warns of Sudan drone toll (18 Nov)",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
+        },
+        {
+          "label": "Al Jazeera — Drone attacks on power stations plunge Sudan's cities into darkness (15 Nov)",
+          "url": "https://www.aljazeera.com/features/2026/11/15/drone-strikes-on-power-stations-plunges-sudans-cities-into-darkness"
+        },
+        {
+          "label": "Carnegie Politika — Red Sea Mirage: Why Russia is still waiting on a military base in Sudan (5 Nov)",
+          "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-sudan-military-base"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-27",
+          "state": "Active",
+          "note": "Added to the watchlist at the owner's request (30 Nov 2026); baseline: army Kordofan offensive, nationwide drone war, famine risk."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-10-26",
+          "text": "The RSF captured El Fasher, the army's last stronghold in Darfur, after a long siege marked by reported mass killings, leaving it in control of all five Darfur states.",
+          "url": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "In July the army launched an offensive along the Exports Road linking Khartoum with El Obeid, which later broke the RSF siege of El Obeid.",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
+        },
+        {
+          "date": "2026-11-13",
+          "text": "The army and allied forces took Al-Khuwai in West Kordofan, opening the road toward the RSF-held city of Al Nuhud.",
+          "url": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "The UN human rights office said drones caused about 73 percent of the 2,230 civilian deaths it verified from January to October, and recorded 29 RSF drone strikes on power and fuel sites in 11 states from 20 October to 4 November; ACLED put the army about 60 km from Al Nuhud.",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
+        },
+        {
+          "date": "2026-11-22",
+          "text": "Night-time drone strikes on Khartoum, Omdurman and Jebel Aulia killed four people and damaged a UN building, and an army source said the drones were launched from Ethiopia.",
+          "url": "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "More than 40 suicide drones struck Ed Damazin and Roseires in Blue Nile, killing at least 17 people and hitting an army division headquarters and power facilities.",
+          "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-at-least-15-across-blue-nile"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "The RSF-led Tasees alliance claimed the Maqanza military camp in Blue Nile, and the same day the government rejected Ethiopia's offer to host peace talks, accusing it of backing the RSF.",
+          "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state",
+          "unverified": true
+        },
+        {
+          "date": "2026-11-29",
+          "text": "Two drone strikes in West Kordofan, blamed on the army by a local monitor, killed 14 civilians in a vehicle and a market restaurant.",
+          "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes",
+          "unverified": true
+        }
+      ],
+      "assessment": {
+        "date": "2026-11-30",
+        "text": [
+          "On long-range drone strike versus air and infrastructure defence, the Rising status is borne out. On 18 Nov the UN attributed about 73 percent of 2,230 verified civilian deaths this year to drones and counted 29 RSF strikes on power and fuel sites in 11 states in two weeks. More than 40 suicide drones then hit Ed Damazin and Roseires on 24 Nov, after strikes on Khartoum on 22 Nov. Army drones are also killing civilians in West Kordofan, 14 on 29 Nov (single source). For the side losing ground, salvo-scale drones replace manoeuvre. On road-corridor manoeuvre versus mobile irregular forces, the contest is still open: the army retook more than 30 villages and came within about 60 km of Al Nuhud by 17 Nov, but the RSF shifted the fight to Blue Nile and claimed Maqanza on 25 Nov (single source), so gains in the west have not ended its ability to open new fronts.",
+          "On external sponsorship and cross-border sanctuary versus sovereign control, the Established status is reinforced. On 25 Nov Port Sudan rejected Ethiopian mediation, citing drone launches from Ethiopian territory that Ethiopia denies. Tasees said it shot down six Turkish-made drones on 24 Nov. Disputes over who supplies the drones and where they are launched now decide which states can mediate."
+        ],
+        "sources": [
+          {
+            "label": "Radio Dabanga · 14 Sudanese civilians killed in West Kordofan drone strikes · 29 Nov 2026",
+            "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+          },
+          {
+            "label": "Radio Dabanga · Tasees forces announce control of Maqanza area in Sudan's Blue Nile state · 26 Nov 2026",
+            "url": "https://www.dabangasudan.org/en/all-news/article/tasees-forces-announce-control-of-maqanza-area-in-sudans-blue-nile-state"
+          },
+          {
+            "label": "Radio Dabanga · Sudan rejects Ethiopia's initiative to host peace talks · 25 Nov 2026",
+            "url": "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks"
+          },
+          {
+            "label": "Al Jazeera · Sudan's RSF kills at least 19 in drone attacks on Blue Nile state · 25 Nov 2026",
+            "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan"
+          },
+          {
+            "label": "The National · Al Burhan's forces push towards RSF stronghold as UN warns of Sudan drone toll · 18 Nov 2026",
+            "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
+          }
+        ]
+      },
+      "feed": {
+        "query": "(Sudan OR Sudanese OR Darfur OR Kordofan) (RSF OR \"Rapid Support Forces\" OR army OR drone OR Burhan OR \"Port Sudan\")",
+        "terms": [
+          "sudan",
+          "darfur",
+          "kordofan",
+          "rsf",
+          "rapid support",
+          "khartoum",
+          "el fasher",
+          "blue nile",
+          "burhan"
+        ],
+        "exclude": [
+          "south sudan's",
+          "juba",
+          "kiir",
+          "machar",
+          "rubbish",
+          "sculptor",
+          "football",
+          "afcon",
+          "basketball"
+        ]
+      },
+      "status": {
+        "summary": "RSF drones struck Khartoum on 22 Nov and hit Ed Damazin and Roseires with more than 40 suicide drones on 24 Nov, killing at least 17, and on 25 Nov the government rejected Ethiopia's offer to host talks, accusing it of letting drones launch from its territory. The army keeps advancing in Kordofan toward Al Nuhud, while the RSF opens pressure in Blue Nile and drone strikes by both sides kill civilians, including 14 in West Kordofan on 29 Nov, with famine risk persisting in 13 areas of Darfur and Kordofan and no ceasefire talks under way.",
+        "sources": [
+          {
+            "label": "Blue Nile drone attacks (Al Jazeera, 25 Nov)",
+            "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan"
+          },
+          {
+            "label": "Sudan rejects Ethiopian talks offer (Radio Dabanga, 25 Nov)",
+            "url": "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks"
+          },
+          {
+            "label": "West Kordofan drone strikes (Radio Dabanga, 29 Nov)",
+            "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+          }
+        ]
+      },
+      "topics": [
+        {
+          "topic": "Long-range drone strike versus air and infrastructure defence",
+          "why": "Both sides use cheap one-way attack and armed drones over hundreds of kilometres against cities, command sites, power and fuel, testing how a force protects its rear area and national infrastructure with thin air defence.",
+          "adaptability": "High",
+          "watch": {
+            "status": "Rising",
+            "text": "monitor strike range, salvo size, launch basing and interception, and the effect on power, fuel and port infrastructure."
+          }
+        },
+        {
+          "topic": "Road-corridor manoeuvre versus mobile irregular forces",
+          "why": "The ground war is a fight for towns on long road corridors (Exports Road, Al-Khuwai to Al Nuhud, the Blue Nile border) between an army with allied militias and a highly mobile paramilitary force, testing how ground gains are held and supplied over distance.",
+          "adaptability": "Medium",
+          "watch": {
+            "status": "Established · Contested",
+            "text": "track whether army gains in Kordofan are held and turned into an advance on Al Nuhud and Darfur, and whether RSF counter-offensives on new fronts draw forces away."
+          }
+        },
+        {
+          "topic": "External sponsorship and cross-border sanctuary versus sovereign control",
+          "why": "Foreign-supplied drones and arms and cross-border staging areas sustain both sides, shape where new fronts open and decide who can mediate.",
+          "adaptability": "Medium",
+          "watch": {
+            "status": "Established",
+            "text": "monitor supply routes for drones and arms, cross-border launch and staging allegations, and how sanctions and mediation venues follow them."
           }
         }
       ]

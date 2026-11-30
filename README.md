@@ -72,7 +72,7 @@ The watchlist is fully automated:
   only. The daily review also reads the last day's feed headlines and adds
   exclusion terms and spam domains to the register for any noise it sees.
 - **Daily automated review** — a scheduled Claude Code session (05:30 SGT, published by 07:00)
-  follows `docs/WATCHLIST-REVIEW.md`: researches all twelve items from open
+  follows `docs/WATCHLIST-REVIEW.md`: researches all fifteen items from open
   sources, rewrites `watchlist.json` (states, dimensions, a daily snapshot,
   changes, indicators, ignore verdicts, history, sources), runs
   `npm test` and pushes to `main`. Pages deploys on push.
@@ -107,7 +107,8 @@ Two kinds:
 - **Operation** (`kind: "operation"`): one named military operation, the
   tactics both sides use in its sector and what they achieve.
 
-Current watches: Russia–Ukraine carries the Russia–Europe shadow-war watch.
+Current watches: Russia–Europe tensions carries the shadow-war watch (moved from
+Russia–Ukraine on 30 Nov 2026, when the Russia–Europe theatre was added).
 The Operation Vivaldi watch (the 3rd Army Corps counteroffensive north of
 Lyman) was closed on 20 Nov 2026 after the corps declared the operation over
 on 14 Oct; the Taiwan Strait info-ops watch was retired on 7 Oct 2026.

@@ -36,7 +36,7 @@ same way.
   like, in `ifSeen` or anywhere else). Phrase consequences analytically:
   "escalate", "flag today", "note for the monthly pattern set", "track
   only". The team makes publication decisions outside the dashboard.
-- **Scope is fixed.** The twelve items, their ids, tiers and `geo` blocks do
+- **Scope is fixed.** The fifteen items, their ids, tiers and `geo` blocks do
   not change. Only states, dimensions, text, indicators, ignore
   verdicts, history, timeline, assessment, sources and `feed` queries change.
 
