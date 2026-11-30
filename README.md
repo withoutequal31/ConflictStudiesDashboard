@@ -107,7 +107,8 @@ Two kinds:
 - **Operation** (`kind: "operation"`): one named military operation, the
   tactics both sides use in its sector and what they achieve.
 
-Current watches: Russia–Ukraine carries the Russia–Europe shadow-war watch.
+Current watches: Russia–Europe tensions carries the shadow-war watch (moved from
+Russia–Ukraine on 30 Nov 2026, when the Russia–Europe theatre was added).
 The Operation Vivaldi watch (the 3rd Army Corps counteroffensive north of
 Lyman) was closed on 20 Nov 2026 after the corps declared the operation over
 on 14 Oct; the Taiwan Strait info-ops watch was retired on 7 Oct 2026.
