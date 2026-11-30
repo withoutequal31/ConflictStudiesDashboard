@@ -72,7 +72,7 @@ The watchlist is fully automated:
   only. The daily review also reads the last day's feed headlines and adds
   exclusion terms and spam domains to the register for any noise it sees.
 - **Daily automated review** — a scheduled Claude Code session (05:30 SGT, published by 07:00)
-  follows `docs/WATCHLIST-REVIEW.md`: researches all twelve items from open
+  follows `docs/WATCHLIST-REVIEW.md`: researches all fifteen items from open
   sources, rewrites `watchlist.json` (states, dimensions, a daily snapshot,
   changes, indicators, ignore verdicts, history, sources), runs
   `npm test` and pushes to `main`. Pages deploys on push.

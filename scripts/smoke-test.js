@@ -122,12 +122,12 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
     Array.isArray(i.changes) && Array.isArray(i.next) && i.next.every(n => wl.definitions.indicatorTypes.includes(n.type) && n.text) &&
     i.ignore && typeof i.ignore.flag === "boolean" && Array.isArray(i.history) && i.history.length >= 1);
   check("every watchlist item has state, geo, 5 dims, snapshots, changes, typed indicators, ignore verdict, history", wlOk);
-  check("Tier 1 = Russia-Ukraine / Israel-Palestine / US-Israel-Iran / Israel-Lebanon / Thailand-Cambodia",
-    wl.items.filter(i => i.tier === 1).map(i => i.id).sort().join(",") === "IL_GZ,IL_LB,IL_US_IR,RU_UA,TH_KH");
-  check("Tier 2 = US-Venezuela / South China Sea / Taiwan Strait / China-Japan",
-    wl.items.filter(i => i.tier === 2).map(i => i.id).sort().join(",") === "CN_JP,SCS,TW,US_VE");
-  check("Tier 3 = India-Pakistan / Myanmar / other Middle East spillover",
-    wl.items.filter(i => i.tier === 3).map(i => i.id).sort().join(",") === "IN_PK,ME_SPILL,MM");
+  check("Tier 1 = Russia-Ukraine / Israel-Palestine / US-Israel-Iran / Israel-Lebanon / Thailand-Cambodia / Russia-Europe",
+    wl.items.filter(i => i.tier === 1).map(i => i.id).sort().join(",") === "IL_GZ,IL_LB,IL_US_IR,RU_EU,RU_UA,TH_KH");
+  check("Tier 2 = US-Venezuela / South China Sea / Taiwan Strait / China-Japan / Korean Peninsula",
+    wl.items.filter(i => i.tier === 2).map(i => i.id).sort().join(",") === "CN_JP,KR,SCS,TW,US_VE");
+  check("Tier 3 = India-Pakistan / Myanmar / other Middle East spillover / Sudan",
+    wl.items.filter(i => i.tier === 3).map(i => i.id).sort().join(",") === "IN_PK,ME_SPILL,MM,SD");
   check("no item is linked to a weekly-brief theatre", wl.items.every(i => !i.briefTheatre));
   const world = JSON.parse(worldRaw);
   check("base map asset: >150 countries with rings; watchlist country ids resolve",
