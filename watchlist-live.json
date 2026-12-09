@@ -1,6 +1,6 @@
 {
   "__live": true,
-  "syncedAt": "2026-12-08T21:40:35.741Z",
+  "syncedAt": "2026-12-09T06:08:48.090Z",
   "source": "GDELT DOC 2.0 API (api.gdeltproject.org) with Google News RSS fallback",
   "refreshed": 15,
   "total": 15,
@@ -8,123 +8,23 @@
   "items": {
     "RU_UA": {
       "query": "(Ukraine OR Ukrainian OR Zelensky OR Kyiv) (Russia OR Russian OR Kremlin OR Putin) sourcelang:english",
-      "granularity": "day",
+      "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-09",
-          "value": 42
-        },
-        {
-          "date": "2026-11-10",
-          "value": 132
-        },
-        {
           "date": "2026-11-11",
-          "value": 163
-        },
-        {
-          "date": "2026-11-12",
-          "value": 150
-        },
-        {
-          "date": "2026-11-13",
-          "value": 34
-        },
-        {
-          "date": "2026-11-14",
-          "value": 11
-        },
-        {
-          "date": "2026-11-15",
-          "value": 13
-        },
-        {
-          "date": "2026-11-16",
-          "value": 8
+          "value": 32
         },
         {
           "date": "2026-11-18",
-          "value": 24
-        },
-        {
-          "date": "2026-11-19",
-          "value": 105
-        },
-        {
-          "date": "2026-11-20",
-          "value": 315
-        },
-        {
-          "date": "2026-11-21",
-          "value": 124
-        },
-        {
-          "date": "2026-11-22",
-          "value": 176
-        },
-        {
-          "date": "2026-11-23",
-          "value": 57
-        },
-        {
-          "date": "2026-11-24",
-          "value": 246
+          "value": 31
         },
         {
           "date": "2026-11-25",
-          "value": 112
-        },
-        {
-          "date": "2026-11-26",
-          "value": 234
-        },
-        {
-          "date": "2026-11-27",
-          "value": 193
-        },
-        {
-          "date": "2026-11-28",
-          "value": 303
-        },
-        {
-          "date": "2026-11-29",
-          "value": 482
-        },
-        {
-          "date": "2026-11-30",
-          "value": 143
-        },
-        {
-          "date": "2026-12-01",
-          "value": 126
+          "value": 15
         },
         {
           "date": "2026-12-02",
-          "value": 91
-        },
-        {
-          "date": "2026-12-03",
-          "value": 62
-        },
-        {
-          "date": "2026-12-04",
-          "value": 115
-        },
-        {
-          "date": "2026-12-05",
-          "value": 39
-        },
-        {
-          "date": "2026-12-06",
-          "value": 14
-        },
-        {
-          "date": "2026-12-07",
-          "value": 7
-        },
-        {
-          "date": "2026-12-08",
-          "value": 21
+          "value": 22
         }
       ],
       "articles": [
@@ -135,8 +35,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T13:25:50.000Z",
-          "rank": 1,
-          "rel": 9.3
+          "rank": 4,
+          "rel": 9
         },
         {
           "title": "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike",
@@ -145,28 +45,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:53:46.000Z",
-          "rank": 5,
-          "rel": 9.2
+          "rank": 28,
+          "rel": 8.2
         },
         {
-          "title": "Ukraine War, Day 1,748: Zelensky — Russia at “Its Weakest on the Battlefield in Years”",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEJOTHZNYk1fUXByRTJNUTl5LXFXSThPUW5vMzJIUzEtd2l6YnpWQTFKQVQta2RZNzV0ZThKTTI1SXF2X1pVQlJCZWFaUGk0c0ZMQVV2VU9RWWVaRnFqMy1qV0FzYUdmQ2NxMTYtZTZlZGctaW5TMDBrdjV5ZXJ6b0NkSUtaWVB6aTJELTBBTm9UQ2FFcU5vRjZDQWprYXZZX1ZPS0hR?oc=5",
-          "domain": "EA WorldView",
+          "title": "Ukraine-Russia war latest: British troops digging trenches on Estonia border to slow Putin attack",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOb1dST2RjVUFVQnJGcW1FUmZYRXpqYzVLNnFWVzJkSUg0dURkb1FKbWdERF8wOEQtMUN2NGpVMTIzbTFhWDRMT05fQmhRZXQ2dzNvSXB0TUJWcUh6LXVTWndJZmRoQ3NraFFoM2NPaXFEQ2FLQnFqWQ?oc=5",
+          "domain": "Yahoo News New Zealand",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T18:15:22.000Z",
-          "rank": 10,
-          "rel": 7.5
-        },
-        {
-          "title": "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc1ZESGlXTTNQMG5sbkpTTHVtN0dJZUVmN2Ywdk5MUzFwOEZER0lSWnJkS1JYWEJGa3ZWbHhxYzZMOXJyTFFmRWNiU01GenNZR2RUNnJuZ2FzY0RuSmVGMndnM1JZTWpvTlJKWmJxUU5ETF9xM3EtTmo2a3kzNHE1SVlCZHNuaFAzTkNfbnpOMUFiSU1DQTB1QU1KYU1YSFREUFB4X2VOUnA3TjB6cy1vQmtDQm1MdGN0dmV2Q25DVHlBMWVSQktjdFBMeUdvWWRES29sSFdYakVIZmZEa0lv?oc=5",
-          "domain": "UNITED24 Media",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T11:49:58.000Z",
-          "rank": 96,
-          "rel": 7.3
+          "ts": "2026-12-08T17:37:53.000Z",
+          "rank": 58,
+          "rel": 7.2
         },
         {
           "title": "Four more killed in Ukraine as Russia steps up energy strikes",
@@ -175,8 +65,28 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T14:44:00.000Z",
-          "rank": 15,
-          "rel": 7.3
+          "rank": 12,
+          "rel": 7.2
+        },
+        {
+          "title": "Russia expanding foreign military recruitment to avoid mass mobilization, Ukrainian intelligence says",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0pFSm5UZzlQRkp0alpLWlFiaG1kWEJRTGx4Q2tEem03WWJBVGxySW9LNDR4bGhwMmoxbWItSEJNNWRTY0NVV2NVSG1jbjB6cnZhY2Y5cHloTU8zOVVuelRPaXpmWlcxaEs2b1RIZGpFR082eF82UmhfRVNxek5SbTdxN2d1anFEQ3plTjU1LXZZSkJZbGw4VVFVaWFsWmR1aWVwQ01nNmFmX2JTak9EbFd4dkRmb1c0TkhIVWtaZ25Bc1p5ZGFEdA?oc=5",
+          "domain": "The Kyiv Independent",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:00:39.000Z",
+          "rank": 21,
+          "rel": 7.1
+        },
+        {
+          "title": "Ukraine War, Day 1,748: Zelensky — Russia at “Its Weakest on the Battlefield in Years”",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEJOTHZNYk1fUXByRTJNUTl5LXFXSThPUW5vMzJIUzEtd2l6YnpWQTFKQVQta2RZNzV0ZThKTTI1SXF2X1pVQlJCZWFaUGk0c0ZMQVV2VU9RWWVaRnFqMy1qV0FzYUdmQ2NxMTYtZTZlZGctaW5TMDBrdjV5ZXJ6b0NkSUtaWVB6aTJELTBBTm9UQ2FFcU5vRjZDQWprYXZZX1ZPS0hR?oc=5",
+          "domain": "EA WorldView",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T18:15:22.000Z",
+          "rank": 23,
+          "rel": 6.8
         },
         {
           "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
@@ -185,8 +95,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T01:05:00.000Z",
-          "rank": 8,
-          "rel": 7.3
+          "rank": 15,
+          "rel": 6.8
+        },
+        {
+          "title": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXlMS0hjdW9UN0hydkNJdFZfd193eXpBMkphQ2E0RUlJa3lfUE8tTDBlZDdMM2owSGlNRUQ4VXlEQU5TNEUzSUZzUkVvemNGQ2JJOHZDSU1qZkRGUW9vSTFDVjdHVmtabHBWb0hJX1V0ZlZSUV80Z0hUZFNtRklhTUYtMkRldWlGdjVTQzE0cU5RdHdvcHRRajYzVkNrakpQQnJtZ0JB?oc=5",
+          "domain": "The Kyiv Independent",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T22:16:40.000Z",
+          "rank": 30,
+          "rel": 6.6
         },
         {
           "title": "War in Ukraine: Russian strikes target Kyiv's essential infrastructure",
@@ -195,77 +115,53 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T11:05:18.000Z",
-          "rank": 20,
-          "rel": 7
+          "rank": 26,
+          "rel": 6.6
         },
         {
-          "title": "Oil Depot on Fire in Russia’s Dinskaya After Ukrainian Drone Attack",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rejQ3dTRjVWM2cGIwMDVWSFB0NWI3Qzl1a0JkMjIzT2kyNkU2VFhJa0RmWDdHMTYzQ2lxZjZ0OFp6NmZsWFBfLUtZUQ?oc=5",
-          "domain": "Kyiv Post",
+          "title": "Russian crude processing plunges to lowest level since late 1990s as Ukraine drone strikes intensify",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVTZfSkF6TGg4WEdQeHVWQVdzUjBtME52RzNCTHpwaGZhX1FIcmtZZkRtM0pvNDZfX24yMFVtSXp1OU5uejZkcE1XZ2gxYW12VWp4Y0hFLXBpMVQtTVpZVFc4X2NDdHYtakhLQVpCT1VfUFY2NUN0VHFyalBKRUZxQURSZzlVR0dyLUhlU0hfZW5yNVJwc2g3VXFHSzhBY0pSelJQdFlfRjBJc05wNHNEQ2FGT2huV3JvRHd1bW9IVDBpeXdWeDJSYTR4VmR1a3hR0gHWAUFVX3lxTE5KMUNJMjhTR1F6a0x4akpTSDF5YWJZbUFwQzlSSklhQTZsbTR0MDIzSHMzdnZXbTJJYzFKVFJ5eFFQZ2ZaMHhkWjBlN000a0Jja25fczFDUVBjVGJOWkFVTVYxaGZ4bGR2cW9zWXpVSXNaVUpWUHg0QlJtSWZScDdUWDljWXU1M2pGWXVHWTI3Ul9HMU1WOW5RTWdqWmZxLS0yakhkRlJZUENPcGVyRmNPVFVMdV9STkNiNXpOaTlvNUJYa1pXT2F6WkNNQ055VW1lRHl1ZXc?oc=5",
+          "domain": "ThePrint",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:35:18.000Z",
-          "rank": 68,
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:27:36.000Z",
+          "rank": 61,
           "rel": 6
         },
         {
-          "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON285cjM5RGJBa2ZRY0pXeUlqcVM0d1hqMnpBMDd4VmZwRGt2bDVkQ2ptS3Nhb1Q1c2N5ME54dFdLODdEY043c0x1WlNPM0puMl9jNjVIWlhWSzgzZnNnaGxCa0ZJMHRPMkdQRWVRMHhrcG8zblZ3bVZ2aW9IMTNUb0lkNzVyMnlGQ1FNTGs5a3pBSTFQMWl4VWl3RmZoQ2xEZUZwUmllZ0IyMkg4aENfOFhubnc2cDZyV0xkcjZIYWZzSlBXbWtBM3JwNzl3MTdtMHVQLUU2U0djN0FROUJmUWdfeERSOWJJUmtIZmdZdnBOQdIB9wFBVV95cUxPSkF2YklDN0oxZE1UU3FwNmZZc29Id1o2M0hKbmZjWHZpc2NHaFRQeUk4RHR4d2JibkpaaUxRQ0Q5NXpfRVZJUHBxN0R1X21ySmpBUmk4N29YQ0xwVU1oZHlKLW1QeUQyT1IxSVdQQzI1VU1BVXJXc3VXb1YyQWhNOTg4VzFuVzhiYXBuRTNmRzc5MW1wbzNsUUdSal9obG5yZFNiRnpTR0N1UTVISldWUnRjR3pOalpKWDJvTFhGMk1GY3ZOYmVjUGRKZU15QVRYY3Z6ampmM0VhV2hkWXlkVklRUHQ2TmE2NkJyOUxMVGQ4WDFYbUFN?oc=5",
-          "domain": "Meduza",
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazJyMnlVVDljVUNndllFYVlSWXRUUzZZZTlGazNRcGVXS3hIZ0Yyb1JUU0JHTkZIb2o4a2x2S3QtSUNTNUtMdmlMa1h0MV96blFTVW5MUWtGdUVDRlBteWFTUXQ4Z3pGX201ZVY1b2Q4ZW96dElGVV9PeUt3V3RRQzlxNnowMUw2cFhBOTVtNmo3VnZfZ2xaNVJqQ3ZjZlYySmJ6TUFoMGYtdDhNY2NnMw?oc=5",
+          "domain": "The Guardian",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T20:28:00.000Z",
-          "rank": 93,
-          "rel": 6
-        },
-        {
-          "title": "Burnham sends more Storm Shadow missiles to bomb Russia as Zelensky’s London visit stokes war hysteria",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ3B6bW0xV3B6TEhRT0w5ZkdXaGtaREp6X01vZFFidW15WUE1aUFPNGFwY3Q0bDdtbWFCMkVPRGxRa1NpUGliRUVEeU1WaG5YcXhOd1BOTHZvaDNNR3AwQl9EQmx4TEFk?oc=5",
-          "domain": "World Socialist Web Site",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T19:15:41.000Z",
-          "rank": 74,
-          "rel": 6
-        },
-        {
-          "title": "Ukraine records first head-on downing of Russian jet-powered drone via AI-driven interceptor",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnRtYWhVaklOUGY1dWdaVDJ3TUhXeXg2bDk1cHlpQk5SV0s3UEZFM1h0b3VhVUs1Tjg2VjgtSzgxYnRVTmJOaVJvNmlVZVc3amxiaEhZWGdlYVNTWUNmSlhNbUtSLU81MklETnNvYXI3VUh1ZVFJR1JkeVAyUGhSSi1HUzAwTkVPZlktZGFEYmlvMndtRmFtVl9TM2tyb2xHVFVlaFFUdW5DZm10aEFfWUFuaWpRb1pIazU4?oc=5",
-          "domain": "Gwara Media",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T15:37:59.000Z",
-          "rank": 88,
+          "ts": "2026-12-08T18:54:00.000Z",
+          "rank": 9,
           "rel": 5.9
         },
         {
-          "title": "Ukraine Sets New Record With Over 51,000 Verified Strikes Against Russian Troops in November",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzFSQ1U4bmJRZW81dFc2QWhCNzVUREItZm90cVN5MlFVUU9QVUp1TFczcUNVbktxZHJ0THVrM2VxUFduMmJmQXJzQm1JQXhiQ0pMeDhCX1lGQktIQlRqc3hWb2UyR2t3d3FubmZqZmZsQmlST2d0UllPUmhWdjRuc3FmSDJLN2RpZGctbjQxOVlGcVN4TXVqZVVIcVpsandCSVlocUlKNGFtc3pkek52a2p2ZElTWmRzQm9oZmVJdnJBUXdzUzNCSmhiSm9aM0dBTTZBYQ?oc=5",
-          "domain": "UNITED24 Media",
+          "title": "Ukrainian company develops multiplayer combat simulator to train commanders, drone operators",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFdwaWZoZE1TUXVwcko4SnprVTVRX0xMWkJnaWdpUjV2TXdORGJYVDNPZUJwVWwxSDhzY1F2QUZlOUNwYkZYSkxRbFpYT1ZsenAxS3AwMmpuV3cwdzFRbmtPbXZyUzlWSnM3Ym9qdnVXMGRSZUE2VXFMUnUwdXp2Y1ZuZVU2dWxjVlowbTlrblozcElfOGhaaVhibEswUVZVa01wVmZsSDQ5YVF3RkFtRE5NTnkxRjR1LXVxNg?oc=5",
+          "domain": "The Kyiv Independent",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T09:48:12.000Z",
-          "rank": 47,
+          "date": "2026-12-09",
+          "ts": "2026-12-09T00:38:15.000Z",
+          "rank": 67,
           "rel": 5.9
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "gdelt-timeline+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:20:10.809Z",
-      "count7d": 349,
-      "prev7d": 1593,
-      "capped": false,
+      "source": "rss-articles+unscreened+rss-counts",
+      "fetchedAt": "2026-12-09T05:47:14.959Z",
+      "count7d": 22,
+      "prev7d": 15,
+      "capped": true,
       "surge": false
     },
     "IL_GZ": {
       "query": "(Gaza OR Hamas OR Rafah OR \"Khan Younis\") sourcelang:english",
       "granularity": "day",
       "timeline": [
-        {
-          "date": "2026-11-09",
-          "value": 34
-        },
         {
           "date": "2026-11-10",
           "value": 56
@@ -388,7 +284,7 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T16:00:00Z",
           "rank": 5,
-          "rel": 9.7
+          "rel": 9.5
         },
         {
           "title": "IDF, Shin Bet announce strike on senior Hamas terrorist in Gaza",
@@ -398,7 +294,7 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T07:30:00Z",
           "rank": 1,
-          "rel": 9.7
+          "rel": 9.5
         },
         {
           "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike",
@@ -407,8 +303,8 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T08:48:59.000Z",
-          "rank": 37,
-          "rel": 8.3
+          "rank": 36,
+          "rel": 8.1
         },
         {
           "title": "Israeli strike kills Hamas military chief in Gaza",
@@ -418,7 +314,7 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T16:00:00Z",
           "rank": 4,
-          "rel": 8.2
+          "rel": 8.1
         },
         {
           "title": "Israeli military kills chief of Hamas armed wing in Gaza strike",
@@ -428,7 +324,17 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T16:00:00Z",
           "rank": 7,
-          "rel": 8.1
+          "rel": 7.9
+        },
+        {
+          "title": "Israel says it killed Hamas commander in Gaza strike",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVcwSEtucE1jT0VmVU9hS2R6Q0Z0XzE1UXMtZ0p5Z3hzak5FZ3oyNmw3UlBGX2FuWjU0cWV2SnlPRVNfS3ZzSlBhUUVuNHVYQkRiZkNJSi0wZEFBZVpkMTdVYnFtMjBXejgxQVk0VFY3dmhRVVNZOElWdFR6cDhDU3l3Y2V0Vlo30gGOAUFVX3lxTE12QUk1WERwZlktUnRMNi1vR2R1RjZNUzRPd3BIVmg3d1ZvT2J5UEM5dERFVXBxUWkzMW9NTHRfSnQ0R0FOS05JZm1ERWZvVVFCWFV1N3ExYm5jb3FWZVBLbzRibHRGVFNOWEhuVXpkdENiTlRtOXczWUtZWTdmREFCTG9fRUxTSEZyV1FHOXc?oc=5",
+          "domain": "The Hill",
+          "country": "",
+          "date": "2026-12-06",
+          "ts": "2026-12-06T22:19:00.000Z",
+          "rank": 94,
+          "rel": 7.8
         },
         {
           "title": "Hamas military chief killed in overnight Gaza strike",
@@ -437,8 +343,8 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T12:17:02.000Z",
-          "rank": 44,
-          "rel": 8.1
+          "rank": 45,
+          "rel": 7.8
         },
         {
           "title": "Hamas confirms Israeli strike killed military chief in Gaza",
@@ -447,8 +353,8 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T12:14:41.000Z",
-          "rank": 61,
-          "rel": 7.8
+          "rank": 59,
+          "rel": 7.6
         },
         {
           "title": "Israeli strike kills Hamas armed wing leader in Gaza",
@@ -458,7 +364,7 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T16:00:00Z",
           "rank": 0,
-          "rel": 6.9
+          "rel": 6.7
         },
         {
           "title": "Israeli military kills chief of Hama armed wing in Gaza strike",
@@ -468,7 +374,7 @@
           "date": "2026-12-06",
           "ts": "2026-12-06T16:00:00Z",
           "rank": 2,
-          "rel": 6.8
+          "rel": 6.6
         },
         {
           "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza",
@@ -477,8 +383,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T15:55:32.000Z",
-          "rank": 1,
-          "rel": 6.3
+          "rank": 0,
+          "rel": 6.2
         },
         {
           "title": "Mladenov: Kosovo soldiers in Gaza will be engaged in mine clearance",
@@ -488,23 +394,13 @@
           "date": "2026-12-08",
           "ts": "2026-12-08T17:15:00Z",
           "rank": 3,
-          "rel": 6.3
-        },
-        {
-          "title": "Freedom Flotilla Coalition plans 2027 voyage to break Israel’s Gaza blockade",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFliMGtVbnA5Z3VqWVpBTk1wNlo3cHJYcG1pU3lXVHVadHhDXzI3ZjlCOEM5eFdlRWVPaTVjdXNqWndnRm9oaGhySERjX2hmS2w4Y0tkLVp6Vzk5YWZZZ0J2d2F4SmFrR1dRcUN2SmwteUZxamhSVXNsY0F5bVRLbnBpSHh5NUE0cE41SzlCUHJCckgtUlRsWDM5SlF4Wjd1Q2hYUjFQaUNRWTJCWFVSQ1VXSG9uaXdkRVFxX3NR?oc=5",
-          "domain": "Anadolu Ajansı",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T15:52:53.000Z",
-          "rank": 4,
-          "rel": 6.2
+          "rel": 6.1
         }
       ],
       "screen": {},
       "screened": false,
       "source": "gdelt-timeline+gdelt-articles+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:21:26.986Z",
+      "fetchedAt": "2026-12-09T05:48:01.250Z",
       "count7d": 222,
       "prev7d": 1429,
       "capped": false,
@@ -512,23 +408,119 @@
     },
     "IL_US_IR": {
       "query": "(Iran OR Hormuz OR IRGC OR Tehran) (Israel OR \"United States\" OR Navy OR Strait OR tanker OR missile) sourcelang:english",
-      "granularity": "week",
+      "granularity": "day",
       "timeline": [
         {
           "date": "2026-11-10",
-          "value": 23
+          "value": 401
         },
         {
-          "date": "2026-11-17",
-          "value": 30
+          "date": "2026-11-11",
+          "value": 227
+        },
+        {
+          "date": "2026-11-12",
+          "value": 179
+        },
+        {
+          "date": "2026-11-13",
+          "value": 37
+        },
+        {
+          "date": "2026-11-14",
+          "value": 29
+        },
+        {
+          "date": "2026-11-15",
+          "value": 20
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4
+        },
+        {
+          "date": "2026-11-18",
+          "value": 41
+        },
+        {
+          "date": "2026-11-19",
+          "value": 65
+        },
+        {
+          "date": "2026-11-20",
+          "value": 287
+        },
+        {
+          "date": "2026-11-21",
+          "value": 128
+        },
+        {
+          "date": "2026-11-22",
+          "value": 90
+        },
+        {
+          "date": "2026-11-23",
+          "value": 45
         },
         {
           "date": "2026-11-24",
-          "value": 12
+          "value": 353
+        },
+        {
+          "date": "2026-11-25",
+          "value": 243
+        },
+        {
+          "date": "2026-11-26",
+          "value": 163
+        },
+        {
+          "date": "2026-11-27",
+          "value": 152
+        },
+        {
+          "date": "2026-11-28",
+          "value": 310
+        },
+        {
+          "date": "2026-11-29",
+          "value": 691
+        },
+        {
+          "date": "2026-11-30",
+          "value": 283
         },
         {
           "date": "2026-12-01",
-          "value": 35
+          "value": 151
+        },
+        {
+          "date": "2026-12-02",
+          "value": 114
+        },
+        {
+          "date": "2026-12-03",
+          "value": 53
+        },
+        {
+          "date": "2026-12-04",
+          "value": 81
+        },
+        {
+          "date": "2026-12-05",
+          "value": 22
+        },
+        {
+          "date": "2026-12-06",
+          "value": 32
+        },
+        {
+          "date": "2026-12-07",
+          "value": 9
+        },
+        {
+          "date": "2026-12-08",
+          "value": 38
         }
       ],
       "articles": [
@@ -539,8 +531,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T17:21:00.000Z",
-          "rank": 66,
-          "rel": 10.4
+          "rank": 99,
+          "rel": 10.2
+        },
+        {
+          "title": "Iran Escalating Attacks on Gulf Tankers: A New Phase in Regional Conflict?",
+          "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396",
+          "domain": "gulfnews.com",
+          "country": "United Arab Emirates",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T17:15:00Z",
+          "rank": 6,
+          "rel": 9
         },
         {
           "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
@@ -549,37 +551,7 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T07:53:49.000Z",
-          "rank": 4,
-          "rel": 9.1
-        },
-        {
-          "title": "Most Gulf stocks in red on Saudi-Houthi clashes, Hormuz disruptions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5",
-          "domain": "Reuters",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T13:26:30.000Z",
-          "rank": 86,
-          "rel": 8.8
-        },
-        {
-          "title": "LNG Carrier Attacked with Missile or Drone in the Strait of Hormuz",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEpSM3FtWldJcHc5VzYwcklJbUYwQTRJZ3otbjZqMk45dzZjMm4wZHRXZmNncEhEREtHbmowN3hPTlBzaFA4VTNGWTBwazVITGxGeWE3OVY0WXR1eDBGY0t5MTQ3WnJrMERKNHdPdzNkNVozLWx3Q2lZWHZZOGtvNU1NeFZtekZEN2lBVnI5YWZ5NFIxVkVIbnFUZDluUks0cWgzemlUZ0hTd0VyZXRRY1FuNA?oc=5",
-          "domain": "Data Portuaria",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T09:25:20.000Z",
-          "rank": 61,
-          "rel": 8.8
-        },
-        {
-          "title": "Iran to strike US bases, Israel and targets beyond region if war resumes, army chief says",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoY3RvT0NTRzIzeXZCWG1taktOYU1wV25weDR4SGRHSDdQTEZaZGwwNDRjaGZ2U21NRDVTZkNSSXpDSmU2NkVqWi11T3hra0FNc2c?oc=5",
-          "domain": "Iran International",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T08:30:08.000Z",
-          "rank": 87,
+          "rank": 9,
           "rel": 8.7
         },
         {
@@ -589,38 +561,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T03:41:35.000Z",
-          "rank": 12,
-          "rel": 8.7
+          "rank": 29,
+          "rel": 7.8
         },
         {
-          "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeWM0cGh4NzU3dTZWal9lSDZ5TU10MXc2RjV4RkdQSDBrUTlEcDZROTM1SXZ5ajAzLUZxbmg0akFidUhMZFJJRXM4V2ppMkVjV0M0N1ItSndpekdhekxRTWhJa1FiMnpvZ3dQZVVOV2lYNGZFVFV6Nks1aHRBUdIBgwFBVV95cUxOaHJVV25NZDFRU1ZjY2pTNkxId1BjdzdkTnpuaUh5bUd4Slc4bnJNTHgwSlpTZ2NNUTB4U1BpN2FoNDdCM2s0SzVEU090LWZiYk84SFduQnNWckpsNS1KSUdzTHFjQWlkSDNFRW5zTVJnNm8td2dUR2dWY2pMcDIxOUNWbw?oc=5",
-          "domain": "CNBC",
+          "title": "Qatari Q-Max LNG carrier hit as vessel attacks around Strait of Hormuz cause at least one death",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcEhsSTFxQ1VYYlowVHdBbW9RVVdSR21RUXBBSTVydWFTZmNydENBNW1OVHJYbTN2d1Z1b0NJQjRpblZNQzBjb3NxYXdkZVVMMmZuTVA5LUs1VE02TmY4M3pKcXBGTXl2UTY3aEp2aUd4cE5CUlZvQ0duUFpWSlFDc09YV3ozMnIydExHN2h1ejJSRzRFMXVxMU82NWlKQVU4Tm5OZG5za2oyRGFuUjUtTU5SWlEtbEJkU0lTNWNnMVpQczRhWnRIOUt3anVpRDg3WVVhZFV5T2laeTI4NDJN?oc=5",
+          "domain": "Riviera Maritime Media",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T06:31:53.000Z",
-          "rank": 28,
-          "rel": 8.1
-        },
-        {
-          "title": "Bessent threatens ‘devastating’ US response if Iran attacks its forces, allies",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXh4cy04VV94cndPTXlJV2RxWWkzT1VwTm9yNlhHZXNISFZqaWhxb2Q4bEplYVZCVUFIM19OOHhIclBpLW5qd0RwNVlsUVB0NUpLSVRzRDBkMFpzLUFWRjJFalMyYUVzRWNqZ0toTVJRSzF5ZU12SHBvT1dtLTd3YlU3czhwNmZKZ2d0TFRZQW5HUk90THVxSk5BcVhMT3BTQnpub19LSy1pRi1Bc2l2UENCOHptQ09nX2hIS1praw?oc=5",
-          "domain": "The Straits Times",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:01:00.000Z",
-          "rank": 1,
-          "rel": 7.9
-        },
-        {
-          "title": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWZFaVU5dllhbVN4NWZ3NnN4cXp6MzFqUW54b1ZlUDQ1YkdGbGU4SWR1SEdha2JQVk5ZMWQ3UHBLa0pQbFVuaUJtbGdDdVB2c25XUFJ2N2VLV3RqWVV3RjQxVVVNR0N5bFlLY1FzOFRWWmlYVmoyN0NrTHR3WHJPSkxRNzlJT3gyY3pJajZFVzg0RURnX0xCN3RXZ1Y1UFhRRWhHWnQtN0RfRHJjS1ZGM1p3azBkYWw4VWU5ZWVkcTJSNEVZ?oc=5",
-          "domain": "Middle East Eye",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T17:44:00.000Z",
-          "rank": 39,
-          "rel": 7.9
+          "ts": "2026-12-08T18:12:54.000Z",
+          "rank": 3,
+          "rel": 7.6
         },
         {
           "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
@@ -628,19 +580,9 @@
           "domain": "Windward",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T19:07:30.000Z",
-          "rank": 3,
-          "rel": 7.8
-        },
-        {
-          "title": "Chinese experts traveled to Iran to help rebuild missile, drone production, documents suggest",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWk1DdS1vUGRrb1BVcXVldVlTMlNhUUNhdGFRQkcxU0F5bGRaU1pWOUc4MnhUakF2SHp6dlBSYW50TWs3WHppcmhUR1BvNE0xS0xnUG5JY2s2SkxQak0yQWxyQ3Q0OHExbUVLdklXajVONHFwRWx5NHJxaGRhQ1M4bmxORWVkU2lmZ3lYajd4dkNUX1k2bURhQ2V0LXNlN2ljZjFhS3U0QWZPTC1raTNjb1EybHp2c2lQX0dyOFRUTkMzY0tQczZ6NjA5TGNIcnFfaFVz?oc=5",
-          "domain": "The Times of Israel",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T07:34:05.000Z",
-          "rank": 42,
-          "rel": 7.5
+          "ts": "2026-12-08T19:17:14.000Z",
+          "rank": 4,
+          "rel": 7.6
         },
         {
           "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
@@ -649,17 +591,67 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T19:21:00.000Z",
-          "rank": 36,
+          "rank": 33,
           "rel": 7.5
+        },
+        {
+          "title": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWZFaVU5dllhbVN4NWZ3NnN4cXp6MzFqUW54b1ZlUDQ1YkdGbGU4SWR1SEdha2JQVk5ZMWQ3UHBLa0pQbFVuaUJtbGdDdVB2c25XUFJ2N2VLV3RqWVV3RjQxVVVNR0N5bFlLY1FzOFRWWmlYVmoyN0NrTHR3WHJPSkxRNzlJT3gyY3pJajZFVzg0RURnX0xCN3RXZ1Y1UFhRRWhHWnQtN0RfRHJjS1ZGM1p3azBkYWw4VWU5ZWVkcTJSNEVZ?oc=5",
+          "domain": "Middle East Eye",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T17:44:00.000Z",
+          "rank": 65,
+          "rel": 7.3
+        },
+        {
+          "title": "US-Iran war not over, experts say, as Hormuz attacks continue",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5",
+          "domain": "The Jerusalem Post",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T15:42:22.000Z",
+          "rank": 74,
+          "rel": 7.2
+        },
+        {
+          "title": "European gas surges after Hormuz mines and LNG tanker strike",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTZ5T1hzV0w3YWE0TXRLcDA2OFRBdjZORnVFWVZUcERYUVZHS05pTldFcHpaS3JRcWIxSDhFRlBaUjM1YmNhNzYtZjVUYU5sSTBYOEVKWlBRTlYtbnZLaFFqX25WNlNMQnRSN0hUSWdfSjh5RHNtREM5WTltNFhZNFpIUTd5QWNnR2pvVUdBX0ZBMFJfeXNNV29faG1EZVpYajZiX014Zld2OThkam00TUNxZHBEVFE?oc=5",
+          "domain": "Investing.com",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T12:03:46.000Z",
+          "rank": 85,
+          "rel": 7.1
+        },
+        {
+          "title": "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbFQ0TV96eWhraUlPUUIxbm81OGNIb1NEbjFteHpPZU1QVWNwWEtfUzZQd1dibVlKRFlUU25tVk5kTVV2MXZaVmdodnN3ckNrc2JGZ2hJeUdhY29Obno4LW5mZEdSdFRZVzdKVUMyWVZfRDNfX05hM3ZvZE1oODFUOTdfQkdPVXl2SldxbjdFdjd5Y21qek4xWUhTdUttNkxSWmx3NDhjV1I3UWZxMTR6N05uQWJpSDJkTVRXTjVwVTJXMkI5X3drdVczY084Qm5nZEgwZHMxTjRCRWk3QlM5StIB8wFBVV95cUxQNFVCZDFkRXpNQUg3cHYtMGpXTXNfb0dfcnRMUU05cUF0dDltYjZtZEZvdmVseDZQSzdDRC1RRUUtS3lfZ2Npd090TERQRDlIdXdNSWhkU0t6Q0M0LUg5clpxa3hBX3UzNEJlLTFpWVhMX1RBMmRZSV9MSFVrbG45V2Q3aDEwdE9RWkgwNy1TWXdTOVpkRmR0bGJPUTFQSmN1RzB0cHdlT3J0QWZqNmw1ajBfUTI5QjdHQ21meXUzMS1fV3F0UHM2RGVTRllDbUVrN2hZS2xmRlN6NDFRT29LOER3VjFBVEpFdTdld05kdGZvTkE?oc=5",
+          "domain": "Gulf News",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:37:00.000Z",
+          "rank": 21,
+          "rel": 7.1
+        },
+        {
+          "title": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
+          "url": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
+          "domain": "wmal.com",
+          "country": "United States",
+          "date": "2026-12-07",
+          "ts": "2026-12-07T11:45:00Z",
+          "rank": 2,
+          "rel": 7
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:13:28.283Z",
-      "count7d": 35,
-      "prev7d": 12,
-      "capped": true,
+      "source": "gdelt-timeline+gdelt-articles+rss-articles+unscreened",
+      "fetchedAt": "2026-12-09T05:39:51.596Z",
+      "count7d": 349,
+      "prev7d": 1993,
+      "capped": false,
       "surge": false
     },
     "IL_LB": {
@@ -667,20 +659,20 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 10
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "value": 9
         },
         {
-          "date": "2026-11-24",
-          "value": 24
+          "date": "2026-11-25",
+          "value": 28
         },
         {
-          "date": "2026-12-01",
-          "value": 57
+          "date": "2026-12-02",
+          "value": 53
         }
       ],
       "articles": [
@@ -690,19 +682,19 @@
           "domain": "Al Jazeera",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T20:34:21.000Z",
-          "rank": 14,
-          "rel": 8.9
+          "ts": "2026-12-08T23:40:03.000Z",
+          "rank": 0,
+          "rel": 9.4
         },
         {
-          "title": "Hezbollah supporters clash with security forces near government headquarters in Beirut",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2ZVRlJjS0ZrNzZjaUlYS2N4UGFnWGlmQVMzYnhhTWFDanNhT1pDaTZXVHhVcHd2RVMwdzNYY1NTSUxkOUxtMUVoZFA5U2VRN1BTOE4zU2ItNFh0aGNvbDBGbnI5bmROZVBHMGVRRmRwWXlIWGZIalV0T0VWc293T3JLUjFDMGo1VVUzb3V1Q1hvc2RvdFIxd3R0X2diUk1TUHFTLUtsTm1UY1JXZGhfUVNVc25Cb0xPMVpDS1R2UkpJV2Uzb1ZwTk9oOA?oc=5",
-          "domain": "Anadolu Ajansı",
+          "title": "Video: Hezbollah supporters clash with Lebanese security forces",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOUtUd2pjUnJUZ3lTaHVGejZucDRfY3RhNnhGVDZUY0NveV9mOGw1eDZMaFJnX2JBZzlDS3R1clZRdkNoc1VTWGlCX1hqbEk0c1RUTGNBcExmVldTZ3JXN1pfYThwaUh2eG1WZFI5dENUZlFQOWNhdktDT3c1bWl4Z28tTWVUQUZsdzVPUEd5QUl6STlnT0E?oc=5",
+          "domain": "livetube.tv",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T00:39:29.000Z",
-          "rank": 20,
-          "rel": 8.3
+          "date": "2026-12-09",
+          "ts": "2026-12-09T04:55:21.000Z",
+          "rank": 80,
+          "rel": 7.5
         },
         {
           "title": "Shafaq News..Hezbollah calls nationwide strike over explosives case referral",
@@ -711,8 +703,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:37:01.000Z",
-          "rank": 40,
-          "rel": 7.8
+          "rank": 61,
+          "rel": 7.3
         },
         {
           "title": "Govt refers weapons case to top court as Hezbollah seeks ‘renegotiation of entire power structure’",
@@ -721,18 +713,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T16:42:23.000Z",
-          "rank": 8,
-          "rel": 7.6
-        },
-        {
-          "title": "Lebanese army closes roads leading to Grand Serail, Hezbollah denies calling for Wednesday strike",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR1B0X1BQYnZpbHByX0dYWFNVeThHZGViTmp5MmZDaEJGX0Y2REh5bjFrQ04wUjRNZDFJZXUtc2hycGxaQ2c2aExxcE5Pc0xIR2NDVUhvalh6ZVkyeTNnTzE3enJQa2lHdTBkYnlSU0pXMUItbWg0NG5uZ2dpQXRKYW9LZDY1cnN2V1dNMHNyMnV0MTFMOURzUHJPOTlqeF9WM09XaVM0dk4wRlVKSU5mZFU5d3RQcXVUaW9pUWI0UjVSUFlDc28wdWtNS0VXRHlZbC1iWGpn?oc=5",
-          "domain": "وكالة الانباء العراقية (واع)",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:24:16.000Z",
-          "rank": 70,
-          "rel": 7.5
+          "rank": 17,
+          "rel": 7
         },
         {
           "title": "Hezbollah calls for strike, protests across Lebanon on Wednesday",
@@ -741,48 +723,68 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T17:40:12.000Z",
-          "rank": 18,
-          "rel": 7.2
+          "rank": 32,
+          "rel": 6.5
         },
         {
-          "title": "Hezbollah calls for nationwide protests as govt presses explosives case - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHJ2OTk1NWszQk55eXU4czQtbFBZN2gwVHp0Uy00WC1qV3ByZ2VpVHdrOFdRVG5nSWFVQzRqTVV6MHVwakx1RktydW92ZU1TbEdnVVBsRmUtY0ZsWEdZLWNPcTVOWUF1Slp5OHVQZHRrSzlmTXJnalJaT0ExRkh0YXBOWkhmRmZPcFg5bkxDMVRHRGx1eEkzOTFPdGN2cDVFSlR5SEJaQmN2QnZ4OGc?oc=5",
-          "domain": "Al-Monitor",
+          "title": "Hezbollah supporters protest after Lebanon president vows to press explosives case",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkJnbzRZanExanMtTFRfVUVqOUx0X1JfZEcxYTlheEdmZFpjT3VJZjJCZEJBdjZ3X3FKcVlnTTNCbUZNY1FOeVNneVQ4Z253aFpDaUNEaHRkU0Q1OHhGN3oxOEtQeGpkb3kzYkJSRzRoOVdUVTcxckY4SFV2QlJLOHJEQU85WjdJaHF4aDdGbUhra1EwRkUwSVZyb2ZvVVhWZVJyWW5kbnJjOW9rSVZhSDRhbzRYYzJZZmFMTUtNLXk4dw?oc=5",
+          "domain": "Bangkok Post",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:30:27.000Z",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:45:00.000Z",
+          "rank": 2,
+          "rel": 6.3
+        },
+        {
+          "title": "Lebanese parliament speaker warns Hezbollah explosives truck case could threaten civil peace",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2xCYXFneWswX0lNRzB3Rkp6NHlCNVBsSFoyVEFlU3A0azdZVUFZN2pVZzNfcHNiM1pEMW5WR2c3a1Y0QzBUd0ZfOVJfV1ZtUmtGUy1ubVFNRk84eVA4eEVCdkc3WDRINzViTkxSWmswWW9QekdyR3NsZDhWY0pLcTRzYTVCT04zV2JhaWVKUUhra1VVWjFqbkpCaVJrdmx3S0EzblJERUc1SmhhNUNVRHYyNW1rY2pGRmN6N2VzdUxPbkxsV2NkdUNTZ0ZqbDFhZHZ3?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:02:33.000Z",
           "rank": 4,
           "rel": 6.3
         },
         {
-          "title": "Biden’s Lebanon truce broker: Trump bid to shortcut Hezbollah disarmament is ‘road to nowhere’",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2xRbjJvbnQzWFVmZm00MXM5SkU1QmxRMEsyQ1owSTlSb1g5M3cwR3A1NnpvT1FIY19TM3dUYnNBWEFwa3RyOGFSeXhOOU4wMFJGVFdYdWljOXcxbzFSOUJtMF83bjgxdkY4c0FBd3d4N3VGbFM4UFBYZkg5RjNNN3d5SERfcHRLaDkyeGM2Q1lma2huVmVPTkYtZUtzamFka0FlTHYwWFNZMVBuMjkwX0RGZUxIQ2lyZnluVVhn0gHDAUFVX3lxTE9SaEplenpNOUNhSy1BRGpsRVNQbk53TVFaek43Y2ZlNGM2eVhxM0t5dGdDOHRGTHFnVG9IalEyTmc4Ukp0SVZQNVZ3X3RCS21GajFhZ1liS1RWbzg1RGdrcVBxcXZzNzBZcC1Vbl9GR3hxOUpuV1BJNnBNVm83ZGVvcWFza3VNajJ1R3N2MWtvblo3TS1hRnl3Uk1oOFU3X3djeEJscDFnXzZUdXh6ZDFYU0lyYXhldl91UFVtUGhDd0E1OA?oc=5",
-          "domain": "The Times of Israel",
+          "title": "Hezbollah supporters throw flares at security forces in Beirut",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03U0M2d0RIN2E0MlR1YnZXNVpkOUMzRmhpVEZEWUdzVmZDNW5hcFZoT3ZGd1RWM0xjcEM3N05HR2ExRnNiZ0IxLU1la1ZKZG9HeTZET0dONXNkNVZqUGZPdDRHbDc4cEU?oc=5",
+          "domain": "Reuters",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:34:29.000Z",
-          "rank": 5,
-          "rel": 6.3
-        },
-        {
-          "title": "Aoun signs decree sending Hezbollah explosives case to Judicial Council",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelhCdVRGWjFJNmlqV2dVZDk0dVpmcFk4NkdWQ2JHMVZtNUgtUjhNQXdFeFN6NktONWV2SU9OMlFma3NxUkktU2JkTzJNTWo3OGJMZk8wM2d5dFQ2ZHhqWmRLSlpnOFhxeWJGVm5vVHYtZGVwU3dVODB2b29DQjZrcmVHT2ljNzk4TE5FNWpreDJqc0hlaXVneXhXWUtNWHQwdU9mcHVEWS1ncTRtUEJHRzJVclE0Mkk?oc=5",
-          "domain": "Arab News",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:05:16.000Z",
-          "rank": 9,
-          "rel": 6.1
-        },
-        {
-          "title": "Lebanon's President Defies Hezbollah Protests in Explosives Case",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE53cVNBbDJpLVdoMGVlUG5SMTN4MnpkOXpiSDlQOUxEN3ZHZ3VGVDNoMmRxSENsNk5Ra2VFOVZDYjNfUQ?oc=5",
-          "domain": "الحرة",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T20:26:45.000Z",
-          "rank": 12,
+          "date": "2026-12-09",
+          "ts": "2026-12-09T04:27:53.000Z",
+          "rank": 58,
           "rel": 6
+        },
+        {
+          "title": "Hezbollah calls for strike, protests across Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUEyamxCX1gzTXVETkZpekgyN0xXeEdJMS1WU00tbEt5YlltZVJTRS1BaGUzd0xIX0FYZlM2amg2MTZLUmFYdXFtalBvMUFaRlM2Uzh6Y0luTGRVekE4Z19IeTJCb3ZLRENFUHEwLXdRczlVSjNoWTNxWjc5clFGYWx1dzEyR21fMmd4TQ?oc=5",
+          "domain": "Dawn",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:47:34.000Z",
+          "rank": 56,
+          "rel": 5.9
+        },
+        {
+          "title": "Hanukkah on the front lines: Inside the IDF’s ultra-Orthodox battalion in Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLbkhwbWltNXl3ak43a0pZZ0Rib25uam9XM3pFQTBSZ2M4VXBwVDcwZ0JHQ2RRdVJQczN2amhLYVpyd1k2cmh3V0txemJidi1HWGw1ckFnQkQ1eTNzMEpmSVBMOFNfWGM?oc=5",
+          "domain": "Ynetnews",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:47:42.000Z",
+          "rank": 92,
+          "rel": 5.9
+        },
+        {
+          "title": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXFJenV6ZUFKdmwzd0ZqQzltaGhHTXJaallXMXBPV0NiUFRYZGRZOXFwR1NIUW1hRnk4SFBSbjZ3VjlqWFMwVWJydWtwSWp3ZUJmR3h5QjJudmlWU1J1NFBWQk5JdkJ4Ykh0M3VjVDA0dTMxcFNwODMtbU5XRFo4a1JIZHBrQQ?oc=5",
+          "domain": "Yahoo News Canada",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:41:50.000Z",
+          "rank": 86,
+          "rel": 5.9
         },
         {
           "title": "Hezbollah calls for strike and protests across Lebanon on Wednesday",
@@ -791,26 +793,16 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:20:00.000Z",
-          "rank": 49,
-          "rel": 6
-        },
-        {
-          "title": "Aoun defies Hezbollah protests, signs explosives case referral",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVY5cl94ODZ4UFVJWExxWGc4cHQwVHdwVkdEb0puQkhGX2tLaW9QRG9IajI1VFExSXhwMXVkb0kwU3hKY0VzQUhnT1RxTVVWOUNyWG1hOFZmSEk3VGJWODgzUnVLVGRJSWxxNGg5ZDBNU1hNSjVqcnBrdTMyVTVFRndFYmRkTGJWYmF4YXpJMndQZ0Q4?oc=5",
-          "domain": "The Arab Weekly",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T13:39:52.000Z",
-          "rank": 10,
-          "rel": 5.9
+          "rank": 68,
+          "rel": 5.8
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:17:53.931Z",
-      "count7d": 57,
-      "prev7d": 24,
+      "fetchedAt": "2026-12-09T05:44:25.722Z",
+      "count7d": 53,
+      "prev7d": 28,
       "capped": true,
       "surge": false
     },
@@ -819,20 +811,20 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 1
         },
         {
-          "date": "2026-11-17",
-          "value": 5
+          "date": "2026-11-18",
+          "value": 6
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 40
         },
         {
-          "date": "2026-12-01",
-          "value": 54
+          "date": "2026-12-02",
+          "value": 53
         }
       ],
       "articles": [
@@ -843,8 +835,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T17:40:53.000Z",
-          "rank": 20,
-          "rel": 9.6
+          "rank": 23,
+          "rel": 9.3
         },
         {
           "title": "Thai troops shelled own positions during military operation against Cambodia, MP alleges",
@@ -852,29 +844,19 @@
           "domain": "Khmer Times",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T09:35:30.000Z",
-          "rank": 7,
-          "rel": 7.5
+          "ts": "2026-12-08T17:05:30.000Z",
+          "rank": 10,
+          "rel": 7.3
         },
         {
           "title": "MP says Thai troops hit own side during Cambodia border operation",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVRMX2JtNVR4aGhpZzJsdV9fbkxxc0FIWEpGV2V4aXpPLWxCemZ2dG52UVhQcngxU1BEVW1uaHlxSi1BRUE4S25laG01R2ZnUnRmbkkxMmhlajJZb1M4ZWhITVBhMXBzaTZJZ1h4cGNseW9kMkd0WW43MnRBQzBETkZ0R0VMWDJrSC00N1RQbXJ3UGVWMmhjUTRObjJkSzU3U3hOUXVoUlNZUlROT0VWVkZfSnctVWQzUS1FTHRn0gG-AUFVX3lxTE5RVExfYm01VHhoaGlnMmx1X19uTHFzQUhYSkZXZXhpek8tbEJ6ZnZ0bnZRWFByeDFTUERVbW5oeXFKLUFFQThLbmVobTVHZmdSdGZuSTEyaGVqMllvUzhlaEhNUGExcHNpNklnWHhwY2x5b2QyR3RZbjcydEFDMERORnRHRUxYMmtILTQ3VFBtcndQZVYyaGNRNE5uMmRLNTdTeE5RdWhSU1lSVE5PRVZWRl9Kdy1VZDNRLUVMdGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW5Kc3NNNjV4MmVHZXJVZlc3ZlRIcGYtU0taRWJyMHpYOGtMOFZZTFc2ODFoRUxKZnF2Qkd2VjFYYW9WYU1GVy1DQ3o5TmY1N1I5b3J5eDJpSGk2MGR3T0p5Sm9sUnFPU3BKZkNnOEd4SHZoNGxla0JaZWV4WHVFb183TV9ROU9pb2dSNTRURExBMDJDaTBRdXNmY2NXYm9vZEtMUm5aY3paWEc5SlFCUzVDX1kySzU30gG-AUFVX3lxTE5RVExfYm01VHhoaGlnMmx1X19uTHFzQUhYSkZXZXhpek8tbEJ6ZnZ0bnZRWFByeDFTUERVbW5oeXFKLUFFQThLbmVobTVHZmdSdGZuSTEyaGVqMllvUzhlaEhNUGExcHNpNklnWHhwY2x5b2QyR3RZbjcydEFDMERORnRHRUxYMmtILTQ3VFBtcndQZVYyaGNRNE5uMmRLNTdTeE5RdWhSU1lSVE5PRVZWRl9Kdy1VZDNRLUVMdGc?oc=5",
           "domain": "Khaosod English",
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T07:18:50.000Z",
-          "rank": 9,
-          "rel": 7.3
-        },
-        {
-          "title": "Chinese and Cambodian Navies Rescue Stranded Fisherman During Joint Military Drills in Gulf of Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kWFRCU05tMk9ISUNOcGJCY3IxdURaMmxZMWJBYmxvelp1cHRKTVV0VWJ4WEFoMWpBejkzRmVSdkVtdXhHZFh1ZGZMakR6dVRycWp3VUhjRWh4TXQ3aXc?oc=5",
-          "domain": "Wake Up Singapore",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T08:30:21.000Z",
-          "rank": 31,
-          "rel": 7
+          "rank": 11,
+          "rel": 7.1
         },
         {
           "title": "Cambodia demands Thailand implement joint statement on border security, mine clearance",
@@ -884,7 +866,17 @@
           "date": "2026-12-07",
           "ts": "2026-12-07T00:47:37.000Z",
           "rank": 3,
-          "rel": 6.9
+          "rel": 6.8
+        },
+        {
+          "title": "Chinese and Cambodian Navies Rescue Stranded Fisherman During Joint Military Drills in Gulf of Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kWFRCU05tMk9ISUNOcGJCY3IxdURaMmxZMWJBYmxvelp1cHRKTVV0VWJ4WEFoMWpBejkzRmVSdkVtdXhHZFh1ZGZMakR6dVRycWp3VUhjRWh4TXQ3aXc?oc=5",
+          "domain": "Wake Up Singapore",
+          "country": "",
+          "date": "2026-12-06",
+          "ts": "2026-12-06T08:30:21.000Z",
+          "rank": 33,
+          "rel": 6.7
         },
         {
           "title": "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire",
@@ -893,8 +885,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T11:25:51.000Z",
-          "rank": 19,
-          "rel": 6.5
+          "rank": 22,
+          "rel": 6.2
         },
         {
           "title": "Cambodia Says U.S. Map Was Used Only for Border Fieldwork, Not to Set Boundary With Thailand",
@@ -903,35 +895,15 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T11:15:33.000Z",
-          "rank": 5,
-          "rel": 6.1
-        },
-        {
-          "title": "UNCLOS commission to visit disputed Cambodia-Thailand maritime areas",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGxjMTZ5TWgwWkJLMW5UZ2JlZS1QUVVONzkxSjN5bXIxRFpINHZLWnlmcEQ2V2ZlcnFhVVJsSEcxaldIYXl4NzRCc3QyeUgxY1FWZVd3SzlJbkREUGZQWVhWZTgyUlRMdW1jU1JuTDFzRmdQdkYzWU15cTVpQzFzalZLMlBIS2FhRE1vYm1XaUJ2V1BFV1BhalJCQlgzRW1fak1ORFpSOXFaTm9y?oc=5",
-          "domain": "Khmer Times",
-          "country": "",
-          "date": "2026-12-05",
-          "ts": "2026-12-05T23:40:18.000Z",
-          "rank": 23,
-          "rel": 4.1
-        },
-        {
-          "title": "Conciliators to visit disputed Thai-Cambodian sea boundary",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS0JBblFyZWxGVjVlWWtsRHFDZlNSOGtQV196RENFVGg4YVN4Q1pHOXU2WTJPWWgwTV9YZmR5WTlKVFVOQjlkeXpTOXVjTXJnbFh6bFpsSEVlNXlNZnpEc3JhdWZRMFgwaHBrWU5PaldCX1FyQkRIM0lVaXlreG1YWi1rWDNkeEV6SkpHUjlBTjhUc3Z2TzhILXYtMS1LdDU0U1NtZENFb1I5dExtdkV3?oc=5",
-          "domain": "Bangkok Post",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T03:09:00.000Z",
-          "rank": 4,
-          "rel": 3.5
+          "rank": 7,
+          "rel": 5.8
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:32:46.009Z",
-      "count7d": 54,
+      "fetchedAt": "2026-12-09T05:58:28.293Z",
+      "count7d": 53,
       "prev7d": 40,
       "capped": true,
       "surge": false
@@ -941,52 +913,42 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
-          "value": 16
+          "date": "2026-11-11",
+          "value": 18
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "value": 24
         },
         {
-          "date": "2026-11-24",
-          "value": 15
+          "date": "2026-11-25",
+          "value": 17
         },
         {
-          "date": "2026-12-01",
-          "value": 45
+          "date": "2026-12-02",
+          "value": 41
         }
       ],
       "articles": [
-        {
-          "title": "Trial of soldier accused of using classified information to bet on Maduro raid to begin in N.Y.",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3lJWW1LeE5nNkV3YkZIVWRVNXNvT2hNMElfc0FEZWl3MTB6aFNrY1FaOFgzb2pLdDl5alQzR21tbVdwbkI4YVl6ZU83QW5OaS1tcksxVEhxeEE2enEyTDNEb1h6Ykc4SFJRaThTMnNpNVp3LU56NHllOEJ4anlnQm1pZ1NGbmtCS2ZydWhYcXBXR3dscDFzZnZBbjh0QW83SUZKQWtqWVFiZTR5NC1GblJkYk5vOFJPd2c?oc=5",
-          "domain": "NBC News",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T14:45:03.000Z",
-          "rank": 3,
-          "rel": 6.2
-        },
         {
           "title": "SLB wins contracts from Chevron for Venezuela drilling operations",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE1kTG9lWkxVRUJYT01OdGk0d2hzcDFybHlHa0xIa2l0Z3E1am9qOEhuU1dVSDZ1RVR5NmpMQWNzRWZkZ2k3R1R1WDVoa296VTVhMS1DZGNJSkJ1Zjg0SkQ0WEduc0NmRi0zMGp4VlRVQndHV1V4WkhVZFp3MG5Ma2VMTHZ0UDFzd3NvVDJtQ3MyWjc1SzFjckMyVFJZTHZBS3gydjR0aXprUGVmRjVWSF96NnhRWU45YVJj?oc=5",
           "domain": "Upstream Online",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T13:38:38.000Z",
-          "rank": 4,
-          "rel": 6.2
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:30:00.000Z",
+          "rank": 3,
+          "rel": 6.3
         },
         {
-          "title": "SLB to support planned drilling restart at Petroboscán in Venezuela",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnBmTm15LVpreVJSUEJ0UmFLZk4wMDdHWFBCaEdwX3hodnZwMXBEbWdJMGtuVEpER2Ytd2NKcnBrbjF1OUVvR2pFRUQ1cDQ3UVh5NUtJeFRTVmhDYko3UTdvek1NYUs3bTQ2UGFZTlNBYXozOWpoeGZJdHJDSGpXRFhsVG04ZmxPam9LZUhBVXA2RzdjMGxXQWNIZGRxQXg5WktkbUNKMA?oc=5",
-          "domain": "Drilling Contractor",
+          "title": "Trial of soldier accused of using classified information to bet on Maduro raid begins in New York",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3lJWW1LeE5nNkV3YkZIVWRVNXNvT2hNMElfc0FEZWl3MTB6aFNrY1FaOFgzb2pLdDl5alQzR21tbVdwbkI4YVl6ZU83QW5OaS1tcksxVEhxeEE2enEyTDNEb1h6Ykc4SFJRaThTMnNpNVp3LU56NHllOEJ4anlnQm1pZ1NGbmtCS2ZydWhYcXBXR3dscDFzZnZBbjh0QW83SUZKQWtqWVFiZTR5NC1GblJkYk5vOFJPd2c?oc=5",
+          "domain": "NBC News",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T15:43:56.000Z",
-          "rank": 9,
-          "rel": 6
+          "ts": "2026-12-08T22:03:56.000Z",
+          "rank": 4,
+          "rel": 6.2
         },
         {
           "title": "SLB wins contracts to support Chevron joint ventures' drilling in Venezuela",
@@ -995,18 +957,38 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:49:09.000Z",
-          "rank": 13,
-          "rel": 5.9
+          "rank": 16,
+          "rel": 5.6
         },
         {
-          "title": "Families of Venezuela political prisoners call for liberation before Christmas",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcExyd3RfVm1rQzdLM0lfa1B1OU1tU05Kdmc3NERVVXV2aXVzTlgxQTJzaHN0YVNDV25GNDhZU2FubDlNQ3FEaTZNQjBOZVJpODVMdzdzeTc2eGVhb3ZDTWtTSnlzaHVxQUhId1BIZHdZcTE0ZlJ4RTA5alRJeXVXNXRHaFlxUlNZeUdrMEEyV3NNMUNNU2IycFUwbENTVVpWdmc?oc=5",
-          "domain": "Latin America Reports",
+          "title": "SLB to support planned drilling restart at Petroboscán in Venezuela",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnBmTm15LVpreVJSUEJ0UmFLZk4wMDdHWFBCaEdwX3hodnZwMXBEbWdJMGtuVEpER2Ytd2NKcnBrbjF1OUVvR2pFRUQ1cDQ3UVh5NUtJeFRTVmhDYko3UTdvek1NYUs3bTQ2UGFZTlNBYXozOWpoeGZJdHJDSGpXRFhsVG04ZmxPam9LZUhBVXA2RzdjMGxXQWNIZGRxQXg5WktkbUNKMA?oc=5",
+          "domain": "Drilling Contractor",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T18:50:06.000Z",
-          "rank": 69,
-          "rel": 5.5
+          "date": "2026-12-08",
+          "ts": "2026-12-08T15:43:56.000Z",
+          "rank": 20,
+          "rel": 5.4
+        },
+        {
+          "title": "US soldier's Maduro bets drew on public information, defense lawyer says at trial",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5",
+          "domain": "Reuters",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T22:41:30.000Z",
+          "rank": 11,
+          "rel": 4.4
+        },
+        {
+          "title": "Master sergeant who bet on success of raid to oust Maduro used classified information for personal gain, prosecutor says as trial begins",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnFuaDlCVHM5ZFNGUmpVS2I3UzRNWWVVS3B2U3pxSUlUVmdTQnlZZVRWcmdVU0xDT0k2TGo5bXhEUnJxWUljRDk5MExOaXBmTzNSRXpTbG02SnZoNkxndDNxb2duM0dHSkhpeVRHU0hmLTJNTm03U2JUOXh2V2NhTUszQ19LM3QxZXh3SUJKSFFFcUh1N255WHM5WDByRUU?oc=5",
+          "domain": "Newsday",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:00:10.000Z",
+          "rank": 97,
+          "rel": 4.4
         },
         {
           "title": "SLB Awarded Contracts to Support Chevron Joint Ventures’ Drilling Program in Venezuela",
@@ -1015,8 +997,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T13:09:23.000Z",
-          "rank": 30,
-          "rel": 5.1
+          "rank": 44,
+          "rel": 4.4
         },
         {
           "title": "SLB expands Venezuelan operations with Chevron drilling contracts",
@@ -1025,8 +1007,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:33:55.000Z",
-          "rank": 37,
-          "rel": 5
+          "rank": 58,
+          "rel": 4.3
         },
         {
           "title": "SLB Wins New Chevron JV Drilling Contract, Extensions in Venezuela",
@@ -1035,8 +1017,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T17:47:46.000Z",
-          "rank": 5,
-          "rel": 4.7
+          "rank": 13,
+          "rel": 4.2
+        },
+        {
+          "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1NuSFZIVWJ5amtZOWpZY2djUVk4UVpyWTQ3Xzg3X05wel9adldZaWs0R3FYRWgtUnlKOHc4cEV0RGI5bDJLU3J6WUltcHhzX3NSRVBWdkJKb3BzcnFLR0Zzc0k5ZHBERkJjc2hPMFZCQ1p5YmlRRDZhMEZCVVVZYjRPX3VaTHp0LVpVdkJ6VWgxclJoYkxDZg?oc=5",
+          "domain": "Yahoo Finance",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T05:00:00.000Z",
+          "rank": 22,
+          "rel": 4.1
         },
         {
           "title": "Life After Maduro: Venezuela Under Washington’s Control",
@@ -1044,169 +1036,49 @@
           "domain": "Next Century Foundation",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T17:55:04.000Z",
-          "rank": 6,
-          "rel": 4.7
-        },
-        {
-          "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGh1ak9rWDIwR1BmRnBodDd6bzNhcW1sSlhTSFNWdnZNV09zSmF2dzFUUjZtNjhCajgycDNMTWtsVjNhd1NTQWw2T0gyc1VxYUt0SVh5aXZsY1d4ZnFIMTViS0hlZ3FvcFRpWHN3eFNjTkV1bWJzVzhJRzl2MFFQUUV2djVhdC05MHJobUNnSk5TMVJG?oc=5",
-          "domain": "The New York Times",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T23:10:00.000Z",
-          "rank": 12,
+          "ts": "2026-12-08T18:10:57.000Z",
+          "rank": 17,
           "rel": 4.1
         },
         {
-          "title": "SLB secures drilling contracts for Chevron joint ventures in Venezuela",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZExuNzhSbzFVUFVRRENDN2NMVW91OVl0S2Q2NHVVenU2bGdEeW8tMjFVWmx1WE51WDhvZkZsWDlaclExMTVLd1JFVFdNWGlTSzM4TGdEMTIwc0RuajAxdHFfMllUZk85MDlVQUJsajdfQ3FTYWNBVFJuQXgxYnpaeXlfcE1uczV4YXpJMzVJbDJRUnVjaTltVmFJTUdvQjlzWnRRdXF2MXA0WnEycEJaag?oc=5",
-          "domain": "World Oil",
+          "title": "Venezuela: Rodríguez Calls Jan. 3 Attacks ‘Transformative,’ Thanks Trump in NYT Interview",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlFUcC1NU2ZPSm1mZUVTQUZYd0JtMGEzOGlyY0gzaEJhTVhoemIwY3p4UTAyN0RYN3ROUTNvMUNWcExWZVlGbUZhRElMZUoydkhDUzVPX0JNSWpaazZlTG81b0FtZElZSWhhVk5wRGtQbE94OGdCQTByZGNORUpHVEVfUkpKeFQ5dzJJSEluY3otQjJ1YzUyLXY2SlNMLU5VZ1ZsSVItdEVaY2F5aHN5VzBfSHZXbFFoRzhv?oc=5",
+          "domain": "Venezuelanalysis",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T14:45:10.000Z",
-          "rank": 21,
-          "rel": 4
-        },
-        {
-          "title": "CIA director says Cuba now focus of US team that captured Venezuela's Maduro",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1EyQU56QU9QY0VPS1Nmb0ZxaE04bk1PSnhQSXlVWVNhczd1WkJNekszQmV1dUlWbzdGRVB3NF9DeG00VHUyRW45M0Y0QTZjZ0NyNnd2aHpxeVZUNVM3SE9aUlNUTk1uRzkwZXBNMWhuMG5ySWtlRTEzcElJR2pfaTlCZW1SQjVnXy1VS3d2aFdjUHZZSDJnY2w5RGI?oc=5",
-          "domain": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T03:48:49.000Z",
-          "rank": 62,
-          "rel": 3.6
+          "ts": "2026-12-08T23:35:22.000Z",
+          "rank": 37,
+          "rel": 3.4
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:09:23.204Z",
-      "count7d": 45,
-      "prev7d": 15,
+      "fetchedAt": "2026-12-09T05:38:44.798Z",
+      "count7d": 41,
+      "prev7d": 17,
       "capped": true,
       "surge": false
     },
     "SCS": {
       "query": "(\"South China Sea\" OR Scarborough OR \"Second Thomas Shoal\" OR Ayungin OR \"Sabina Shoal\" OR Spratly) sourcelang:english",
-      "granularity": "day",
+      "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-09",
-          "value": 3
-        },
-        {
-          "date": "2026-11-10",
-          "value": 6
-        },
-        {
           "date": "2026-11-11",
-          "value": 15
-        },
-        {
-          "date": "2026-11-12",
-          "value": 17
-        },
-        {
-          "date": "2026-11-13",
-          "value": 2
-        },
-        {
-          "date": "2026-11-14",
-          "value": 11
-        },
-        {
-          "date": "2026-11-15",
-          "value": 8
-        },
-        {
-          "date": "2026-11-16",
-          "value": 3
-        },
-        {
-          "date": "2026-11-18",
-          "value": 4
-        },
-        {
-          "date": "2026-11-19",
-          "value": 7
-        },
-        {
-          "date": "2026-11-20",
-          "value": 15
-        },
-        {
-          "date": "2026-11-21",
-          "value": 5
-        },
-        {
-          "date": "2026-11-22",
           "value": 13
         },
         {
-          "date": "2026-11-23",
-          "value": 2
-        },
-        {
-          "date": "2026-11-24",
-          "value": 23
+          "date": "2026-11-18",
+          "value": 8
         },
         {
           "date": "2026-11-25",
-          "value": 14
-        },
-        {
-          "date": "2026-11-26",
-          "value": 14
-        },
-        {
-          "date": "2026-11-27",
-          "value": 11
-        },
-        {
-          "date": "2026-11-28",
-          "value": 28
-        },
-        {
-          "date": "2026-11-29",
-          "value": 26
-        },
-        {
-          "date": "2026-11-30",
-          "value": 14
-        },
-        {
-          "date": "2026-12-01",
-          "value": 4
+          "value": 36
         },
         {
           "date": "2026-12-02",
-          "value": 10
-        },
-        {
-          "date": "2026-12-03",
-          "value": 7
-        },
-        {
-          "date": "2026-12-04",
-          "value": 5
-        },
-        {
-          "date": "2026-12-05",
-          "value": 2
-        },
-        {
-          "date": "2026-12-06",
-          "value": 1
-        },
-        {
-          "date": "2026-12-07",
-          "value": 0
-        },
-        {
-          "date": "2026-12-08",
-          "value": 2
+          "value": 43
         }
       ],
       "articles": [
@@ -1217,8 +1089,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T23:58:01.000Z",
-          "rank": 5,
-          "rel": 7.4
+          "rank": 6,
+          "rel": 7.1
         },
         {
           "title": "China issues stern warning to Philippines over South China Sea tensions",
@@ -1227,8 +1099,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T01:41:47.000Z",
-          "rank": 4,
-          "rel": 4.4
+          "rank": 5,
+          "rel": 4.2
         },
         {
           "title": "South China Sea and China: Don’t Allow Beijing to Strengthen Military Foothold Further",
@@ -1237,7 +1109,7 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T08:14:00.000Z",
-          "rank": 33,
+          "rank": 28,
           "rel": 3.9
         },
         {
@@ -1247,8 +1119,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T07:48:39.000Z",
-          "rank": 9,
-          "rel": 3.9
+          "rank": 8,
+          "rel": 3.7
         },
         {
           "title": "The South China Sea Challenge In Island Chain Maritime Strategy – Analysis",
@@ -1257,18 +1129,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T02:31:31.000Z",
-          "rank": 15,
-          "rel": 3.5
-        },
-        {
-          "title": "China's attack on Philippines boat draws US into new South China Sea row",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPenlGRTE1czQtRjd1Qk5vTElFRHZtWWFjUzlCOFg5c0Rpdlh3Uy1hdmVlblBqb0NKN1VoTF9QQlhNeXdxdGVoa3NoRXRlUGxUeTQ3OS1SRG5OWnhXN2s4ekFhbnYyb0hNSk95TjVIRVp5WHhQTVY4Vk9MR3dfUUljSHJ6V2hvRHRGS0ZaMkIwaG91Qk52b2paMFdiYjFYVm9RcDRNbEVvbHgtUzVSVFJ3X1N6VW5wRWpEVFR4VDNSNHk4Q3ZacHfSAcsBQVVfeXFMTUlBVHJRT2t6Mld0U2tTMEowOEdZRXRUQTZ6RElNdnJaLVVoUzcwVzZibmNzbG9lUDlsb3JBN2VIUEc0UDl5LXVoa2YzNDdkM1RqUHNBdEdyR3A0ZHFmcUs2VHZGYmlqcHYxaFc4N1UxQ0ItNkw4cFB0ODlHaVBOeUJ2Nnlmd2RTemJvZUp3OXNtbWNvbGFVTjhFRXZtZDFwcklkbG1scDg2VE1JUTh0eUF6MWx4dFppQ29Bd3JFSHB4SnRUQk5qU1RBbU0?oc=5",
-          "domain": "India Today",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T14:33:31.000Z",
-          "rank": 30,
-          "rel": 2.7
+          "rank": 18,
+          "rel": 3.2
         },
         {
           "title": "EU: China's water cannon attack on PH vessel undermines South China Sea stability",
@@ -1277,7 +1139,17 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T10:52:53.000Z",
-          "rank": 43,
+          "rank": 35,
+          "rel": 2.7
+        },
+        {
+          "title": "China's attack on Philippines boat draws US into new South China Sea row",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPenlGRTE1czQtRjd1Qk5vTElFRHZtWWFjUzlCOFg5c0Rpdlh3Uy1hdmVlblBqb0NKN1VoTF9QQlhNeXdxdGVoa3NoRXRlUGxUeTQ3OS1SRG5OWnhXN2s4ekFhbnYyb0hNSk95TjVIRVp5WHhQTVY4Vk9MR3dfUUljSHJ6V2hvRHRGS0ZaMkIwaG91Qk52b2paMFdiYjFYVm9RcDRNbEVvbHgtUzVSVFJ3X1N6VW5wRWpEVFR4VDNSNHk4Q3ZacHfSAcsBQVVfeXFMTUlBVHJRT2t6Mld0U2tTMEowOEdZRXRUQTZ6RElNdnJaLVVoUzcwVzZibmNzbG9lUDlsb3JBN2VIUEc0UDl5LXVoa2YzNDdkM1RqUHNBdEdyR3A0ZHFmcUs2VHZGYmlqcHYxaFc4N1UxQ0ItNkw4cFB0ODlHaVBOeUJ2Nnlmd2RTemJvZUp3OXNtbWNvbGFVTjhFRXZtZDFwcklkbG1scDg2VE1JUTh0eUF6MWx4dFppQ29Bd3JFSHB4SnRUQk5qU1RBbU0?oc=5",
+          "domain": "India Today",
+          "country": "",
+          "date": "2026-12-06",
+          "ts": "2026-12-06T14:33:31.000Z",
+          "rank": 27,
           "rel": 2.6
         },
         {
@@ -1286,38 +1158,24 @@
           "domain": "UkrMedia News",
           "country": "",
           "date": "2026-12-06",
-          "ts": "2026-12-06T15:39:26.000Z",
-          "rank": 34,
+          "ts": "2026-12-06T15:42:26.000Z",
+          "rank": 31,
           "rel": 2.5
-        },
-        {
-          "title": "Philippines links South China Sea, Gulf maritime security to global trade",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejJpWmZuUy1valBXb3E0b1BGcFlXQkQwdlB5YWhoaW5wMVlrV3FFQ0taRkFWU3NBcklUU2NDZEx2V3pkTDBYZ2dRSGViSDlJSHVtc2I0RF9HREFCa2NvR1UtZ3dZNjVoTFp1ODlMcXc3M3NlbVdEeno5S25FMjZGU1VCWlVXRGxPdTJWX01ITnpFTlIyb2U2NUZjbnpvNmRQR2k0?oc=5",
-          "domain": "Manila Bulletin",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T02:05:35.000Z",
-          "rank": 79,
-          "rel": 1.6
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "gdelt-timeline+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:24:15.917Z",
-      "count7d": 27,
-      "prev7d": 111,
-      "capped": false,
+      "source": "rss-articles+unscreened+rss-counts",
+      "fetchedAt": "2026-12-09T05:49:33.764Z",
+      "count7d": 43,
+      "prev7d": 36,
+      "capped": true,
       "surge": false
     },
     "TW": {
       "query": "(Taiwan OR \"Taiwan Strait\" OR \"Han Kuang\") (China OR Chinese OR PLA OR Beijing OR \"coast guard\") sourcelang:english",
       "granularity": "day",
       "timeline": [
-        {
-          "date": "2026-11-09",
-          "value": 36
-        },
         {
           "date": "2026-11-10",
           "value": 55
@@ -1439,18 +1297,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T09:00:07.000Z",
-          "rank": 0,
-          "rel": 10.7
+          "rank": 3,
+          "rel": 10.4
         },
         {
-          "title": "Attack drones used for first time in annual eastern Taiwan military drills -News-Radio Taiwan International",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04V2xNMTF5b1VUeEJxV1gzZjFodmtWdFY1UUFWVDlOTEVJdkFFR1FfVjdpdFg2VlBXQ094MmxmV1JJYWVNMS1JZUhnVkdNVUtsWDFtQUhkbHp1S01s?oc=5",
-          "domain": "Rti 中央廣播電臺",
+          "title": "U.S. Pacific Commander Warns China's Taiwan Seizure Confidence Grows",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXZJS09LekxBU2RDTk1SZkR0V3JjZWJRd044YWtINGVBLW44RTdaYjNOZTRsVFA5UUliRUk4NVR0VnA2djJySTBXSUJUcjlqbnBCd04tVTVfeG02dkcwMVdRZDIwMW9QYlNZekNKVUoxbGdUdXlnRGlRZENTT1dnbnp4a0U?oc=5",
+          "domain": "조선일보",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T06:08:01.000Z",
-          "rank": 66,
-          "rel": 8.7
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:52:15.000Z",
+          "rank": 23,
+          "rel": 5.5
         },
         {
           "title": "US public split over military support for Taiwan in potential conflict with China",
@@ -1459,38 +1317,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T05:00:00.000Z",
-          "rank": 49,
-          "rel": 5.7
+          "rank": 78,
+          "rel": 5.5
         },
         {
-          "title": "U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXZJS09LekxBU2RDTk1SZkR0V3JjZWJRd044YWtINGVBLW44RTdaYjNOZTRsVFA5UUliRUk4NVR0VnA2djJySTBXSUJUcjlqbnBCd04tVTVfeG02dkcwMVdRZDIwMW9QYlNZekNKVUoxbGdUdXlnRGlRZENTT1dnbnp4a0U?oc=5",
-          "domain": "조선일보",
+          "title": "U.S. Indo-Pacific Commander Warns China Grows More Confident in Taking Taiwan by Force",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qcnRUS2U0bHFrNkVIWTk4cV84dF8tbXVZODBhR1YtVXJyTTduTzJKdklVS1E3X0dyV1dTUzRkQWNUZ3RmRURfYnJTMW5zRG9UNkRvbE9yNVA?oc=5",
+          "domain": "파이낸셜뉴스",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T21:18:59.000Z",
-          "rank": 28,
-          "rel": 5.4
-        },
-        {
-          "title": "Taiwan's China Petrochemical Development to Open Bids Dec. 29 for 36,300-Ping Asia Bay Land, Weighs Raising Residential Cap to 30% of Floor Area",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80TEswd2xuOUZHcHpHZ0NoaE13eHhWVFBLOVpqQ0g1R05wZ0FZenRjMVNNYlFoYkJrNk5iU1h2ZVY0enJaLThFOGdTc0IyTDAweTVMaWtON2ZxWUNTbUx1d0lBcnJIN2kyREF4V3dYSzNLNGUwNWc?oc=5",
-          "domain": "BigGo Finance",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T06:55:00.000Z",
-          "rank": 14,
-          "rel": 4.1
-        },
-        {
-          "title": "US commander in the Pacific says China is confident it can seize Taiwan — The War Zone",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM2RNRmdTcjc4THVia2UtM3dzMHJ4cG9KcTlEQ3F0T1pUdTZzamh2cXRVVm01MzhJVjY0dVB3NXJJU2JpQkpmYWZ4ZUozZUVtZ3A3akZmdmlTV3NsWXZCU2t4MWo5YjQ0SnZVTmpyOTk4b3JsWXNhcWtXZ1FIbXdwZ3lLN01sX0loVDU1TndIZVFFc3lFN0YyX2FERzlDTTUwektGSl9PTE5TajhXTkQxaldpNkN1SV9WR0sxa1N2RWZPc25XMjFLUHdFOEQ?oc=5",
-          "domain": "UA.NEWS",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T21:28:29.000Z",
-          "rank": 89,
-          "rel": 4
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:23:32.000Z",
+          "rank": 68,
+          "rel": 4.4
         },
         {
           "title": "China's Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
@@ -1499,8 +1337,18 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T21:13:17.000Z",
-          "rank": 72,
-          "rel": 4
+          "rank": 38,
+          "rel": 4.3
+        },
+        {
+          "title": "PLA activities in the waters and airspace around Taiwan - 中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rWG1vS3FiNmw2bzQ4ZTBJOFdfNkU3ODdpemdIQXVOUUtWTGJPcXBKUkhBb3hSU1hQaFRsZ2I3ZFpNUjAyanVSa3JadXlGejhkS29TWUFn?oc=5",
+          "domain": "中華民國國防部- 全球資訊網",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T04:02:20.000Z",
+          "rank": 28,
+          "rel": 3.8
         },
         {
           "title": "Only 1 in 10 US voters back sending troops to defend Taiwan if it means war with China: Poll",
@@ -1509,18 +1357,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T18:35:09.000Z",
-          "rank": 63,
-          "rel": 3.9
-        },
-        {
-          "title": "Taiwan introduces its largest ocean-going coast guard ship",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTRGOHR3TkI2WnB0dDg1d0hlcWZPYXcwSURrYzl1SVJEVlRBM25qQ29oNDBqQjdld2dYWmxxTnExa2NqamhmZTljN2dGSEJmQVMycGVhWnFJQkJRN0tLS1g5MGhCXzZaR2NkYzY3bDQ2NTZMNkw3T1E3S3VIUzd4TGdKSTFzUjZkODFLSUxkZmh0TEl6UjU2Rm1rNEhlRTh1RW5Gdkcwa3M3LTg?oc=5",
-          "domain": "Asian Military Review",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T02:14:49.000Z",
-          "rank": 6,
-          "rel": 3.9
+          "rank": 74,
+          "rel": 3.8
         },
         {
           "title": "Chinese AI Is Mapping Out An Assault On Taiwan. But The Prospect Of Fighting The US And Japan Is 'Completely Discounted.'",
@@ -1529,8 +1367,18 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T11:17:01.000Z",
-          "rank": 81,
-          "rel": 3.8
+          "rank": 92,
+          "rel": 3.6
+        },
+        {
+          "title": "Taiwan introduces its largest ocean-going coast guard ship",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTRGOHR3TkI2WnB0dDg1d0hlcWZPYXcwSURrYzl1SVJEVlRBM25qQ29oNDBqQjdld2dYWmxxTnExa2NqamhmZTljN2dGSEJmQVMycGVhWnFJQkJRN0tLS1g5MGhCXzZaR2NkYzY3bDQ2NTZMNkw3T1E3S3VIUzd4TGdKSTFzUjZkODFLSUxkZmh0TEl6UjU2Rm1rNEhlRTh1RW5Gdkcwa3M3LTg?oc=5",
+          "domain": "Asian Military Review",
+          "country": "",
+          "date": "2026-12-07",
+          "ts": "2026-12-07T02:14:49.000Z",
+          "rank": 8,
+          "rel": 3.6
         },
         {
           "title": "Taiwan expects even greater Chinese pressure in Xi Jinping’s fourth term",
@@ -1539,8 +1387,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T00:11:00.000Z",
-          "rank": 8,
-          "rel": 3.7
+          "rank": 11,
+          "rel": 3.4
         },
         {
           "title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
@@ -1549,14 +1397,24 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T13:46:48.000Z",
-          "rank": 65,
-          "rel": 3.3
+          "rank": 76,
+          "rel": 3.2
+        },
+        {
+          "title": "Taiwan's China Petrochemical Development to Open Bids Dec. 29 for 36,300-Ping Asia Bay Land, Weighs Raising Residential Cap to 30% of Floor Area",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80TEswd2xuOUZHcHpHZ0NoaE13eHhWVFBLOVpqQ0g1R05wZ0FZenRjMVNNYlFoYkJrNk5iU1h2ZVY0enJaLThFOGdTc0IyTDAweTVMaWtON2ZxWUNTbUx1d0lBcnJIN2kyREF4V3dYSzNLNGUwNWc?oc=5",
+          "domain": "BigGo Finance",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T06:55:00.000Z",
+          "rank": 39,
+          "rel": 3
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "gdelt-timeline+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:28:16.314Z",
+      "source": "gdelt-timeline+gdelt-articles+rss-articles+unscreened",
+      "fetchedAt": "2026-12-09T05:55:19.733Z",
       "count7d": 103,
       "prev7d": 598,
       "capped": false,
@@ -1564,135 +1422,65 @@
     },
     "CN_JP": {
       "query": "(Japan OR Japanese OR Senkaku OR Takaichi) (China OR Chinese OR Beijing OR PLA) sourcelang:english",
-      "granularity": "day",
+      "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-09",
-          "value": 55
-        },
-        {
-          "date": "2026-11-10",
-          "value": 92
-        },
-        {
           "date": "2026-11-11",
-          "value": 41
-        },
-        {
-          "date": "2026-11-12",
-          "value": 52
-        },
-        {
-          "date": "2026-11-13",
-          "value": 8
-        },
-        {
-          "date": "2026-11-14",
-          "value": 3
-        },
-        {
-          "date": "2026-11-15",
-          "value": 3
-        },
-        {
-          "date": "2026-11-16",
           "value": 5
         },
         {
           "date": "2026-11-18",
-          "value": 20
-        },
-        {
-          "date": "2026-11-19",
-          "value": 30
-        },
-        {
-          "date": "2026-11-20",
-          "value": 98
-        },
-        {
-          "date": "2026-11-21",
-          "value": 27
-        },
-        {
-          "date": "2026-11-22",
-          "value": 36
-        },
-        {
-          "date": "2026-11-23",
-          "value": 33
-        },
-        {
-          "date": "2026-11-24",
-          "value": 122
+          "value": 40
         },
         {
           "date": "2026-11-25",
-          "value": 121
-        },
-        {
-          "date": "2026-11-26",
-          "value": 231
-        },
-        {
-          "date": "2026-11-27",
-          "value": 138
-        },
-        {
-          "date": "2026-11-28",
-          "value": 94
-        },
-        {
-          "date": "2026-11-29",
-          "value": 85
-        },
-        {
-          "date": "2026-11-30",
-          "value": 103
-        },
-        {
-          "date": "2026-12-01",
-          "value": 62
+          "value": 21
         },
         {
           "date": "2026-12-02",
-          "value": 56
-        },
-        {
-          "date": "2026-12-03",
-          "value": 42
-        },
-        {
-          "date": "2026-12-04",
-          "value": 33
-        },
-        {
-          "date": "2026-12-05",
-          "value": 4
-        },
-        {
-          "date": "2026-12-06",
-          "value": 7
-        },
-        {
-          "date": "2026-12-07",
-          "value": 11
-        },
-        {
-          "date": "2026-12-08",
-          "value": 13
+          "value": 34
         }
       ],
       "articles": [
         {
-          "title": "Intensifying China-Russia Pressure Campaign Challenges US-Japan Alliance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYndfcXoySWZTVDl5bUFwLWlNMEN4WkJVelFVdkVPVllRMTA2SC1mQnNDRFNCMFU3WnVYNmxUZGtBY2JCY2tEajVHZmRTMEhzU0trQzVwLWxyZ2d3eGZ0TjdOVHE2T0FBS1N2ekdLQXh5WHdfa1ZsUmFEMWczb3Y1a05DN1ZfQ2hac2JqRUI0NllSQdIBlAFBVV95cUxQeVB2WXBFaWI3QTJkdG9FLXBsMVhpam5XTVZyaXUzOVhFeEdvQUxnMGE1c01DNzJwTkp2aTNvcFBBMThKZ0VSSzBSdGthMV80d2RnR3JHRTRydjNJS1RYOTZnOUhlY211UXVKMTB5aTg5YmRmV0RVTHNNdmhtb2xGanNuM1hFbDJ3UXdIaDhPbC1rOVVm?oc=5",
-          "domain": "Radio Free Europe/Radio Liberty",
+          "title": "China Coast Guard warns off Japanese fishing boat after four straight days around Diaoyu Islands",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNekJ2TmJEWnFzbjhZOUdlZ3o3WVZhaUNlTTNVa0VPS0dXUHlscUlPVTdJSTJXTVVvY1Z3WGMtOEYzT0lZQ3FqYzUzaWdVNjJ2WE91eTZjVHpYVFhXVG5oMDllaUFvbHNoM1czNlBuZDR3TmJ2MVlyMEEtWUZpNE5hTUlQbHZXS1JNZnRSSzFXTkFRQVRqZjFnZG5qN01UT1R4dzVTdlZ3ZjNMWVJJT2tYZTA1RUt4RzBRdk5EYWZGRThFWUV2enFDeGU1Wnc?oc=5",
+          "domain": "联合早报",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T09:32:47.000Z",
-          "rank": 17,
-          "rel": 5.1
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:40:41.000Z",
+          "rank": 0,
+          "rel": 6.5
+        },
+        {
+          "title": "China Coast Guard expels Japanese fishing vessel that illegally enters territorial waters of China’s Diaoyu Dao and its affiliated islands",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MajF1UEl2Y182YUcweEFIUktHbnJIclYxVVU5TUJVZU1kZlpMeFlZa28wSWY1b1FFRHJweERCMExJN2VhLTVheVRaX2ZYSWdNSWhHZXJBTFhvOTlMOFFpRG1R?oc=5",
+          "domain": "Global Times",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T00:07:00.000Z",
+          "rank": 1,
+          "rel": 4.8
+        },
+        {
+          "title": "Weak Yen Lifts South Korea's Regional Airports on Japan, China Routes; Budget Carriers Seen as Main Beneficiaries",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5S3gxck53Rmg5ekU3cWk2Vk5sZ2dJbXpQQmhyYWZXS1h2aGFnMENFN09pZl9jZUl6cXJfNVNaMi1XS3RSeE9tUlRIVXZ0c2NfbHRPQXJscHFtdXRqV2UyWG96dUlaQ3FCUVlXWF9PSjZkWUV2S0E?oc=5",
+          "domain": "BigGo Finance",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T00:05:00.000Z",
+          "rank": 3,
+          "rel": 4.8
+        },
+        {
+          "title": "China Coast Guard expels Japanese boat intruding into waters of Diaoyu Dao",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DdW9JOXkwN1Fzd1kteXNGZTFBa0ZBWlNzN3ZBQUx1V3pzRm9XaExnY25Tb2Eyc0UxUnhWeWUzcTlWb2RuVDJzUHJ6TDBDdklsMG42M0h4RXZWRkd1ZE13T2M2YXR4eDkxLXFhLXBVOGMtcXdRTWdJQUN6RXg?oc=5",
+          "domain": "Xinhua",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:08:15.000Z",
+          "rank": 6,
+          "rel": 4.7
         },
         {
           "title": "China rejects claims of anti-Japanese education after fatal incident in Japan",
@@ -1701,37 +1489,17 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T09:56:11.000Z",
-          "rank": 18,
-          "rel": 5
-        },
-        {
-          "title": "China’s DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT25kMVNBZndfalZjaDNvM293WVlqM2UzWTQ4YnQ3dGNpanY2c3Rocld0RUJTSFdodHdxUzFBblNxVVpxQlVTc1JlZzBCT1BMa3oyQnJ6UlRCNm5aajdLZlhYNHNjblFnVEppdTZZNm1CR2N1eFN0Z2hENzcxT0RrMzJPdGFWb0plcHhiYWxPT0tJWFRSUXluUDFDbllnQjFPS1RkeTZJOW5sM2xfRExLVk5xZnBPM3lHMDJvODM1REdtZUNUcHhGb3VBY2xkZ9IBzgFBVV95cUxOczdsSEhaRE5hNXJpUXhPLVZYcUFEUUFrRm12cWRwQWlHdEI4ZmQwVmRVQjFzSlQ0cnBKai1kQlFzM2hTMnBxNklnRFdOWmt3Y0JVVGNtRnpDX1BDTWJLSW5PZGYtY1lOajh2Y01XeGdmdGdjZm0xUm5XVEhfbVNEemotdzBYTi1YcmFMZ3ZOdlBBaXJZekhXYU5TQXZmcE0wcmNCUk42NXlHblh3TUVxXzVDd2lBVHZRTEdCcnlMQUhsVFdaamdCeWxBWXpFdw?oc=5",
-          "domain": "South China Morning Post",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T14:00:10.000Z",
-          "rank": 21,
-          "rel": 4.5
-        },
-        {
-          "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua, China News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEFBWmJsYzFaWkg2NF9JcmIxSWNjcXd3ajZkVkYyMnB3VVROSEdzZ1ZzQ0pVOHYyazJwTjd1Y1JHNkJDb2h3YVhLelJVR2l5eUN1RDBCWmI0aWFPaDQ1cTd1SklIZnQ2Q0hWRlptcXYxc0RBNjFlSXdzcGo5SGF1RFVXZlJsMThkV2lCeFhMc3MwWjBxbzF6bDFtTnRBaFhMaDJManVfQQ?oc=5",
-          "domain": "AsiaOne.com",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T03:55:34.000Z",
-          "rank": 30,
+          "rank": 29,
           "rel": 4.4
         },
         {
-          "title": "China Coast Guard patrols Diaoyu Dao following Japanese boat intrusion",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtLXR6Mk10cVlMRzlNTThKVjgxS3AyM1dvNDlWcUloMmpvUTMtbkpRMFFQVmdkN2lVdnF5aDVjMFJ2RkcwSUZuVXdMb3RacW9OT2c4eGhwSlc?oc=5",
-          "domain": "chinadailyhk",
+          "title": "Intensifying China-Russia Pressure Campaign Challenges US-Japan Alliance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYndfcXoySWZTVDl5bUFwLWlNMEN4WkJVelFVdkVPVllRMTA2SC1mQnNDRFNCMFU3WnVYNmxUZGtBY2JCY2tEajVHZmRTMEhzU0trQzVwLWxyZ2d3eGZ0TjdOVHE2T0FBS1N2ekdLQXh5WHdfa1ZsUmFEMWczb3Y1a05DN1ZfQ2hac2JqRUI0NllSQdIBlAFBVV95cUxQeVB2WXBFaWI3QTJkdG9FLXBsMVhpam5XTVZyaXUzOVhFeEdvQUxnMGE1c01DNzJwTkp2aTNvcFBBMThKZ0VSSzBSdGthMV80d2RnR3JHRTRydjNJS1RYOTZnOUhlY211UXVKMTB5aTg5YmRmV0RVTHNNdmhtb2xGanNuM1hFbDJ3UXdIaDhPbC1rOVVm?oc=5",
+          "domain": "Radio Free Europe/Radio Liberty",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T02:58:22.000Z",
-          "rank": 6,
+          "date": "2026-12-07",
+          "ts": "2026-12-07T09:32:47.000Z",
+          "rank": 30,
           "rel": 4.4
         },
         {
@@ -1741,48 +1509,38 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T12:09:36.000Z",
-          "rank": 14,
-          "rel": 4.2
+          "rank": 19,
+          "rel": 3.9
         },
         {
-          "title": "Korea, China and Japan team up to tackle cross-border infectious diseases",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHdORm5jUy0yZlFsekRhemNhUlc5akFlNzR6OXN3NEd3LW56RVNKZlVuUVkzWTFoTnZMQU1UWElzeHc1enJnOHg4cVFvWGR1eXhGQTVJcE1OQzBCdGdwMFpQZU11V3FDM0h2UklZVFBSNDRXOGV2ckdIQkVqdk8weDBtdDRlY1lDbHlhTnNyaEU2VXZ0bUpla25GcUttWnJBa2hORnpYMl9mak9BUjFPa0xCUVdBXzUzLWxYTF9hTWtyT3M1TWRtZG5oOGPSAcwBQVVfeXFMT2x3TkZuY1MtMmZRbHpEYXpjYVJXOWpBZTc0ejlzdzRHdy1uekVTSmZVblFZM1kxaE52TEFNVFhJc3h3NXpyZzh4OHFRb1hkdXl4RkE1SXBNTkMwQnRncDBaUGVNdVdxQzNIdlJJWVRQUjQ0VzhldnJHSEJFanZPMHgwbXQ0ZWNZQ2x5YU5zcmhFNlV2dG1KZWtuRnFLbVpyQWtoTkZ6WDJfZmpPQVIxT2tMQlFXQV81My1sWExfYU1rck9zNU1kbWRuaDhj?oc=5",
-          "domain": "The Korea Times",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T04:23:04.000Z",
-          "rank": 20,
-          "rel": 3.8
-        },
-        {
-          "title": "China Coast Guard expels Japanese fishing boat from disputed waters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3dBY2RGWFd2aFppY092enJVWFlBRmFqTG1GdThwaGJQRFB2eEd2RUcweWJVY09SbVBoYXZrNWxoYk1jRHZiUTlMNkpDS0VHVHYyRFJEZDZzbU9jaURtUlFCVE1aV1VBV0NNWU1sajZZRzB4M0VvS1J3c0lyZDFzNjZReS1wdlNpSFhtOGVyLVJtUHpkdGc4ZHpnVQ?oc=5",
-          "domain": "The Japan Times",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T11:27:00.000Z",
-          "rank": 38,
-          "rel": 3.8
-        },
-        {
-          "title": "China rejects claims of 'hate-Japan education’",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlJaYWFOY2pPZkx5clIxTUYzVnJWeHNBeGlWYVRLdWFINmV6cHVHU19mRlFheGlsNVlDMGFjYzRPQmpyX2RndVVVeWZObG0zcXFWMWQxZXh5em1iQ3VRXzNMNTdVbHQzSzBwelJUSS0tVGZtaVE0RHJOOVhjWFlsZQ?oc=5",
-          "domain": "Ecns.cn",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T07:03:06.000Z",
-          "rank": 26,
-          "rel": 3.7
-        },
-        {
-          "title": "China rejects claims of ‘anti-Japanese education’, warns against individuals in Japan stirring hatred",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW9CSEhLcmx2WEVoQXFhZjc4ZWd4bzZVaFhSLTB1M1VQTVpOQ0ZaVXE0OF9HTDdNekotbU1YQjVzb0NSTVlpODRZY1ljZTJUbHRNRUpCSTl4ZVFINXZNX2hPcjRyMzNzZzJMX0VuVnByc3Z1R2dpS2NNRmVUbHR1VGEtaF9YSWQ2WHg3dWUyRFdEd1NfZERBUm41VFF4SnhNYjhVUk5SR3dzMVlubVpoamlVZ29zS29CRVpQTkNCZzU2N2R2TV9zUFFSaF8?oc=5",
-          "domain": "联合早报",
+          "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua, China News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEFBWmJsYzFaWkg2NF9JcmIxSWNjcXd3ajZkVkYyMnB3VVROSEdzZ1ZzQ0pVOHYyazJwTjd1Y1JHNkJDb2h3YVhLelJVR2l5eUN1RDBCWmI0aWFPaDQ1cTd1SklIZnQ2Q0hWRlptcXYxc0RBNjFlSXdzcGo5SGF1RFVXZlJsMThkV2lCeFhMc3MwWjBxbzF6bDFtTnRBaFhMaDJManVfQQ?oc=5",
+          "domain": "AsiaOne.com",
           "country": "",
           "date": "2026-12-07",
-          "ts": "2026-12-07T09:50:05.000Z",
-          "rank": 15,
-          "rel": 3.7
+          "ts": "2026-12-07T03:55:34.000Z",
+          "rank": 40,
+          "rel": 3.9
+        },
+        {
+          "title": "China’s DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT25kMVNBZndfalZjaDNvM293WVlqM2UzWTQ4YnQ3dGNpanY2c3Rocld0RUJTSFdodHdxUzFBblNxVVpxQlVTc1JlZzBCT1BMa3oyQnJ6UlRCNm5aajdLZlhYNHNjblFnVEppdTZZNm1CR2N1eFN0Z2hENzcxT0RrMzJPdGFWb0plcHhiYWxPT0tJWFRSUXluUDFDbllnQjFPS1RkeTZJOW5sM2xfRExLVk5xZnBPM3lHMDJvODM1REdtZUNUcHhGb3VBY2xkZ9IBzgFBVV95cUxOczdsSEhaRE5hNXJpUXhPLVZYcUFEUUFrRm12cWRwQWlHdEI4ZmQwVmRVQjFzSlQ0cnBKai1kQlFzM2hTMnBxNklnRFdOWmt3Y0JVVGNtRnpDX1BDTWJLSW5PZGYtY1lOajh2Y01XeGdmdGdjZm0xUm5XVEhfbVNEemotdzBYTi1YcmFMZ3ZOdlBBaXJZekhXYU5TQXZmcE0wcmNCUk42NXlHblh3TUVxXzVDd2lBVHZRTEdCcnlMQUhsVFdaamdCeWxBWXpFdw?oc=5",
+          "domain": "South China Morning Post",
+          "country": "",
+          "date": "2026-12-06",
+          "ts": "2026-12-06T14:00:10.000Z",
+          "rank": 34,
+          "rel": 3.8
+        },
+        {
+          "title": "China Coast Guard patrols Diaoyu Dao following Japanese boat intrusion",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtLXR6Mk10cVlMRzlNTThKVjgxS3AyM1dvNDlWcUloMmpvUTMtbkpRMFFQVmdkN2lVdnF5aDVjMFJ2RkcwSUZuVXdMb3RacW9OT2c4eGhwSlc?oc=5",
+          "domain": "chinadailyhk",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T02:58:22.000Z",
+          "rank": 23,
+          "rel": 3.5
         },
         {
           "title": "China opens air show demonstrating advanced military power | NHK WORLD-JAPAN News",
@@ -1791,27 +1549,27 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T03:24:47.000Z",
-          "rank": 67,
-          "rel": 3.6
+          "rank": 87,
+          "rel": 3.4
         },
         {
-          "title": "China’s DF-17 Could Reduce to Ashes US and Japanese Missile Defences, Journal Claims",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkVMaUdVYjI3Y2pMV3ltQmItS0ZaN19XOXR3XzN6Z29sR3lSTlpaQnBmZzdpNHB4cUZ2UEhObWVjWWNtZloxbkRnd3FIbE95Z0NGZnpTeHA3SHNkd0ExYVh3ekRuYTN4TVpCbm4xd3hGRmtWMmtXVE1WNHE0NGQzVDQ0QVZtYlFnRUtDNEhUZU56dmxveV9B?oc=5",
-          "domain": "Defence Security Asia",
+          "title": "China Coast Guard expels Japanese fishing boat from disputed waters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3dBY2RGWFd2aFppY092enJVWFlBRmFqTG1GdThwaGJQRFB2eEd2RUcweWJVY09SbVBoYXZrNWxoYk1jRHZiUTlMNkpDS0VHVHYyRFJEZDZzbU9jaURtUlFCVE1aV1VBV0NNWU1sajZZRzB4M0VvS1J3c0lyZDFzNjZReS1wdlNpSFhtOGVyLVJtUHpkdGc4ZHpnVQ?oc=5",
+          "domain": "The Japan Times",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T01:30:44.000Z",
-          "rank": 96,
-          "rel": 3.6
+          "date": "2026-12-06",
+          "ts": "2026-12-06T11:27:00.000Z",
+          "rank": 49,
+          "rel": 3.2
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "gdelt-timeline+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:29:55.200Z",
-      "count7d": 166,
-      "prev7d": 834,
-      "capped": false,
+      "source": "rss-articles+unscreened+rss-counts",
+      "fetchedAt": "2026-12-09T05:56:56.205Z",
+      "count7d": 34,
+      "prev7d": 21,
+      "capped": true,
       "surge": false
     },
     "IN_PK": {
@@ -1819,32 +1577,42 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 7
         },
         {
-          "date": "2026-11-17",
-          "value": 9
+          "date": "2026-11-18",
+          "value": 8
         },
         {
-          "date": "2026-11-24",
-          "value": 35
+          "date": "2026-11-25",
+          "value": 41
         },
         {
-          "date": "2026-12-01",
-          "value": 49
+          "date": "2026-12-02",
+          "value": 44
         }
       ],
       "articles": [
         {
-          "title": "India Rejects Pakistan’s Allegations Over Balochistan Mine Attack",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFEbTgyNy11Ty1VVzM5VlpScnRtWGFyUVRDNDhjZHI4djNfc29MOTAzN2psV2pmbFJTYkc4MkN1Zl9pMlRsQjNIaXI2TGhCVGo5RFBYNDlJN1FqY1JfelU4SFY1LVZwMGNoczdCV2lwMThnMERzS1dvSGRuUklMOW0zREkxZklHeUVVM2xVNEc3UE1nRUxSWlAwWkI?oc=5",
-          "domain": "Kashmir Life",
+          "title": "Video | Pakistani Senator Questions Army's Role In Training Militants For Kashmir, Afghanistan",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHpPX1RSeUNsX2dlUHl4YWo1bTJ6Z3dKZkJmYnNvVHFrRzc2bTU3dXF6U3hZYWdBV0xkZWNaWVZWLVU2ajBMVlRlTTY2dGViWUplUFY5TFFta2tCMkR5SFlISFBINVVncEMtQjhWZnhhblFDcHl2b2dWc0t5ZGpQbFdvUlMxX2s5SGxVQS1wcXNkeWFBWnA4MnprbHUydXo1NVI5QkhVZURTX2lXdzFyQnVrMGowc3FBTkZFcQ?oc=5",
+          "domain": "NDTV",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T05:05:49.000Z",
+          "rank": 13,
+          "rel": 9
+        },
+        {
+          "title": "What Trump’s ‘Peace’ Means on Kashmir’s Border",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzdBUmVTdXZkNUtnUXB3TDZtMGNjaEpYQ3lSbFdzX2c5dUF3SUdWUWh2TC1QWEJadUlxT0VPUGdiTF9MSHdJY0tQWUxmbklyVDUwYWhjS3FmV0V3cm1QLUFPR0Z0Vi1rb3M5ckNfcGZJUTI0d2puME10elRJZnV5V013SndQT2dodzAwbS1ISTExaXVW?oc=5",
+          "domain": "Progressive.org",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T16:28:27.000Z",
-          "rank": 11,
-          "rel": 6
+          "ts": "2026-12-08T21:37:41.000Z",
+          "rank": 10,
+          "rel": 5.9
         },
         {
           "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
@@ -1853,8 +1621,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T11:11:22.000Z",
-          "rank": 0,
-          "rel": 5.8
+          "rank": 2,
+          "rel": 5.5
         },
         {
           "title": "Pakistan mine attack triggers India-Pakistan row",
@@ -1863,8 +1631,28 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T13:10:05.000Z",
-          "rank": 3,
-          "rel": 5.7
+          "rank": 4,
+          "rel": 5.5
+        },
+        {
+          "title": "'Poorly orchestrated gimmicks': India tears into Pakistan over Reko Diq mine attack allegations",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONkJjWVR1SzVFRHRRbE01aV91YmlTM3BBbXpocjNHVDFoUC10Z0FfbVBiX0hJeUt4VEQtQ3k4QWRONjI4YnoweHlCMDU4UF9jYXRzTmlBeG9hSVgwZWFxQW50Wkw4clFXa1RjcUxvOWxOZS1tVmM0ZmVPa0tCWjJtOXZ5R2FBQ3ljWVhLZGNUTnQ5SVdGZ1pPQkNIbUVzZ19oc2oyVzdIUkg0cHA3bkxPNVRMS2JnemYyWFdSMWh0OVNPUy1WVUMybWVGWExCdE8tWmF6Z2pyWGEyUWZsV3ZybkNzb9IB6AFBVV95cUxOZDdzeVBIV0pXSHNMMVJSbVA0dm5oWkV0Qi1sQk42TGtDVFlmdDBjdDZrN240ZjhBMGJoTWkwQjJvdWY5VTdlS2w5T3ZTTVlpcGV3ZVM0RnlhVk5WSFlId1hIOGoyRndpVUtFRnFvdGZPbllHVm9OeEdzZUdpaElZMktZNEJYYTRNNnlWc1FyNWNQM3hScjNObG4xSkd6eVFHUzhVUWZRQ2VIY0NNZS01VXZJbGRUUlBqa1l5RkgzdlozLUZsTnNNOEdBekVmNzF5NXBhWVRBRWVkT0NoeTRvWEpCVmp3RWdX?oc=5",
+          "domain": "Moneycontrol.com",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:21:15.000Z",
+          "rank": 27,
+          "rel": 5.4
+        },
+        {
+          "title": "India Rejects Pakistan’s Allegations Over Balochistan Mine Attack",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFEbTgyNy11Ty1VVzM5VlpScnRtWGFyUVRDNDhjZHI4djNfc29MOTAzN2psV2pmbFJTYkc4MkN1Zl9pMlRsQjNIaXI2TGhCVGo5RFBYNDlJN1FqY1JfelU4SFY1LVZwMGNoczdCV2lwMThnMERzS1dvSGRuUklMOW0zREkxZklHeUVVM2xVNEc3UE1nRUxSWlAwWkI?oc=5",
+          "domain": "Kashmir Life",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T16:28:27.000Z",
+          "rank": 28,
+          "rel": 5.1
         },
         {
           "title": "Pakistan mine attack: India rejects Pakistan’s claims of its involvement in attack as 'baseless'",
@@ -1873,18 +1661,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T12:42:15.000Z",
-          "rank": 13,
-          "rel": 5.3
-        },
-        {
-          "title": "Pakistan accuses RAW of orchestrating attack on Balochistan gold mine; India rejects charge",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTZicDNNbkkzRGVHRjFzRXd4LVR1aEhIVDhXYnFzUklsdWNlWnRZb2xVdktEVU5McXd0OGtFalZxUWQ1ZnZWQVRkRVJBVnFYM28tWXh6dkJ3NWFTdjlIaGFGclFQSGc0aDM1cHpTbDBxNTN0d3hmbmZqVmJiN2JsY2c2NGRGSjJTd0Nyb0p1eVV5d3E3bzRjODdCTmtud1hsbUduZEcwSzRpMGJJLTg3Xy02SWpac0JXaFdlalNWODdCVTFjV1d2U0FYd1Z4SWVFOVHSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5",
-          "domain": "Free Press Kashmir",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T05:08:27.000Z",
-          "rank": 25,
-          "rel": 5.2
+          "rank": 14,
+          "rel": 5.1
         },
         {
           "title": "Pakistan says huge car bomb used in mine attack, blames India",
@@ -1893,8 +1671,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T02:36:35.000Z",
-          "rank": 12,
-          "rel": 5.1
+          "rank": 15,
+          "rel": 4.8
         },
         {
           "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
@@ -1903,18 +1681,18 @@
           "country": "",
           "date": "2026-12-06",
           "ts": "2026-12-06T08:53:14.000Z",
-          "rank": 9,
-          "rel": 4.9
+          "rank": 12,
+          "rel": 4.6
         },
         {
-          "title": "Pakistan says India’s RAW spy agency behind Reko Diq mine attack",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanVJRm03UU5TMEVvQVZvOXVIS045SVllMms3cFNRS0J6MDBSVGswT0EtTmxETG9EU2VxZVhDSE9kS0I5Q05aUW5VZUg1RmRZaFZUbGszMU4wU3VDT3lUaEJHbTJDVzU1VzJnYmRoSVRxdUNweHJlWnhJb1haVWdTR0JGbFRDRnNMWHJZY1JsNGpmMnhVMjZ0eWRZdWRLRmVxTWtJSFpBWQ?oc=5",
-          "domain": "Arab News PK",
+          "title": "Pakistan accuses RAW of orchestrating attack on Balochistan gold mine; India rejects charge",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTZicDNNbkkzRGVHRjFzRXd4LVR1aEhIVDhXYnFzUklsdWNlWnRZb2xVdktEVU5McXd0OGtFalZxUWQ1ZnZWQVRkRVJBVnFYM28tWXh6dkJ3NWFTdjlIaGFGclFQSGc0aDM1cHpTbDBxNTN0d3hmbmZqVmJiN2JsY2c2NGRGSjJTd0Nyb0p1eVV5d3E3bzRjODdCTmtud1hsbUduZEcwSzRpMGJJLTg3Xy02SWpac0JXaFdlalNWODdCVTFjV1d2U0FYd1Z4SWVFOVHSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5",
+          "domain": "Free Press Kashmir",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T23:59:48.000Z",
-          "rank": 35,
-          "rel": 4.7
+          "date": "2026-12-08",
+          "ts": "2026-12-08T05:08:27.000Z",
+          "rank": 44,
+          "rel": 4.2
         },
         {
           "title": "3 Indian Intelligence Officials Killed in Airstrike in Afghanistan, Say Pakistani Sources",
@@ -1923,46 +1701,26 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T12:21:31.000Z",
-          "rank": 45,
-          "rel": 4.5
+          "rank": 54,
+          "rel": 4.1
         },
         {
-          "title": "India Rejects Pakistan’s Allegations on Balochistan Attack",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlE2TVBvQnNxTHZLQ3A0bzdCT1VlcnRvaTJyaXgyU3dXYjJlWWpWbUktLWNrTndEVk1kbXdJbFhZTmZtMnFHbjFuM1J1VG1NVmZWZmtsUldzN3ZMV09YdW9BMnBaSG1jdnZHNUVuTEdXTTNQRHdSek1GcDdqTVRuT2RfLXpFMjE1ekZTd293Zmw4dWlQUkhCakNxTExQUQ?oc=5",
-          "domain": "Kashmir Observer",
+          "title": "India rejects Pakistan’s accusation of its role in deadly mine attack",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5",
+          "domain": "The Hindu",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T17:04:44.000Z",
-          "rank": 17,
-          "rel": 4.2
-        },
-        {
-          "title": "India Rejects Pakistans Allegations Over Balochistan Attack Again, Questions Ministers Remarks",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY2V5TnNPck12bGJqLVpsZ2ZKNk16MjkxOExyZkVQTVlVRUxMNHhNSkd1MW9XT1RjTXNCUXFpWXRUNm5JYzdaVk1iRzFia1lXdk5ZbUhoOGpuM2xrUGdoOEg5VUxkeUZxellodUxJbkU2VG5hdlgxUnVJSVZiWFBSWERaUWhIZVBZdW5OVzRJRUtnYWd1LV9rNklNNWtpYkZ0cnBhYUdBU3czRnlzSnF4ZjZsVDZ3Vkg5UEE1SDlGR0lYbVRKRlNGLWl6c1lZZTdLeUJ5Q2tnOGTSAeABQVVfeXFMTnQ4dXZBLUJqMVJNeGJsbENveUluTmVBSktYcXVMUWhuSTRZVEtCdGQyaVRTRUhvRmx6RWYwaXFJNW5NY1MyRkFMVHMwLVRPUDRTSWczb2FqdU0wUmV1ZGNKck14VTNaSjBZRW5Jc2dRN1poeG1SR0lCODZXMGRpdFRhQTR4OGVSTkc4LUFVZk9WZUNLRWtIaTA1YTB1Wjd4WUJ5U3p5QlNqSGF0VkM4dmFNWXRkdUMteEduWThzRFBuVk0yZzUwcnNNT29JQVpnOURoXzFDSFpNSHV3Z3NXZVU?oc=5",
-          "domain": "TheWire.in",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T18:14:27.000Z",
-          "rank": 18,
-          "rel": 4.2
-        },
-        {
-          "title": "India categorically rejects Pakistan’s allegations over Reko Diq mining project attack in Balochistan",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzF1V21ZWllrOVRqdVBVQjhST0l5NGVodmQ3OU1ZSjlPVmswdEtIWnQ0Sjc0d0tSd0NNZ3Y4RlM5SFRuVExKdjhHOVhTV3VHRTFCSTNlcHNscFgyVW1YRnc4VVhGV0EwX0xJVFVqTGY1T2plZFBFTFM2Z3NqOWhPc2FES0NHMTVNTVlncHJNNVAxSlVScUpaYmt3cHlRUzJqNTJBZmdvd1VLLVFFdGdaM000YWdxckhEVU1YNW91N0Q5aGJ1?oc=5",
-          "domain": "News On AIR",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T16:59:10.000Z",
-          "rank": 26,
-          "rel": 3.9
+          "date": "2026-12-06",
+          "ts": "2026-12-06T16:02:51.000Z",
+          "rank": 31,
+          "rel": 4
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:35:37.961Z",
-      "count7d": 49,
-      "prev7d": 35,
+      "fetchedAt": "2026-12-09T06:00:01.283Z",
+      "count7d": 44,
+      "prev7d": 41,
       "capped": true,
       "surge": false
     },
@@ -1971,23 +1729,63 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
-          "value": 14
+          "date": "2026-11-11",
+          "value": 12
         },
         {
-          "date": "2026-11-17",
-          "value": 43
+          "date": "2026-11-18",
+          "value": 44
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 17
         },
         {
-          "date": "2026-12-01",
-          "value": 26
+          "date": "2026-12-02",
+          "value": 27
         }
       ],
       "articles": [
+        {
+          "title": "Myanmar’s resistance needs strategic credibility beyond battlefield gains",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlhqeEdoOFJUSWNiOVc5eFY3MjJtTnd3dWRLOEI0aENMeUdmZlozNmxaN2NHOVNnclZNRll1VUtDUklURDVsNUlCSE1aTHJmNGVUS1B4a3BXTjJOaDBCOURIbTkzaWE0V2NvRWhNdFNqdUJLVDhGd2ZReUN5cHVMXzZoMDRHRXltczZIeDUzZXlHVEpLa2hEelUzN3Y1UlY1SVpHc3pLV1J5LU9PMUU0?oc=5",
+          "domain": "East Asia Forum",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:00:00.000Z",
+          "rank": 1,
+          "rel": 12.3
+        },
+        {
+          "title": "Arakan Army: Thailand caught in diplomatic tug-of-war after detaining Myanamar rebel leader",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUjZ5SWs4V25zSWczU3oxcGhjR3k4cWd1N0RSeWswVUM2cjVFUFJIV2dFazFXdl8xcDJ3NWFfYTBybHpuemZ1S2NSQVhPbkxOZkRaU0V4RzNTckE?oc=5",
+          "domain": "BBC",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:14:18.000Z",
+          "rank": 0,
+          "rel": 7.9
+        },
+        {
+          "title": "Myanmar’s Junta Launches New Offensive in Rakhine State",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2QyMnNLYzdjNFotV3lvNG96Z3JRS1pYdEQ1YndUX0JpR29IMWItZC1QX0FNek9keHJ2NlNTcW15cnM0YUNGZkh5bTNLdWFRRjByTmJaaXZqSldOOTZQSWxYdVZENWc1MkYxcXBQQVZ2VWZVS2NCSzh3ZU5YOFN0dG1hYjdQMWJEUVRGZW9BOGV3cnpyeU1JdGJQd3BNdw?oc=5",
+          "domain": "Genocide Watch",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:55:32.000Z",
+          "rank": 3,
+          "rel": 7.8
+        },
+        {
+          "title": "Government orders probe into Thai-Myanmar border mines",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVSWWNjSjhsQXpPbmZWMy1IemhUZWpwUTBxamkxanJ1ZHY4NWF1MUdyTS1heEpVWFBwaDZxM3VsNkhLVENyLXctMTM0T0RXbnhXYTRRbVM5MUlSTUJqUW1MT3Y3UXZLSE51Uk5EWVMzMG1Mb0R2bE45cXFId1JJRkl5U0lDcTZsM2hoaDFVYnk2eFZQWndIcVBXTm9ON3oycTlsZUt1RWo0UQ?oc=5",
+          "domain": "Bangkok Post",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:17:52.000Z",
+          "rank": 16,
+          "rel": 7.3
+        },
         {
           "title": "Myanmar junta upgrades its armoured corps with new Russian tanks",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWQ0N25FNFlRQUVRRXMzSllXMmhSdmQ1YkVEQ0pMS2ZmTjVBcy1CaE5aQ1dVRXRNVFB3UUpyUlVwSmgyOWpQVGx3djhkZDNUOUhkc2NiZ1o3dmpkbFJSNVU0bVlOaUVZUGRNcVBvU1Z3WmRxNmZxMDhHTVJJUkMzYlU3YXFFYlR3RV9fWUxTM3Q2ZXV2Qks1dWlValhCdw?oc=5",
@@ -1995,8 +1793,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T11:24:07.000Z",
-          "rank": 20,
-          "rel": 8.5
+          "rank": 49,
+          "rel": 7.2
         },
         {
           "title": "Malaysia Returns 1,450 Myanmar Nationals Despite Genocide Ruling, Exposing Rift Between Border Control and Refugee Protection",
@@ -2005,28 +1803,48 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T09:23:08.000Z",
-          "rank": 41,
-          "rel": 6.1
+          "rank": 55,
+          "rel": 5.6
         },
         {
           "title": "Anti-Myanmar insurgent commander’s detention in Bangkok poses diplomatic dilemma",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUjhhdVhjWU4xcE93ZGxPQW9RUzRPbmlCN3ptbklmWS05WEk1My1oZHdjQzVKendCTTJob0d1ZS1zXzlvVHlHYjhkVmh0UXBmYzVHTUFuNmVvSW1hcVk3bktKQ1lkUmQwRzdIQ1M0SDk5WGNiakJTeVo2MzVsTnNENExRSld1cjc1OWhCbFdPZWVPS2xMa1oxTVFEM2pPMW5QcWZSbTJubUhyWWJtQlJ0dFBtdG1CT2xzNzBlTlpWQTZoUVQ1RDFhbkpzMFRLd9IBzgFBVV95cUxNc3cxV3ZCVXRPUi1yb0lDdjJ0UUo1bmIxYjUzTENIVmUwYkQxRnlHenJ2WDJzbERrb21nNFUzcHRuRFRtcjlYWU1wWDNuRVRxOUREdWluRnBkUFdSQ1YyQmlFNXcwa0tlUTB0ZXJXRDNKa2llYU9XX05XSjJEN0l3MGV1VlA0N2lGMjV4dEpHMGhWRERvNndDUG8weFc4b1BiYXY1cnlzOGJSc1Y2czJDU1J3MllsbXhWTl81NTcxX01TeTJJREpKbV81M2lWUQ?oc=5",
           "domain": "South China Morning Post",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T04:36:25.000Z",
-          "rank": 2,
-          "rel": 6.1
+          "date": "2026-12-07",
+          "ts": "2026-12-07T14:07:36.000Z",
+          "rank": 10,
+          "rel": 5.3
         },
         {
-          "title": "Myanmar Junta steps up airstrikes as fighting intensifies in southern Myawaddy",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckFKR1FHV0hCdXZkeEVUaXl6b1BzcV9naDlRSnV4RlEyS2FWd2piT2VNLS1handSY0RYNzQ2VW12WW1FbVBvSnFKNWRtT04xWUIwNjNuc3JXbjBRbHU0Y2lyUXVMRHhOMmVNUDZPa21kRU5jRWVpLU9XS1VFUkdyT05wbEs4NWszNnhuUjNCT3p5TWZ2QmFwaG00N04xLWZOLUY0eTVpSjhGMHhacFE?oc=5",
-          "domain": "Karen News",
+          "title": "Taiwan: Restrict supply of weapon-making machine tools to Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeENkQ0c4MEQwUC1mY0U4U25zeHJaNVBjZ24zR25MMlVuTlV2MFpPZ2tPSmUtTGlmVTBrVU5FZnVmQnYtWURmbGwzcmtJc0FTaU91MlNqbFhwcW1lemlUR2k4eTRRRUZPdTZUMzZXNnp1ZEotYjRwM19obzF6eTIzRklpNGhoNWRCNjdha2trRVZTT2pYcXc3dWE3bWN3U2o0dVNNYzgxaUk2dDZ2NmxWTG93?oc=5",
+          "domain": "Amnesty International",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:00:00.000Z",
+          "rank": 6,
+          "rel": 4.7
+        },
+        {
+          "title": "Thailand traces Myanmar mine owners after 2019–26 river study flags 17 sites",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb1N5VmNGWm16UFcxSEdleFZsLUJZdjVHTzBfZnRKOGVWd2ZPeFRlYTJZUGpfQ3Btbi0zOE5mNmloQnFkYXJUT0FVSm9INF9zVE5mY1ZBQlB4UnJ6Z3lPTXc4VlF2U1NFYVFPN2pQaG5td1pLcnJlUmc0T0xKclZZQUk2MXBYRkNaSFlRQ3R5LXRaVW1MYjZ4R2pqby1Kc3JaVkp2SWJQNXk0M1dfeEFsbkQ2SVNtbUlxZmVFM0lqRnR2QXBsR0JUUk1SaHMzQzJ1bFZPYlFR?oc=5",
+          "domain": "The Star",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T04:50:00.000Z",
+          "rank": 9,
+          "rel": 4.6
+        },
+        {
+          "title": "Republic of the Union of Myanmar National Unity Government www.nugmyanmar.org Statement on the United Nations Security Council Meeting and the 40th Special Session of the United Nations Human Rights Council on Myanmar 8 December 2026 The National Unity Government (NUG) of the Republic of the Union of Myanmar takes note of the convening on 7 December 2026 in New York and Geneva of both the United Nations Security Council open briefing and the 40th Special Session of the United Nations Human Rights Council (HRC). Holding these meetings on the same day makes clear to the world the urgency of the crisis in Myanmar, and the pressing need to translate the landmark November 19, 2026, judgment of the International Court of Justice (ICJ) in The Gambia v. Myanmar into concrete multilateral follow-up, monitoring, and accountability. This historic ruling of the Court is binding, final, and without appeal. Paying tribute to the courage of Rohingya victims and survivors whose testimony made this jud",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcmdnbERaSlVFTUxNb1RWcEJIZFRON3NybDdVRnlXRWJOdWRZbXl1WDBOWEE2bnBFV3V1NmxvRWV2cm5SZHdxRmpaMFR5QnJKQkE5WEkycHNtNkZWYzRveHJIM3NDdnZlVHFEZEJtQldoZ1J0VlFpeHdadHlJTng4d2RTRXpTQmNUakQ4RnY4dFRLRmxXRkxXaDRJajdiRVkybDdreTRqZF8zY1NySjlfYjdDdm03Sml1VE9jaDhDYUtvVDBDeFhyU1ZrSGJaa1pmWmZORXk5QQ?oc=5",
+          "domain": "Facebook",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T06:46:23.000Z",
-          "rank": 82,
-          "rel": 5.7
+          "ts": "2026-12-08T15:43:25.000Z",
+          "rank": 84,
+          "rel": 4.2
         },
         {
           "title": "Is Myanmar's military regime gaining legitimacy from the international community?",
@@ -2035,18 +1853,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T13:00:00.000Z",
-          "rank": 26,
-          "rel": 5.3
-        },
-        {
-          "title": "Senior Arakan Army Commander Detained in Thailand",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzNabW1sZjdvZTRrMEdZZnhWdUFkWlRrbUx2OFowQi1OS1BuakcxbXZMQVZfWm5lYmxCLWJiMWo1NjBib05IM2dJelQ1TzFDaVoxTGtoa2hIMFc3Qnpmc3RqdS1IbmJJY3AzVTBiOWdvTHFpM2dhU2pmR2J4bjJjWWQtOGV6aFNsYW1mbllfdGttQjZWb2lFWmNRVGVQODNDQkFTXzJBcWN2RlVKQ1ZLZQ?oc=5",
-          "domain": "The Irrawaddy",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T05:22:26.000Z",
-          "rank": 37,
-          "rel": 4.7
+          "rank": 52,
+          "rel": 4.2
         },
         {
           "title": "The Gambia v. Myanmar: The ‘Genocide or War’ Debate",
@@ -2055,210 +1863,150 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T08:07:51.000Z",
-          "rank": 1,
-          "rel": 4.7
-        },
-        {
-          "title": "Republic of the Union of Myanmar National Unity Government www.nugmyanmar.org Statement on the United Nations Security Council Meeting and the 40th Special Session of the United Nations Human Rights Council on Myanmar 8 December 2026 The National Unity Government (NUG) of the Republic of the Union of Myanmar takes note of the convening on 7 December 2026 in New York and Geneva of both the United Nations Security Council open briefing and the 40th Special Session of the United Nations Human Rights Council (HRC). Holding these meetings on the same day makes clear to the world the urgency of the crisis in Myanmar, and the pressing need to translate the landmark November 19, 2026, judgment of the International Court of Justice (ICJ) in The Gambia v. Myanmar into concrete multilateral follow-up, monitoring, and accountability. This historic ruling of the Court is binding, final, and without appeal. Paying tribute to the courage of Rohingya victims and survivors whose testimony made this jud",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15ekd0RHpCY2haQlUwUnpYRllfU3psWjRTUHZKUnBaVktLcTBqcVhnbW1XZVM0VnpCbV8wYzVOakZmY0poenloeDR0T3p0T3Q0dUFlSkJBdlJYay1EdWdNS2F4WWtaZXZTYWdzVw?oc=5",
-          "domain": "Facebook",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T15:43:25.000Z",
-          "rank": 44,
-          "rel": 4.6
-        },
-        {
-          "title": "Myanmar’s economy may expand just 1% as civil war, costs bite",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHduQXVJVmZZdjBHYXdISV9WeG93aGxXYTU4NHNKeVp0cmpaeWFuY1YxVEtNT1BXSFNLaHF4Q2FaQk93WXFhMkFZM1R4TWwwcHBtOV9JMUVyaG5fdUdHbGZ1d3N4bzN2RkV3OVVjb0E4N0tkMGwtb0lmbmxxaFRzdWUwNkRRb0JWVTE1V29rR0lBaVRkbkFvSVlWUDR2NDRVQ1FZaUswTmR1QzMx?oc=5",
-          "domain": "The Business Times",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T06:35:00.000Z",
-          "rank": 4,
-          "rel": 4.5
-        },
-        {
-          "title": "Anutin denies prisoner swap talks with Myanmar over 800 detained Thais",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZekI4MjhnMTJLWkI1UEZJMEc5bEh5WTdYUmxHalM3MWJHa1dSY19qaWhlbzlqeEVTNVd5VE1IRUdoeHJGazZpMElmOGZyaGp3bXU0?oc=5",
-          "domain": "Thai PBS World",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T10:26:50.000Z",
-          "rank": 9,
-          "rel": 4.4
-        },
-        {
-          "title": "World Bank cuts Myanmar growth outlook on Iran war, El Nino",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3Y1VUM0VlplemtZLVFnZ0NyY2c1WU9DY0tNNUZVeTJoRm92U1EwT1lFVWNnM1VwcDdfSjZhVldWMm1NTmd6Y3d6dXlGcXFhdjVZWTcxTnZwVkJlTTlsWFpEd2dxTFMxUFlrZFMyX1M2ZS10dENkaTlNTlNOZEN6WG5MQTVlWTFQeXhB?oc=5",
-          "domain": "CNA",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T07:41:55.000Z",
-          "rank": 8,
-          "rel": 4.4
-        },
-        {
-          "title": "World Bank forecasts just 1% growth for Myanmar as civil war and soaring fuel costs batter livelihoods",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjBpTURLZnhxcnNyLVlrSjRQZE1wUFhmaFRUWVF6TEpXeDJVaGhTcWFscDN2Wm56ZjExcHpnRllNdGYtc1J3ODdUZkk5UmtQdlVHSDRScHA0c3ctdUprcl9fR1Y2Zi1TUmNiUktKa0xwd2pHMHpsMldQREZUZFIxeWxaemxHYWY5aWlfTXZEU2l5UWE2U2VqQThvekxYcE5DNEhLYmp5RUQ3ZmprSVlDNGRES2hnYkRnNUFiRUd4WkhqY3FOYnBtUjZ2WWI?oc=5",
-          "domain": "联合早报",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T09:18:43.000Z",
-          "rank": 18,
-          "rel": 4
+          "rank": 12,
+          "rel": 4.1
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:15:04.124Z",
-      "count7d": 26,
+      "fetchedAt": "2026-12-09T05:42:44.279Z",
+      "count7d": 27,
       "prev7d": 17,
       "capped": true,
       "surge": false
     },
     "ME_SPILL": {
       "query": "(Houthi OR Houthis OR \"Red Sea\" OR \"Bab al-Mandab\" OR \"Bab el-Mandeb\" OR Yemen OR \"Iraqi militia\" OR \"Popular Mobilization\" OR \"Golan\") sourcelang:english",
-      "granularity": "day",
+      "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-09",
-          "value": 25
-        },
-        {
-          "date": "2026-11-10",
-          "value": 122
-        },
-        {
           "date": "2026-11-11",
-          "value": 222
-        },
-        {
-          "date": "2026-11-12",
-          "value": 31
-        },
-        {
-          "date": "2026-11-13",
-          "value": 10
-        },
-        {
-          "date": "2026-11-14",
-          "value": 4
-        },
-        {
-          "date": "2026-11-15",
-          "value": 3
-        },
-        {
-          "date": "2026-11-16",
-          "value": 1
+          "value": 17
         },
         {
           "date": "2026-11-18",
-          "value": 15
-        },
-        {
-          "date": "2026-11-19",
-          "value": 14
-        },
-        {
-          "date": "2026-11-20",
-          "value": 47
-        },
-        {
-          "date": "2026-11-21",
-          "value": 26
-        },
-        {
-          "date": "2026-11-22",
-          "value": 35
-        },
-        {
-          "date": "2026-11-23",
-          "value": 16
-        },
-        {
-          "date": "2026-11-24",
-          "value": 95
+          "value": 20
         },
         {
           "date": "2026-11-25",
-          "value": 88
-        },
-        {
-          "date": "2026-11-26",
-          "value": 81
-        },
-        {
-          "date": "2026-11-27",
-          "value": 65
-        },
-        {
-          "date": "2026-11-28",
-          "value": 183
-        },
-        {
-          "date": "2026-11-29",
-          "value": 262
-        },
-        {
-          "date": "2026-11-30",
-          "value": 61
-        },
-        {
-          "date": "2026-12-01",
-          "value": 37
+          "value": 35
         },
         {
           "date": "2026-12-02",
-          "value": 32
-        },
-        {
-          "date": "2026-12-03",
-          "value": 21
-        },
-        {
-          "date": "2026-12-04",
-          "value": 25
-        },
-        {
-          "date": "2026-12-05",
-          "value": 18
-        },
-        {
-          "date": "2026-12-06",
-          "value": 8
-        },
-        {
-          "date": "2026-12-07",
-          "value": 2
-        },
-        {
-          "date": "2026-12-08",
-          "value": 6
+          "value": 28
         }
       ],
       "articles": [
         {
-          "title": "Coalition: Jazan Region Targeted by Missile Threat and Attack by Terrorist Houthi Militia",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZzdxUUdhNEg3YllVSUtILXRpVDVjNHQwclJnYnVwZzhkQ1ZUZVNNR2lTUVpUNFJfTlp0dG0yMjBjbWN2ZUxLeUVR?oc=5",
-          "domain": "وكالة الأنباء السعودية",
+          "title": "Saudi-led coalition says it intercepts Houthi missile, 2 drones targeting Saudi Arabia",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU5NQVhxNlhQU2dDR3lOb3lqbEl0WVZYZWZPXzdYSEtHbHduWW8yVGVhSUR5S0FlSEN3bm54a1AxZDNxLWxucmNLaVlHMWZKQkZjaWY0S21nTzJnTE5iWEVRek9HdERkaldfbGRZLTJwV2lORzRzOXowMHU2M0tGVnM5aEtTZ3A5MVFKcF9Sb0tGQ3FoTjZFajdKb09lazRXcklwcFZpVnJkMDFBLVFvTXJ2UW9VbVJNSzA2SkZmaWx6c1JEdm0yeg?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T05:33:06.000Z",
+          "rank": 28,
+          "rel": 12.9
+        },
+        {
+          "title": "Saudi-led coalition says it intercepted 2 Houthi missiles fired at Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGdyTjBycnFhWkprZXpsOUg3R0VPRjQ1dVJsbGQxbm5meFhOMVlMY1M5WHpiZjdlNWZrUVMzNkZFX0NnaXlSUXNlb1BJc2lpZ0l0bEs5VkxKemNqMkRRdmxjRVpUNkY2d0RfdEExOGdWOUxXRy15MmduYkl4c0hXNDRjaXRZdWQ5Q21Yd0NMUFdtNFZNMkVRWmpacUpzbk9aSUU4X00tc0pZRXYwck5QTEZSbWhqQnM?oc=5",
+          "domain": "FXStreet",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T18:17:29.000Z",
-          "rank": 88,
+          "ts": "2026-12-08T23:40:46.000Z",
+          "rank": 47,
+          "rel": 12
+        },
+        {
+          "title": "2 Houthi missiles fired at Riyadh intercepted, Saudi-led coalition says",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFlaT282ajlrckMtVDBZWmZIVEZGTUFvck1IV0djNkNpam9FTEhhYjBwMmo0bE8xd1hEQUQwLWdOMVBKWG1mTnZ0S0NYa0o0Z3ZlSVFYQ3Yya1luTmNmZDR2S3pzM1ZuQkNxSnlkWWZMWHBSc2lEQWk1X3FWTU84R0tVejN2a2ZwV0dTaDFuYjRNeDNQRXg0eHBzRXFxTTJqYzRWLTI2WWFlTHB6emNYMG1WVUNwNHV4UWRoeHVSWGNwdkJBU01VYUYybXFzLTc4clNVWlFKQQ?oc=5",
+          "domain": "www.tmgm.com",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:59:31.000Z",
+          "rank": 81,
           "rel": 11.9
         },
         {
-          "title": "Saudi-led coalition says it intercepted 2 Houthi drones bound for southern Saudi Arabia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPenZxT2l3RWVZZUhDRVZBMXVXcFo1dmg1eGV3LW1manVJdEw2ZEZfRkg4QUpvTjB4a0I3TDVtWmVONXlKc1Z3LUNybXJ2RWdaQ1JNMG90TUk2VERGc3NPOGE2NkhRMFRCMnJNekJOQ29sX0ZKRGk1WGQ5OXBiallJRjdMQmd6cmJlY2J2M2QzS05vVDltRnY2S2JCbDJKNGlJVFNDbHhiX1J3ZlpfRzZLN0dET2wycXIxS19KdVNuenFld1ZZbmtHNkZoVQ?oc=5",
-          "domain": "Anadolu Ajansı",
+          "title": "Saudi coalition says intercepted missiles after Houthis threaten Riyadh landmark",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlFZRmoyRWNsZndPQ3NieTlnSjFJVnNiZUhjdmFaZ1NlTUh3cEVaUXAxdHNtbHppZUhCQXhJaVVHSDlHT05FUEFNSmFrOTUydzdaY3NweVBiOUtZYTEyV3ZyR2FmNUNpMUl4cWNYNDhsbTJVLWxaNG9zTVlUZjJ2aGJLQUUzREJ5X1RXUTdKRUdIZC1VTVFvZUZNNnVFSXRvaVR5NlFXck9nbFZVaUlUcDNwWnZuaDJpdFFiN1FUR2VwMFNY0gHEAUFVX3lxTFBCUVlGajJFY2xmd09Dc2J5OWdKMUlWc2JlSGN2YVpnU2VNSHdwRVpRcDF0c21semllSEJBeElpVUdIOUdPTkVQQU1KYWs5NTJ3N1pjc3B5UGI5S1lhMTJXdnJHYWY1Q2kxSXhxY1g0OGxtMlUtbFo0b3NNWVRmMnZoYktBRTNEQnlfVFdRN0pFR0hkLVVNUW9lRk02dUVJdG9pVHk2UVdyT2dsVlVpSVRwM3Badm5oMml0UWI3UVRHZXAwU1g?oc=5",
+          "domain": "NST Online",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T21:20:39.000Z",
-          "rank": 15,
+          "ts": "2026-12-08T22:49:29.000Z",
+          "rank": 50,
           "rel": 11.9
+        },
+        {
+          "title": "Saudi air defenses intercept 2 Houthi cruise missiles fired toward Riyadh region",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjMxNThrczYtb09pRHZJejVSYXFNd3k1NHVaME8tbHdUTVQ1SHR6OFhpUTZVbExheFJ0Y3dIZFhDcGtoVlZKNHFJS0o1OHAyQjZhMVA3UzR6UWp6Rkp0YmFudFF6cHFKMjg0OFdPOUV4ODFrXzdXNUt1V0JrYjVrOEdqazdEMEczVTRDa3cyaV9uRkdHOXUxdWp0cmdEbVkwbUctYlI2ZWJqV1lSZjBBZzlvbGRrbHVvUlpNSVY4UjlIWWM?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:47:54.000Z",
+          "rank": 17,
+          "rel": 11.8
+        },
+        {
+          "title": "Tower damaged in Saudi capital amid Houthi missile attacks",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm5kZV85ai1Nc2tpRElEQVZJTFgxNjlINmZhMHZ3XzJXWElyZnpmcWZnVHVWVVZGWEdVa2FBUEpISk5pV1hPazZUejZxWFRUYm84UVh2aVR0MFZDaXBzTldhY21SaFVuV0FVbm5jazh1Qkd1eW9iSUxLUzFLSThvVGZ4eE5CdGpIajUxaXJ3MXVuSldmaU8xSmZUU1NHeHNWZ2Fmckdn?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T00:49:09.000Z",
+          "rank": 20,
+          "rel": 11.6
+        },
+        {
+          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
+          "domain": "Al Jazeera",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:06:10.000Z",
+          "rank": 1,
+          "rel": 10.9
+        },
+        {
+          "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbkRxUmx4RnJQTjViR1VvR2ZrNUhXQU1aTTF4bnlIRVJPS0JUMnkxTzVsX2dzNF9nWS1vdXdPRm9PV3JhU1JDbmhHRGpMdGNhSExKdkM1eWxQS2E2Y1dWMEFndWgzUDIySTA2dkpHdnZtUFJPUFZNQWRnSU9WcFNhU0NVeGpkeGs2dG1mNHZzdjhrd3V3LTFOUmVsQXNwTU5RNUpsZEdVNlBJSk1pVWxnTFhGaWVDU295Vmhmd2ZUVTZZVlgyazZjdzFoSHprWXc?oc=5",
+          "domain": "The Straits Times",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:31:00.000Z",
+          "rank": 2,
+          "rel": 10.8
+        },
+        {
+          "title": "Houthi militia attacks iconic tower in Saudi capital Riyadh, wounding locals, foreigners",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43dkJIU3h0QzJ5cFQxcngycV9OM3hScEhPMmMtTnVWOGlvTVdBZzZ4b1RFankzVFJnY0FVRVRLeWptd0E?oc=5",
+          "domain": "SunOnline International",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T04:46:35.000Z",
+          "rank": 88,
+          "rel": 10.5
+        },
+        {
+          "title": "Saudi’s Kingdom Tower damaged in suspected Houthi attack as strikes on Riyadh escalate - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnZqYjJkajMycjZ1YkVfZlV5YThPQUw1S1FyZ3NKWTRJNXdCTW5Pa1BHTlh1Mlo0T1VPa3FSVC05UlJmcm91WWF6dG5Gbm1wT0VwY0NLWVBlYTdlMmx2d2FxWm1EQlVqS0Mxd1pFRnhUTTZTODJUcEhIWjk2Y1cyc1JUUDBmN2hhZFBoTVZqYjJlMXNlazhjUHFOVkdYa0VKcy1MeHFCZWVwUERaeXpBN3lMMzNGbVE?oc=5",
+          "domain": "LinkedIn",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:23:29.000Z",
+          "rank": 97,
+          "rel": 10.4
+        },
+        {
+          "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUldOeDYzMGpmWEpMVVVLWThKLUE0VjZ2aV9QZTdQV2ZxaVJvZTdGeW9YNXVoU29YLUVqcU9XMjlkOXBNY3JRMmpNY081OWF2ZWtmMFIwVi04dlcxRDI2Q0FZQkszbUZfd0JJZy1JaHNkM0pTRjhvTlcwZ1IwcW45eVRydE9oTXBVTjctN0RvYU5jOTF5VGJsRXBiQ1hEWkVOdFduamdPb0pscVJ4T0dnRjVn0gG3AUFVX3lxTFB2cTFHQ1VIZEpqX1JwQTdLU3pYZEoxUk51T3JOeEUtTHVKTHZfT0hneC1GRm9uM3l3MlR6VjhaWU5MVU5kdy1IRUZNMnNvYzVrZnMzV3EwZ2sydV9CTERmVFMzZXYtTThnRGFVR2ZGdjhLbm1tRDZJbVZUYmRmMElyWC1DZERtMVVlLXhIU0VwbVJ1THpxcWcyMXJJQlYtQ1ZJTmE2Mkd1cGxQekdFUGZ0QUxfYTMzTQ?oc=5",
+          "domain": "Al Jazeera",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:16:48.000Z",
+          "rank": 14,
+          "rel": 10.3
         },
         {
           "title": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
@@ -2267,107 +2015,17 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:46:04.000Z",
-          "rank": 14,
-          "rel": 11.9
-        },
-        {
-          "title": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZll4cEdpRGNKREZxZEpmUEFYU2djc3BrQi1wLWE2NTJJZkRrM3NHSVVVSG85NzRTR1V2S3dYRmw4TndORGYxWlNtR0tEelFTdmZyNmxKMnpQMFZyVVNaMFpTVHpXUGVFTGZyMDNVYU1xVG9GUGV2RFV2Skc1S0tteHFwQlhSZTlNX3VOQnBQSVRQYXVPbkREcU9BTHFwbE5NWjBUdU5odEh5SHJWUWRLSlpxSDhlRVBLQllud29odw?oc=5",
-          "domain": "Middle East Eye",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T18:39:00.000Z",
-          "rank": 26,
-          "rel": 11.4
-        },
-        {
-          "title": "Arab News | Yemen military carries out 1, 124 strikes on Houthi positions",
-          "url": "https://www.arabnews.com/middle-east/yemens-military-carries-out-1124-strikes-on-houthi-positions-3015687",
-          "domain": "arabnews.com",
-          "country": "Saudi Arabia",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T17:15:00Z",
-          "rank": 0,
-          "rel": 10.9
-        },
-        {
-          "title": "Yemen’s military carries out 1,124 strikes on Houthi positions",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGtLWDhsM0I3alV4amYzVWdDUmFna3F6UHM2UzdoT0JGMDVDNkhUS3RXa3BCSHlvT0hUTUFVWGduUVczWmU1d1pYTTEtWU92NG1DbElrM1VURmRfdXNRd3JfZ3FGLS1pUFFSQzZXUVU2VWdXbjc0azIzQWhrb0ozN20zN3diMDFSWVJHU2NLLW5zTzJMOW5xamh5T1BYVnFXbWhvNmhRalM?oc=5",
-          "domain": "Arab News",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T16:43:18.000Z",
-          "rank": 8,
-          "rel": 10.6
-        },
-        {
-          "title": "Most Gulf stocks in red on Saudi-Houthi clashes, Hormuz disruptions",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5",
-          "domain": "Reuters",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T13:26:30.000Z",
-          "rank": 18,
-          "rel": 10.1
-        },
-        {
-          "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh region",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUM5Q04xT0tPSUVGX1JtTk8ycVlteXZ4Q3BEQV84c1dzT2tJVU0tdXN6N3hCdVc0TlRQbWVhaXIzX01DY0dLWlJaUkNrQkFQY0xUUERyNDRhOWJRRlk0WnhSdnBWaklGUjVnQldDRlk0OGZ5WjVOUFNHd09WTmlKd2NjZ1FEblNJcF9RSkRYM2kwaWdHcjc1aXZPZExic3RUWXJWTUJCQjRwbGhpTUlSeFFZSmlsd3Y1R0d1UWJ2SHc?oc=5",
-          "domain": "Anadolu Ajansı",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T21:12:37.000Z",
-          "rank": 67,
-          "rel": 10
-        },
-        {
-          "title": "Mideast Stocks: Most Gulf stocks in red on Saudi-Houthi clashes, Hormuz disruptions",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0F5bm1MS1VIRXlMbDVWb3Zlc2R0OHFLeUlxZTVVU2FLV0I2MzJZRFJGaU1WTEN5S3hlSG1FMGF0aTRDOE0tX01KSVlRMzhaN0F4ZWd6X3BDOVJKYU1LWDhoQ3lIc2ZWeU5WZTVMV0N0R3A5Q3lQT3dILUZvYVZQaThsUkhNU01XRnpjbVJodlVnMTA4YS1nU0dIZGwxSlExVWQ1VzF1Y0djcXNBUkJjU01UdU5BYmEzcXBYLURuRFRUTVZKMktTUG5n?oc=5",
-          "domain": "Zawya",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T16:30:00.000Z",
-          "rank": 36,
-          "rel": 9.5
-        },
-        {
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-          "domain": "Al Jazeera",
-          "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T02:40:56.000Z",
-          "rank": 19,
-          "rel": 9.3
-        },
-        {
-          "title": "TERROR ATTACK FOILED: IDF Eliminates Six Armed Terrorists Near Syrian Border, Releases Dramatic Radio Recordings",
-          "url": "https://www.theyeshivaworld.com/news/israel-news/2632593/terror-attack-foiled-idf-eliminates-six-armed-terrorists-near-syrian-border-releases-dramatic-radio-recordings.html",
-          "domain": "theyeshivaworld.com",
-          "country": "United States",
-          "date": "2026-12-05",
-          "ts": "2026-12-05T21:30:00Z",
-          "rank": 4,
-          "rel": 9.3
-        },
-        {
-          "title": "Four Injured in Houthi Drone Attack on Gas Station in Saudi Arabia Khamis Mushait",
-          "url": "https://english.aawsat.com/gulf/5350585-four-injured-houthi-drone-attack-gas-station-saudi-arabia%E2%80%99s-khamis-mushait",
-          "domain": "english.aawsat.com",
-          "country": "Syria",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T17:15:00Z",
-          "rank": 2,
-          "rel": 9.3
+          "rank": 51,
+          "rel": 10.3
         }
       ],
       "screen": {},
       "screened": false,
-      "source": "gdelt-timeline+gdelt-articles+rss-articles+unscreened",
-      "fetchedAt": "2026-12-08T21:25:21.812Z",
-      "count7d": 112,
-      "prev7d": 777,
-      "capped": false,
+      "source": "rss-articles+unscreened+rss-counts",
+      "fetchedAt": "2026-12-09T05:52:23.562Z",
+      "count7d": 28,
+      "prev7d": 35,
+      "capped": true,
       "surge": false
     },
     "RU_EU": {
@@ -2375,19 +2033,19 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 10
         },
         {
-          "date": "2026-11-17",
-          "value": 44
+          "date": "2026-11-18",
+          "value": 43
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 7
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 39
         }
       ],
@@ -2399,8 +2057,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T14:36:21.000Z",
-          "rank": 4,
-          "rel": 10.7
+          "rank": 5,
+          "rel": 10.5
+        },
+        {
+          "title": "Poland clarifies its position on intercepting Russian missiles in Ukrainian airspace.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFV6RWZWaUJQU19HRkpJdUhqdmxHZ3pXU1FpMGpYVl9vS29Gem5ORkVhN2x0QlhRaUNSeVNjdXZKRFJmOWgtUFU4aC0ySWZncEYwd0t1cTVyTmVuSTIwdmU1VUJPNTN0X0Z4bVYzaDZqS3VTbmY5dmhpMU9oRVBzeGVGbjNXUUpzQnVsalE5dlJfOWlTekZMVUtmWDgxQQ?oc=5",
+          "domain": "Vietnam.vn",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:26:05.000Z",
+          "rank": 35,
+          "rel": 9.5
         },
         {
           "title": "Poland Won’t Shoot Down Russian Missiles Over Ukraine Without NATO Consensus",
@@ -2409,18 +2077,8 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T10:12:34.000Z",
-          "rank": 23,
-          "rel": 9.8
-        },
-        {
-          "title": "Lithuania backs proposal to shoot down Russian missiles over Ukraine threatening NATO",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aUzRiTGJyNlhxTzY0b0dPRUd4VWZSRHcyOGJwLXlnLWQtcnRnOXEyMno1T3NGTkQzNFpzVGhlaHlLUnlJbXZaRU5EcEdfZ3dTOWctOVNNMk1VZ1ZrN0FSWjZNOHTSAXBBVV95cUxOYnFaMUdnMjEyN3djV3ZVNkNmUUhwQ3p4MXNKZkt2VWdhX2VpaVFCenRtQUhJUFUwVURMdGxuUFJIR3dMYjl0QlVJZFhrMlFWeGdvYkR1ZmNhTjNRLXRIX200dEpmSl9BSnM4b3JIbklj?oc=5",
-          "domain": "Українська правда",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T13:04:00.000Z",
-          "rank": 27,
-          "rel": 9.7
+          "rank": 32,
+          "rel": 9.3
         },
         {
           "title": "Two charged with Russia-ordered sabotage at Starlink station in Poland",
@@ -2429,18 +2087,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T19:32:00.000Z",
-          "rank": 0,
-          "rel": 9.5
+          "rank": 1,
+          "rel": 9.2
         },
         {
-          "title": "Will Poland Act Alone? Defense Minister Answers on Russian Missiles Over Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjZzJmcGU4WU9WZUo3cHZSZzlCaVdSY3pCbGxya1dFb21jaURJczQ1RGZGQ1Y3NzFWaGdjX3had0pGMEZtNFZTdGdoZw?oc=5",
-          "domain": "Kyiv Post",
+          "title": "Lithuania backs proposal to shoot down Russian missiles over Ukraine threatening NATO",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aUzRiTGJyNlhxTzY0b0dPRUd4VWZSRHcyOGJwLXlnLWQtcnRnOXEyMno1T3NGTkQzNFpzVGhlaHlLUnlJbXZaRU5EcEdfZ3dTOWctOVNNMk1VZ1ZrN0FSWjZNOHTSAXBBVV95cUxOYnFaMUdnMjEyN3djV3ZVNkNmUUhwQ3p4MXNKZkt2VWdhX2VpaVFCenRtQUhJUFUwVURMdGxuUFJIR3dMYjl0QlVJZFhrMlFWeGdvYkR1ZmNhTjNRLXRIX200dEpmSl9BSnM4b3JIbklj?oc=5",
+          "domain": "Українська правда",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T11:34:23.000Z",
-          "rank": 36,
-          "rel": 9.4
+          "ts": "2026-12-08T13:04:00.000Z",
+          "rank": 38,
+          "rel": 9.1
         },
         {
           "title": "Estonia Warns NATO Countries Could Withstand Russian Air Attacks for Only a Week",
@@ -2449,18 +2107,28 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T18:47:04.000Z",
-          "rank": 15,
-          "rel": 8.8
+          "rank": 14,
+          "rel": 8.7
         },
         {
-          "title": "Poland will not shoot down russian missiles over Ukraine: NATO has no unified position",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbW1oZXN5YktnUlJBQllzUEZFSXUyMkhValFWV3hIb1d3N29wRnhVTXJIalVxMloyeWg2bUU4SE4zOGZpTDEyUGhOdGJHZTBnOE1KdXVBckFxRktiemRhNmQ1UE1EamZ5TkI5WW1MQzM3YjF1VGVlcFo3V213ZjRpdDBQa1FjcENmUlNHdmlZNFBuaGhpSldIUWxNdlQwZk9oZ25YUXZ1dnQ4NVZBdmZaM2lqYVg3SXAyUFN3LXpxb9IBxAFBVV95cUxPRU5jSGpLaDJCVVRtQXNLRkFOXzVILUZEdUpZald6c0taeW5MSUl2YWlwcEtuWmhIQ2NsTDdjUmR0TDhVQm1tVHdVS1Rndm5YdUxLbW5pLXNUdGxxaUNVdVRxbmt6R3lMcnlIaXhoVnNZVTFGUEhvY21yWkhxUnN5Mmk3VE1BdFBVa3BZNU1ka1E3NThpX0plZDRMRDg1amhBUFhFZDVkZHNIcnZ1SUxWNVRzb1VCX0JVVGNSeUhDRVJPaTI5?oc=5",
-          "domain": "ukranews",
+          "title": "Lithuania backs NATO shooting down Russian missiles over Ukraine - RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGI3RDBiOTI4d1ZGZ1RVMFM3dWhJN1dvMWdtZlhqWGRKZ0NqU2V2bWpJbHgybzctdmloSHEwNnRKUUQyM1F5S0JaRHRrTjlZQ1JkNjZGdm5QYWxGMGh5QXc0cWJlRnhQZEVmRHdxN3RyT0lsaGNyWE1SN1JoSXFVZl9lWFY0ZHdaUlJ0VEhwR0k4Z0lj?oc=5",
+          "domain": "RBC-Ukraine",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T11:16:23.000Z",
-          "rank": 93,
-          "rel": 8.8
+          "ts": "2026-12-08T14:48:00.000Z",
+          "rank": 77,
+          "rel": 8.7
+        },
+        {
+          "title": "Will Poland Act Alone? Defense Minister Answers on Russian Missiles Over Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjZzJmcGU4WU9WZUo3cHZSZzlCaVdSY3pCbGxya1dFb21jaURJczQ1RGZGQ1Y3NzFWaGdjX3had0pGMEZtNFZTdGdoZw?oc=5",
+          "domain": "Kyiv Post",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T11:34:23.000Z",
+          "rank": 51,
+          "rel": 8.6
         },
         {
           "title": "\"Unrealistic\": Poland has ended discussions on independently shooting down Russian missiles over Ukraine",
@@ -2469,18 +2137,18 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T10:14:39.000Z",
-          "rank": 60,
-          "rel": 8.8
+          "rank": 85,
+          "rel": 8.6
         },
         {
-          "title": "In Finland, they determined how a Russian drone ended up on the country's coast",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmtwZHBtMG9IR05tY3dnbURnRkJkWTc5djFrS1ZwSHFPUEZoUzRGeVZILXdackFnRnRxTV85bllPbTVlcFRKQ0E5aW5sVGhLLVVUT3J6aXp2ekRnNWVzb3dVckowaUMxQ1VmXzhlZC1hWVF4XzNDN2tHUDAxYmFPN3NuSExzTGxnUjNPc1I5bUVKUmFuR1hBZ2dsbUQ2dmt3elHSAaABQVVfeXFMTkZWX2VPZjFoeV9EV3ZXUFZUSFRDNHVkSXVvWmxwbjRGNzcwNVpPSldaLTlkLVZETzk0V2lfWWhlYkRlV0x3X1JIUDJtSklHQ016SE1YbmRmOHpVV0N3dUpKWmJPTTRiRWw0MS1Wd0o3c1BlQkFtamxRcENFR2hsQUM4Y3RRQ0hpQU9Nb0tJbWFqeWgyRmFaVG5hRW40RGxMNg?oc=5",
-          "domain": "Українські Національні Новини (УНН)",
+          "title": "NATO’s air defenses would last a week in war with Russia — Estonian Defense Minister",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU8xbkJfTlpRS1BxUnYwSThfT0tLdkJmTnBxUFo4MTZrUE1INEhIS25nMmkydHVUd2pOcFIwX015aXlRbUxuSm1DeVhMZ1FVdEViNFVpeFVIT1V4cE5NcHpaRlRSamRqMDBFbUxHRzRsT3VuNmZyRWFLYkEtdWdkb0wyWHpYU3d5S2RXcTBQcDgzcHd2ejZRNjVWNEpGS19W0gGcAUFVX3lxTFA0U25qbjRVcDF1MlI1dTdFdWRHQVllVmluQnVhei1DeGxaYVhKV0U5eHgwaEhaOU9wWGs0a0Y0aW1mNkkwRWY5RVdHdjdKcVNqazl6elZJNU1nSVp5d01hM0xIdlhUZzdmNDRVUzZrd3A2VWIyMUkxNDdtMW9iaE9kOXpVb0lQMjRtdDFHajFfWDV2NC0xc2VGZDYyNw?oc=5",
+          "domain": "The New Voice of Ukraine",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T21:42:32.000Z",
-          "rank": 11,
-          "rel": 8.6
+          "date": "2026-12-09",
+          "ts": "2026-12-09T00:53:00.000Z",
+          "rank": 27,
+          "rel": 8.3
         },
         {
           "title": "Poland technically ready to shoot down Russian missiles over Ukraine -- Polish general",
@@ -2489,34 +2157,24 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T18:18:00.000Z",
-          "rank": 81,
-          "rel": 8.4
+          "rank": 79,
+          "rel": 8.3
         },
         {
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ONDdaMy0xTGlsbXhSZTk4TmVnaTY2SGs5Vk9QWXVRT0xWWTlsRE1jalFqblR6VTVzQ1I1TWdmd014X2UzMWdDUjJaVnlFSThfZE8zaDg2QjR6OEU?oc=5",
-          "domain": "BBC",
+          "title": "The Baltic Sea could become the first battleground between NATO and Russia",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnJ2elVTS0xSaE5pSnk3YkFwZUlTbkUtRmR6VWh6dXBWcl9hQ0RkME9TRDVTcGh2TEZuNDV6Vk5QMmRueHRHbFNnUUxqZUJ5QWRPSXo1cFJ1aWxzVlgwV1RGTnFPOXFldXBvN0ZMNFNHRkxia3kxVEppRGU3OGpva2k4WnF0SDRnYk9hLVdoWmNaUjNnSVZsUWhaSU0yMWhULVFVbzItaWJrZjFD?oc=5",
+          "domain": "Defence24.com",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T17:18:43.000Z",
-          "rank": 1,
-          "rel": 7.9
-        },
-        {
-          "title": "Lithuania Suspends Extra Troop Deployment on Kaliningrad Border",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlpWeEdzTi1tMjRuV090eV9xaUpMZkxwMTJWZnVZWWs3SEt2Si16M01qal8xU2tueTdQTUQ1WFlMZjdQNzhoN0VldzlYVjBQTFpoOTZkUHZYZzFhSWVjSjVWczFyWk9wWHlQS25WOGFCYTE3UTdjczEtdWZzVzZ1dm4wa0ZEQzhvQVJybVVweVRTd1FNbkViR3prM2lrRnhfQnM4cw?oc=5",
-          "domain": "The Defense Post",
-          "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T05:18:02.000Z",
-          "rank": 47,
-          "rel": 7.8
+          "date": "2026-12-09",
+          "ts": "2026-12-09T05:00:00.000Z",
+          "rank": 34,
+          "rel": 8.1
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:37:10.384Z",
+      "fetchedAt": "2026-12-09T06:04:01.896Z",
       "count7d": 39,
       "prev7d": 7,
       "capped": true,
@@ -2527,13 +2185,49 @@
           "candidates": 30,
           "articles": [
             {
+              "title": "Europe Won the Flag War Against Russia's Shadow Fleet. Now It Is Running Out of Ships to Board",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalBzNl9WRml6TmVIaWczT2xWeDd4ejNLaEZYa3lNbmNGMjdsbjZKaVBrNmJ3SDhIR0dsSFBWcERyWlNDWENRcGNpTHJPVWpDTTB1R0FPRTNmbVlZM2FIVXRFTlVxaDV0aDdZdFlKRnE1aGUxbXY3Ql9XS3lmYzdUSGsxNjNBMFgxRE82S2JJaVdBY1V1cXpJUlQ5c2s0VWtBcU9HMXJXTmpuYnpkSE1oVEVFSkN4dHZVdjh5SC1jdmZxTjFpLTFYMV9tcw?oc=5",
+              "domain": "Modern Diplomacy",
+              "country": "",
+              "date": "2026-12-09",
+              "ts": "2026-12-09T03:00:01.000Z",
+              "rank": 7
+            },
+            {
+              "title": "Cuba-Bound Tanker Carrying Russian Fuels to Test Trump Blockade",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNpVkNyQmZxZUtlNDBsdGZETXZ3c2xaOWpOX1Z5X0Z6VVFKVjdsZWNhZTE2S1pRai1Xal9MS2Voc2ZXZVl1dmFtbVlrRDJJWFEzTjBkeVkxdHh0STZWY3o0dGFrUmpHMC14aDZwZjl3Q3VvZG9KdUQxcVhQVzhxUTFjdFF6LWJoQkdBSGNEVHdXamdnSVZqejBR?oc=5",
+              "domain": "EnergyNow.com",
+              "country": "",
+              "date": "2026-12-09",
+              "ts": "2026-12-09T00:14:20.000Z",
+              "rank": 22
+            },
+            {
+              "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1JGS3djNDJ6UGFmNXp2QjJZaDlDUkhJcGNOdzBVNEk0b0h3RjJxSDVNWGxqcEpCeG9vVEF0TERoby1GS0lhRFFwSmRjbHBmdnQ0NUswSElxVlhZOUtycWV0cWRWcDZveHd0Q3Vpa1BfY0FlUEFCOEk5NzFqZkdoWU5QZm9yUDkzNmo2V2ZCNW4taGVVOHg5NkFRbks3ZS0zUkE?oc=5",
+              "domain": "DD News",
+              "country": "",
+              "date": "2026-12-08",
+              "ts": "2026-12-08T18:45:10.000Z",
+              "rank": 1
+            },
+            {
               "title": "Germany steps up monitoring of Russia’s “shadow fleet” for signs of espionage and sabotage, Interior Ministry tells The Insider",
               "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WdF84UTB6dE1tOW1nVXVrWlR1bFRhaERza2ZJMjR2RFJXQlpzcTg3NmlVRTB4akNsWWZVTG52dzlHRkh1dDIxemVhQQ?oc=5",
               "domain": "https://theins.press/en",
               "country": "",
               "date": "2026-12-08",
               "ts": "2026-12-08T18:42:32.000Z",
-              "rank": 4
+              "rank": 3
+            },
+            {
+              "title": "Serbian prosecutors have charged seven people with trafficking explosives and FPV drones from Russia to the EU",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWl9hdVp3RGkza1pvUTVmRGp2UUtSRV9VNlMwa212b2hWRTk1ckR2R2UzTExIeG1KY0dJRUhKekhYMVVXTGVNamtPa3NZOUotb0VmcXFFS1NodWxGVkRqSGJUdVRvQUVuS2YzNjF0cWVnc1V3X0VHemFUM2FWSFh6SjAzYUotbEFJTjVfWlppdVJFLXhNZDZYT1kzWTNkS05ZbG5nY2VRcWZPeDlwOGdR?oc=5",
+              "domain": "Informat.ro",
+              "country": "",
+              "date": "2026-12-08",
+              "ts": "2026-12-08T18:01:06.000Z",
+              "rank": 32
             },
             {
               "title": "Route for Delivering Explosives and Drones from Russia to the European Union Uncovered in Serbia",
@@ -2542,7 +2236,16 @@
               "country": "",
               "date": "2026-12-08",
               "ts": "2026-12-08T16:39:43.000Z",
-              "rank": 1
+              "rank": 3
+            },
+            {
+              "title": "How Russian subs practice Arctic sabotage",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hMFBlbm9JVkpacXhaemJJN18zbUhqRnFxbEhtRDNnM2dMeTFZeEFXNk52YXduN0kxQkJ3SE1pR3hRbWdLR2Rkd2p0R2lEY3NHd21lLXJaV0JYZnRaTWdVRGJYWDVZc0pWZkdIZkhIbXQ1dktCYzVr?oc=5",
+              "domain": "The Counteroffensive with Tim Mak",
+              "country": "",
+              "date": "2026-12-08",
+              "ts": "2026-12-08T15:42:33.000Z",
+              "rank": 10
             },
             {
               "title": "How Russia could use hybrid warfare against Britain’s financial markets",
@@ -2551,7 +2254,7 @@
               "country": "",
               "date": "2026-12-08",
               "ts": "2026-12-08T15:03:00.000Z",
-              "rank": 6
+              "rank": 11
             },
             {
               "title": "Lithuania Backs Plan to Intercept Russian Missiles Over Ukraine as Poland's President Pushes Back",
@@ -2578,7 +2281,7 @@
               "country": "",
               "date": "2026-12-08",
               "ts": "2026-12-08T13:34:56.000Z",
-              "rank": 15
+              "rank": 16
             },
             {
               "title": "Sanctions against Russia's shadow fleet are working",
@@ -2587,57 +2290,12 @@
               "country": "",
               "date": "2026-12-08",
               "ts": "2026-12-08T13:20:02.000Z",
-              "rank": 7
-            },
-            {
-              "title": "Serbia charges seven over smuggling of Russian explosives, drones to EU",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3VZaVFIUEZRSW8wLWluSExGR1kxNkZfT0xYUHRpRmlOckxseWtTNzBtNFhNTEd0V1djWjE3UDlTSC13N3BqN0liV0VoVTh5aHpLTVI3aFFSV0RvR1dkcGJFOGhUYVJWSVpzX2x2dGE3U28yZ3RSU2ZTMDU0aGVyZFZhWFBhUUlDbFFFbUFydFMySlRfNHc?oc=5",
-              "domain": "Latest news from Azerbaijan",
-              "country": "",
-              "date": "2026-12-08",
-              "ts": "2026-12-08T12:28:54.000Z",
-              "rank": 33
-            },
-            {
-              "title": "Serbia Charges Seven Over Alleged Smuggling of Explosives and Combat Drones From Russia Into EU",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTElUd1NTV0JWQXd0UkRqVVFEcVEyTVpJOWJzYVl6RmZVVzUwRWpwZEhXN241amFmUzhnRlJ1OTc3MENXS1hsb2NaaW81MHhDS2lOeXg0Q2RmWUZFZXJaRUYwSU5lSXR2cUVEenN4emVEMzI3cHNSSEQ5SlZFMllQYk0xZzB4dDM5YUQzZzEyU0NENUlIOHNlbkJkUkp5U1FtVzJHbEIwZ29icF9wcHdIWlNyaWVBX2F2RE1oamgxV3hMR19WSnlmTDNSQnM0UQ?oc=5",
-              "domain": "UNITED24 Media",
-              "country": "",
-              "date": "2026-12-08",
-              "ts": "2026-12-08T12:24:14.000Z",
-              "rank": 2
-            },
-            {
-              "title": "Russia will intensify its attacks on Ukraine's civilian population and its hybrid war against Europe - French Ministry of Defense",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDYxMWQwazBuOGRsZGJkc3Q0bWp2M0JDUmcwQlJ2dlc1ZFFDXzJLM0UyYUdONURPdWRJNkNJcTRDaGZWZ0toYWUzNVRWdVBfUFJRdUJ5RkRSbDdvVVpJSEN3WkhDQTE4a2FzSDkyM0gtTTZxWjU1c185akdMYmVuWVpWajFhdU1PYzRFLUJfaGQ2N2NScGNkT1gtaVgtNmJrRUF5emJNeERrOEFpaFVMR0xYdm03N0JFUXpUMk51NktmWnVYXzF2RGd1QU9ydzk3bXfSAdcBQVVfeXFMTl9nLUZ6WGdaTFdyN0JtMVFnVkE0Q0Jqa0t1ZW5qZWJFd3lwUHFBYnNJRGJGRkpxeEtUekZoYVFXQkI3T0xfaDVHLTBlc1c0X29LQzFTdWl0Nlk2V19aU29OTWhXMWkyWW5JVlJGaWVIVkhqV3YzaklFWVl2Nnl1R3ROTjUzdUQ2WHRYRThCbVl3Sl81Yno0OHN1S2tvdENkTUNVczk5MHc5RXA0ZXR3M2dFaDNYUHY0VE51Y3JXYXNpdjA4ZEF2VzNjcmtSQ0tld3llZDZqVWM?oc=5",
-              "domain": "ukranews",
-              "country": "",
-              "date": "2026-12-08",
-              "ts": "2026-12-08T10:59:19.000Z",
-              "rank": 25
-            },
-            {
-              "title": "UK Seizes Russian Shadow-Fleet Tanker Smyrtos",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORmRwaGx6c1dzaFhGS1hHT05pY1VnbjROeExxQmYzcWlEcGlqN1RJdHRuYlk5UVl0WkFKczZkQjNyYWpRNVh2ckUtb3pfRzNoMzJHWkt2R3MyRHdXSmdyUWk0Q3VfaWRkY0l6QVdxQ0ZGTDJmem5kak5fSWJBUmJUZURR?oc=5",
-              "domain": "Wisevoter",
-              "country": "",
-              "date": "2026-12-08",
-              "ts": "2026-12-08T10:19:00.000Z",
-              "rank": 34
-            },
-            {
-              "title": "Serbia Charges Seven People with Transporting Explosives and FPV Drones from Russia to the EU",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1NzWVV1UkxPYUxtYWZLbXViTlU4QUpfOXhPOVJfNndqRmlzckduM0FZVnlDZUIwVnMxcFA5bGYySHdQZnpaRGpnb3htenVaWG1ZSDdlVXB3dXQtMEZrSGQ0ZDJCaElocC1qTFVpcE91S09mX28zXy00M1V2NFEzbHE5YjNDWUdaQnEwM0syVW15UHRiZHFZZ3RXZTBqN1VCY1htQmc1dFhwb2lkSW42N1FTdDZBU25LQXJUempyVENiLUo0WjB3YU9SN0NGQ3NiMFlJV3lCVFdrbnBack9QZ0NjTEJ2MVVybm9aZFlvUm0zZw?oc=5",
-              "domain": "Мілітарний",
-              "country": "",
-              "date": "2026-12-08",
-              "ts": "2026-12-08T10:00:52.000Z",
-              "rank": 6
+              "rank": 8
             }
           ],
           "screen": {},
           "screened": false,
-          "fetchedAt": "2026-12-08T21:37:20.540Z"
+          "fetchedAt": "2026-12-09T06:05:31.302Z"
         }
       }
     },
@@ -2646,23 +2304,53 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
+          "value": 4
+        },
+        {
+          "date": "2026-11-18",
           "value": 5
         },
         {
-          "date": "2026-11-17",
-          "value": 5
+          "date": "2026-11-25",
+          "value": 35
         },
         {
-          "date": "2026-11-24",
-          "value": 32
-        },
-        {
-          "date": "2026-12-01",
-          "value": 58
+          "date": "2026-12-02",
+          "value": 56
         }
       ],
       "articles": [
+        {
+          "title": "UK, Russia clash in Seoul over North Korea military ties",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEblByWW5ObWRvcWxYdW5neVZ3REJER1pPNVJlTDN1VFQtRWVKRmtWSVhURnhkSnJxX2JKbC1tUEdvNjNvYlpNSnpVLW5WR1BXTWduN1dtSQ?oc=5",
+          "domain": "The Korea Herald",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T05:28:18.000Z",
+          "rank": 3,
+          "rel": 10.9
+        },
+        {
+          "title": "Logan Rolleigh on how the Ukraine war is reshaping North Korea’s military",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNfVTA3SVNFZUNuLUNNaDk2ZkVzc3NnOEg3NjJ0N2lRY0tEWHUxSDFhTVpPVFVtYXEyYVdDY0dCQzRTY3ZCdWdIM2VYYzFEQ0E5M1pyazB3dDhvNDRjYjB6eTJXQXhxVHFHNkg1QW93S3VBLUQwYWVvcFh2ZzVsb0FmTXpwa3h1YjlSaV9EOTdHVGhFNnIzcXh5RjVwMkE2LUdoZTZXcw?oc=5",
+          "domain": "NK News",
+          "country": "",
+          "date": "2026-12-09",
+          "ts": "2026-12-09T01:19:41.000Z",
+          "rank": 5,
+          "rel": 10.7
+        },
+        {
+          "title": "North Korea's First Nuclear-Powered Submarine Resembles Soviet Delta-Class Design, But Carries Just 10 Missiles",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUDRxM1VPU01jUWNjT1h3MXNub2d6ZUtZdTZLS2FLRFhiN015SVVNMGx1Rlp6bVZwRjBVVHY1bWMzemt2MzBVcDNWeXNCRnVnUFVGaWVmaUlsT2pOcFVXTEpEYkwwcV9CRjNKRXprSW9wZ0xWSjRVZU1sT0pLLW9OV0NHMVFjdGktYWl4b3lYdjUyNEFSRnpzZlJTMHkzRlY2MTRJcUlpUGxKS29MOUlKXzZQWFVPTlZaV2drSjJQejFVNl9WLXdiMFdoeko1NzdHeVFQbm1HZ1hNdDRXN1lTcXNDU0lBQQ?oc=5",
+          "domain": "Defense Express",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T12:02:13.000Z",
+          "rank": 83,
+          "rel": 10.1
+        },
         {
           "title": "Russia Plans to Add 50,000 North Korean Troops to Its War Effort, Zelenskyy Says",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlROLXN4c1BLdnAtb3FIYi1xNEp4YnNxSkJKSmtvRnE2MTlsZVFweDl0WjQ5R1psTWNHeDRXR2g3X1JjcldNU1hNV0RrR1VGUWplbWFPSFRtMHc1aUNPRGE4UEs3NEFvMWFKeXdXeWxvVXVhSXVQWmVzbW81azI3TjNvUFVRNjFwc05FRmE1c28tdDRPNXFPN2FZTk9EOVJROFZyLTFoRWRpN0o4bUVNR2VuOTJfY3loVmYtQWY2ZlQ5clE?oc=5",
@@ -2670,37 +2358,37 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T11:29:29.000Z",
-          "rank": 5,
-          "rel": 10.6
+          "rank": 17,
+          "rel": 9.9
         },
         {
           "title": "Zelenskyy claims Russia plans to deploy 50,000 additional North Korean troops",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVU1zRWVmalEzc1MtSTBTN3FMbGp6MGVmb1pMM2Y3SUZCa3E3N0xwQ3IzbkFFdXR4MEhMYVBOVWVpWU1wRmhJYl9XWVB1WVY1bjV6cEJFQnNzUW55bmtvVGRad0VKbS1vVnQtSjNFcklzTDVpNzZ1clpEQTlSYjJZWVVFRFdQS2F2cUFoSHVvUUt1SURHdV9hNmJ6Y2k5QUtzVUVPeFFRQ3dlX0JLNnE4cFdNdlVzVUZuOXZz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFkySjdqMU8zLWdxaXl4ZkdnbUhVNDBBQWpta3FFcHlNWDhCMUtGLWFVci1uUEtEalZ0OG5wXzNMSkJGcDlLa0cwYUZHYXRYc0JBRkptWHFhd2JHN2M3Z0NIRmp6dXoydGxFTVRqY1hkcnlHckhVRzZrOVVra3NrNUFKYS1ZWDYxeDJqbWV1eWRwNmtwdV9MTVFUVVVxanZudklPTUVpTjRTT2FVSlFLSU4waEN2QjZZWHhlbGdUR2E?oc=5",
           "domain": "Anadolu Ajansı",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T12:51:53.000Z",
-          "rank": 8,
-          "rel": 10.5
+          "ts": "2026-12-08T10:31:56.000Z",
+          "rank": 25,
+          "rel": 9.6
         },
         {
-          "title": "Zelensky Says Russia Plans to Bring in 50,000 More North Korean Troops, Warns War Is Widening",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RWk1aeExSc3FVZl8tNEJJUnlXeWFKM2NZSGZubC13T2FHZVYwbzV4VS1PTmdybDBsMlJKa0NaTVZkT0ZWNmkwSE1Qdw?oc=5",
-          "domain": "Kyiv Post",
+          "title": "Zelenskyy claims Russia plans to deploy 50,000 more North Korean troops",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEEzR0FXX281NVNOakdlSzhrVmlobWZ5MW5VSnBmX2ZfajBpZHJsZV91M3QxTzlTX2xaZ2kxLTNucWxZRE9zQUJHVnRCVU1RdmlFcnJfeWthY0JMbnhtaE55VU5vdEsyWUkxdzBUX0tpVENrU05OS3FTdC1hUEljM280WlpDSGJvcEZ3czJnYXdZbVFBaWJyc1lLMVpGZDJMUkljQlBnNEpsV1VyZlpkejA5SQ?oc=5",
+          "domain": "Türkiye Today",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T10:58:18.000Z",
-          "rank": 35,
-          "rel": 9.4
+          "ts": "2026-12-08T17:48:42.000Z",
+          "rank": 30,
+          "rel": 9.5
         },
         {
-          "title": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFRRT1dBb3FvQ0FQd0ZBWjFOcnJkbkx2cUV3bmdDbHhBY29mM1JLZk1DVk1raW83SXZUTHNQRlZhR1haVHRmdDFFeU94elUtTno1Y2poN2VDc0dqWURCYkZaY3BKOEJHNVlNYUhPXzlpejRLODhka2xpVEJaVWgwUmc2RmbSAYoBQVVfeXFMT2dYc1hZUW5kd1g3T3hnMmxoZF9YTXBNY3o4LXBaWmxENXlKSHhLLXRzeXpOQlhGWmM3bURqeHJpVDE3YXpCcEdVaTFfcUFkdmZhakxqRGEycDFrQzVXM1ZmOHB0ckdQTmh1VXFYV3pOTmNtRWd6aUFpSVBqd3B5UWR2VGFOcUFjMlpB?oc=5",
-          "domain": "Fox News",
+          "title": "Zelenskyy Says Russia Plans to Deploy Another 50,000 North Korean Troops",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUdEZEhLZXdQNEVLdEhzT1VBYTNDaUpkV243ek1USXNPb09IbnJFQU8tbzhNNlRPUWJyMU1DWnN3SVdBSm1sQi11OGlyM0hleXJBLTAtQXRJOUdFVFE4aWJYdUNSdXRuRXBjY3VaaEVLZ1lrSnFlUTlYOE5tdkNhWVRFY1BQczE0RElhTG9Dd2tvaENYbHhMVQ?oc=5",
+          "domain": "The SOFX Report",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T11:00:14.000Z",
-          "rank": 44,
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:59:15.000Z",
+          "rank": 61,
           "rel": 9
         },
         {
@@ -2710,18 +2398,28 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T15:54:48.000Z",
-          "rank": 49,
-          "rel": 8.9
+          "rank": 69,
+          "rel": 8.7
         },
         {
-          "title": "Russia plans to recruit another 50,000 soldiers from North Korea for the war, according to Zelenskyy",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2R4bmZmN3B5TXUxbTh3Z0VJalBhZVZBSHB1LU0tYkt1Zkg2bWpJcmc0b01zWEZaRTlpcDBrNlB1SENOMkhvVWFnS2NyZEVNcndOREZNNDF6cFUwR20xSVpqY040YTdnY1labUlwUENIVS1rbko0VlhiSXpNd3NFN01ib0pFX0ZEZTA2VVc4ZWFNSFMxMFhIVzMwdl8zMVV3U3hOZllFdFpRQ19t?oc=5",
-          "domain": "UA.NEWS",
+          "title": "Zelensky Says Russia Plans to Bring in 50,000 More North Korean Troops, Warns War Is Widening",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RWk1aeExSc3FVZl8tNEJJUnlXeWFKM2NZSGZubC13T2FHZVYwbzV4VS1PTmdybDBsMlJKa0NaTVZkT0ZWNmkwSE1Qdw?oc=5",
+          "domain": "Kyiv Post",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T09:52:56.000Z",
-          "rank": 61,
-          "rel": 8.8
+          "ts": "2026-12-08T10:58:18.000Z",
+          "rank": 65,
+          "rel": 8.6
+        },
+        {
+          "title": "Ukraine's Zelenskyy claims Russia plans to deploy 50,000 more North Korean troops",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejlFQ0M3b0s0U1pIakdkMUx1NUpWMUN3dlVrc0VsUl9pclMzNHlYc2RQU0tBZkJJenhYOGxUbTdxWm50Qmwyc2h3ZF9oNWg1eGR2NXVrUFlpQzN3MEJwUi1jcXdhRUN0aVhacUstMHhHNTRWZ2NHcnRuUXVacTNQLXNpVm5QT2VNSmhFZlJGRmo2YmQ0QTl2LVBidzZmd09MUENjMw?oc=5",
+          "domain": "Latest news from Azerbaijan",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T10:23:22.000Z",
+          "rank": 88,
+          "rel": 8.6
         },
         {
           "title": "Russia plans to deploy 50,000 more North Korean troops — Zelenskyy",
@@ -2730,66 +2428,26 @@
           "country": "",
           "date": "2026-12-08",
           "ts": "2026-12-08T09:34:00.000Z",
-          "rank": 54,
-          "rel": 8.7
+          "rank": 89,
+          "rel": 8.6
         },
         {
-          "title": "Zelenskyy says Russia plans to deploy another 50,000 North Korean troops - RBC-Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2N1bXBLOWVyNU91ZTVJbFhScmVoN3JaeUJ0T0xFMVRsdm5sNzdTcFQxY01LaWdHZ3pfcVZ3Yk1ud2hzMWU5QlNQWXRoR0IzR01oZlZzNjhWT0FjbFNaRnlMSDJZbVlWeG13UC0xMklUQTh6RmtuTjVoUFVtWk1ZT1BMUmFsNVRHUkN5ZWwxZDgtaXIxSU1vQg?oc=5",
-          "domain": "RBC-Ukraine",
+          "title": "North Korea’s nuclear sub dream has a Russia problem",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2xhekNudUtDTk0xTndOSVhNTWZOeUI5MGNTNEpzZV9ZdjZjQnFteWdudWV6NHk4MHpQdWRMZ1VNLXVnOWM3emhPc3ZpQlluODY4YnpxdGVEbU5vaHc3allBV05UbGMxS0xBckFNTnpDNkhEb1pEOXNub2gzZ1o5d2Vwcnh4bkRoN2c?oc=5",
+          "domain": "Asia Times",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T09:20:03.000Z",
-          "rank": 97,
-          "rel": 8.7
-        },
-        {
-          "title": "\"Russia Plans to Receive 50,000 North Korean Troops,\" Zelenskyy Mentions Again",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CM3RyZFdrZWRpaXlBLUFwZXI5WXFsZ1E3eTN1T0hxUkVUdEk1aFd3bjhJek5WSHA5cmU0Nm5rQ1ZOaERPT00zVUlyY0RJM21lZWUzRUgxTjBHc0JOa3hGTTdNbVJfWUVMaFJOUlR3?oc=5",
-          "domain": "news.sbs.co.kr",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T19:59:36.000Z",
-          "rank": 78,
-          "rel": 7.5
-        },
-        {
-          "title": "College facilitating entry of North Korean workers into Russia expands nationwide network, posts eightfold increase in profits",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85V2ZCbllVSW9wbTdYaGQ2NEdIZkt0aEl5S2xPOG4xNlFiRW9YcXcyUUU4Sm14NENiSTU4czJMZFVrdl95R3ZSUFlKRQ?oc=5",
-          "domain": "https://theins.press/en",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T08:26:22.000Z",
-          "rank": 10,
-          "rel": 7.3
-        },
-        {
-          "title": "Russia Plans to Bring in Another 50,000 Troops from North Korea",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdG5MTDNzMWpjbkpaOVhCdGJ1UHZwU2MydEFTeG9lbFNlQURPdkE2dFp5dzUxRm1zVTNBNDVFX2l2VWhGZldrSzRnVUozSkVySGJiVXVCak1vRXRCTmh1a0w2aTllN18xOHg2ZTFtRE5keHd4dXNiNWtGc2dqWlJSYkpn?oc=5",
-          "domain": "Мілітарний",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T12:53:22.000Z",
-          "rank": 58,
-          "rel": 7.3
-        },
-        {
-          "title": "Zelenskyy Says Russia Plans To Bring In 50,000 More North Korean Troops, But Not To Fight Ukraine, And Accuses NATO Allies Of Ignoring Russian Provocations",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbnMwb2w2WjFVd1NFXzhnTld2TFBSQk1QeXFzLU9aRkVtRzdHb1laOVZsT1BIdnVKZktqVDlvd3E0akVQd0ZvWXE3REg0STE1TUQtVjdOdXk4bEdSWkxjX2NEaVRCOHJFU0x5VlBqMGVncEgzS1pkMk9sSEU1VHI4MHlILXZCSkp4YjgwcER2UkdZbG1RSVQxZmRsTFUzVF9yYUZYMlJ0LUdUa0RhQURFTEZ4U2F0NEJvOTd6ZC1UVG1JanktUEswRTU1MmZSRkIzcW1lcXFSWU8yV0EtM2ZJX2pXUWF2blk2cVFmaGJlN0R0M0U5N01mdDQzUi0yVkdncmJv?oc=5",
-          "domain": "uatv.ua",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T09:02:00.000Z",
-          "rank": 84,
-          "rel": 7.2
+          "date": "2026-12-09",
+          "ts": "2026-12-09T03:17:19.000Z",
+          "rank": 2,
+          "rel": 7.9
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:38:56.795Z",
-      "count7d": 58,
-      "prev7d": 32,
+      "fetchedAt": "2026-12-09T06:07:08.551Z",
+      "count7d": 56,
+      "prev7d": 35,
       "capped": true,
       "surge": false
     },
@@ -2798,43 +2456,23 @@
       "granularity": "week",
       "timeline": [
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 5
         },
         {
-          "date": "2026-11-17",
-          "value": 10
+          "date": "2026-11-18",
+          "value": 11
         },
         {
-          "date": "2026-11-24",
-          "value": 7
+          "date": "2026-11-25",
+          "value": 6
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 78
         }
       ],
       "articles": [
-        {
-          "title": "News: #Egypt warns against escalation on #Sudan’s #Blue_Nile front, military buildup along eastern borders adjoining #Ethiopia The Egyptian Ministry of Foreign Affairs warned against any military escalation or attempts to undermine Sudan’s “sovereignty, territorial unity, and integrity.” It said developments in Sudan directly affect Egypt’s “national security”, adding that escalation along Sudan’s eastern borders could pose serious threats to regional and international peace and security. Recent fighting in #Blue_Nile has involved clashes between the army and RSF forces, as well as elements aligned with the Sudan People’s Liberation Movement-North (SPLM-N). Tensions have also mounted along Sudan’s eastern border with Ethiopia, particularly around #Gedaref State and areas adjoining Ethiopia’s #Amhara region. Click the link in the comments section below",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWXlreC10LVZYU2EzaTNmQ0pMSVVQcFFhS191dl9HTmRqRDNqZDRkeTdLVk1scVNTTTVtcUtmYlNfbFo1LTRua3BrWW5tdmNmVGlzMm1GUTdWcWV3Z05XbGNVbFFLWWZYZjRwLXFXbGdaajZUSGV0NHRRa0ZmR0VFOHM0ZDdBU3FWNkoxamlRQmpNNVZHaHgzeHNzN1ZraVZzcVBqVUNhZzVBT3BEOE9pUHdHcHhlcHA1TDNjN3E0Qml3RmtKS2NUMVJRN3ZibHBxOEd1NFRMNFhfX3FzS3ZqeQ?oc=5",
-          "domain": "Facebook",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T07:13:47.000Z",
-          "rank": 34,
-          "rel": 12.3
-        },
-        {
-          "title": "Drone strikes kill, wound dozens of civilians in Sudan's West Kordofan, UN says",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDV3RXU1alBWT3pfa2FDM1VKNU9fdDZPbmhhM2FxSFdxbGVLdkpaUU9IWHZXcWFNQks1UjMxbDYxMjloWVUyZWVsQkxmRmYyQldZb3dpbU85b0o3NENMSWlVdkt0RWRMUzZDdTVIM1Fla1ZRTl9DZkthdFJPaGc2dUYtejBZSV9CZGV2eGgzX2wwcGNWcE9yZDl6LWFGTVVNNEtVazZPaFlPYll2OGViU3NMZFl4bnhr?oc=5",
-          "domain": "Anadolu Ajansı",
-          "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T11:09:07.000Z",
-          "rank": 2,
-          "rel": 12.2
-        },
         {
           "title": "#Video_News:- Egypt warns against escalation on Sudan’s Blue Nile front, military buildup along eastern borders adjoining Ethiopia watch",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUI4TVFmSFFyNU83QXRDTE5jaEluWlQzcTBGYnN3MW1kQjlpMUFBNU04dXZmelJUVjlXWEJoVzFOUkMwLWhDTjhQbjhjanliLVVKeWpQc1F0U0RhSWl6VkxSVlFTMEFpdm1DMzh6UXJPa0FwRmtaU1pTYlFqb002Y3pjODhxM1Q4X0tsRnZWZ3JQUXpPTFhIbmZMWEFMU0xOVGQtOU5pbjFVYnR2Z1N2T0FtMXhpYzg4b1p1SGpiUm82aWU3dF9zQkkwdktoNnJYWXV6bFBxTVZVQmJnMDdMaw?oc=5",
@@ -2843,17 +2481,37 @@
           "date": "2026-12-08",
           "ts": "2026-12-08T08:27:18.000Z",
           "rank": 58,
-          "rel": 11.7
+          "rel": 11.5
         },
         {
-          "title": "#Daily_Brief: #Sudan’s #Burhan rules out reconciliation with RSF, demands disarmament or military defeat Addis Abeba — Sudan’s military leader Abdel Fattah al-Burhan has ruled out reconciliation with the paramilitary Rapid Support Forces (#RSF), saying the war can end only if the group surrenders and disarms or is defeated militarily. https://addisstandard.com/brief/n-61820/",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVdobVVGU19JOTk4QmhQV3h3aG9aOGtDbG5GaVdrLXNrdkJaeFRwUjhhRWliNl9fdF92d1RoRlBodVJoX0R3QUJILURVT282bWRrQnRNT1k5WnEwZ3h4TXVBcWt0NHlaNURhcTdmVzMzT2lWRVd2cXVRODZCaTlfMUhxWm9RdzVPTmZIMzZKUnB4UHBLNUVHLWR6VDJDOUNLU1VkcDFIYlRMdXB5ZzFEVjdrdGhwWmlOT1J5QUJFZ3FlS0lVVVBpWDNIT2dvN1VUZEV2bFhHZlBGZU5kdWc?oc=5",
+          "title": "News: #Egypt warns against escalation on #Sudan’s #Blue_Nile front, military buildup along eastern borders adjoining #Ethiopia The Egyptian Ministry of Foreign Affairs warned against any military escalation or attempts to undermine Sudan’s “sovereignty, territorial unity, and integrity.” It said developments in Sudan directly affect Egypt’s “national security”, adding that escalation along Sudan’s eastern borders could pose serious threats to regional and international peace and security. Recent fighting in #Blue_Nile has involved clashes between the army and RSF forces, as well as elements aligned with the Sudan People’s Liberation Movement-North (SPLM-N). Tensions have also mounted along Sudan’s eastern border with Ethiopia, particularly around #Gedaref State and areas adjoining Ethiopia’s #Amhara region. Click the link in the comments section below",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWXlreC10LVZYU2EzaTNmQ0pMSVVQcFFhS191dl9HTmRqRDNqZDRkeTdLVk1scVNTTTVtcUtmYlNfbFo1LTRua3BrWW5tdmNmVGlzMm1GUTdWcWV3Z05XbGNVbFFLWWZYZjRwLXFXbGdaajZUSGV0NHRRa0ZmR0VFOHM0ZDdBU3FWNkoxamlRQmpNNVZHaHgzeHNzN1ZraVZzcVBqVUNhZzVBT3BEOE9pUHdHcHhlcHA1TDNjN3E0Qml3RmtKS2NUMVJRN3ZibHBxOEd1NFRMNFhfX3FzS3ZqeQ?oc=5",
           "domain": "Facebook",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T06:51:44.000Z",
-          "rank": 13,
-          "rel": 10.2
+          "ts": "2026-12-08T07:13:47.000Z",
+          "rank": 60,
+          "rel": 11.5
+        },
+        {
+          "title": "Drone strikes kill, wound dozens of civilians in Sudan's West Kordofan, UN says",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDV3RXU1alBWT3pfa2FDM1VKNU9fdDZPbmhhM2FxSFdxbGVLdkpaUU9IWHZXcWFNQks1UjMxbDYxMjloWVUyZWVsQkxmRmYyQldZb3dpbU85b0o3NENMSWlVdkt0RWRMUzZDdTVIM1Fla1ZRTl9DZkthdFJPaGc2dUYtejBZSV9CZGV2eGgzX2wwcGNWcE9yZDl6LWFGTVVNNEtVazZPaFlPYll2OGViU3NMZFl4bnhr?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T11:09:07.000Z",
+          "rank": 18,
+          "rel": 11.4
+        },
+        {
+          "title": "Sudanese army retakes area in North Kordofan from RSF: Military sources",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZEg3Wm9FSW1HTGJuTWF0Tlp4V0pMWDJnOHhwOGFMcEN6YjdwVnlrb0VLR3lxb1lJci1xenQ1dmp3anQtbTVHTFRzam1fUzlrMXRCMnNsNTRuNjJqV1BVMVFEcE54WFZ5R1Vwc3psdkhKTThNbU1nT1FnVEVOY3NOYTV3WEc2QXhYZnJFbktybm1LQ0hvQkRWWW9yOEpXNGhrTnpqUkozeFRsQnh6Rmtj?oc=5",
+          "domain": "Anadolu Ajansı",
+          "country": "",
+          "date": "2026-12-08",
+          "ts": "2026-12-08T23:46:08.000Z",
+          "rank": 0,
+          "rel": 10.9
         },
         {
           "title": "News: #Sudan’s #Gedaref governor warns of possible attack on border town #Gallabat; #Amhara Fano flags RSF camps in #Ethiopia More recently, #Addis_Standard reported on growing insecurity around Metema and the displacement of residents from nearby Addis Alem amid fears of armed confrontation and reports of possible RSF movements. Gedaref, which has remained under army control, is particularly significant because of its agricultural importance and its proximity to the disputed al-Fashaga borderlands, where longstanding territorial tensions have periodically triggered armed confrontations between the two countries. Click the link in the comments section below",
@@ -2862,8 +2520,8 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T10:26:39.000Z",
-          "rank": 80,
-          "rel": 9.8
+          "rank": 86,
+          "rel": 9.6
         },
         {
           "title": "#Video_News:- UAE trained Colombian fighters and RSF troops in drone operations and air defense for Sudan war, HRW says watch",
@@ -2872,18 +2530,18 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T09:30:31.000Z",
-          "rank": 56,
-          "rel": 9.7
+          "rank": 59,
+          "rel": 9.6
         },
         {
-          "title": "UN reports deaths and injuries from drone strikes in Sudan — Anadolu Agency",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFRkTmpXNnBMMHlqelVWQkVJUExZQ05NSkV3Y0xBSGtMdGY4MXdXeG1FN0M3Xy1TU0dwc01hTTR5LVVKMEFvZUpocXlvSUpzenNnQ0hvU0lvcGdBczZmUUhSNVowdDQtdlJmM2I2R1RxWWJETUNmNVlKMWNIeTNoWm5Rd3RZS0ZCejl3d0JUTnMxY3FwMm1DOThZVEE0LUtUTXVCZnJEakVrbnRDX2RpZ1M0NDZ1OTQ?oc=5",
-          "domain": "UA.NEWS",
+          "title": "Sudanese army says RSF losing ground in Blue Nile state",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVpVY0Z1S0hrZlRQOVdVaEZiSmJXX2I2S0VCRHlVTHFSZ2JjbzE1YmZRU2IwcHJZcnhabjE4S1J4ajlmT0Q5cEJDZVhnQlRmMnA4b01aa3NVLTdRWWhmQlk4NDRJNnlZeUprZ3F5cFYwQm94cXNBcFZweElPdUNwYk9uRXBmTk1odUc3djc3NHNYQlBWRGNtbHBJUQ?oc=5",
+          "domain": "Anadolu Ajansı",
           "country": "",
-          "date": "2026-12-08",
-          "ts": "2026-12-08T11:35:27.000Z",
-          "rank": 31,
-          "rel": 9.5
+          "date": "2026-12-09",
+          "ts": "2026-12-09T02:50:32.000Z",
+          "rank": 11,
+          "rel": 9
         },
         {
           "title": "Sudan's military moves troops into Blue Nile region to counter RSF offensive",
@@ -2892,56 +2550,56 @@
           "country": "",
           "date": "2026-12-07",
           "ts": "2026-12-07T14:02:35.000Z",
-          "rank": 26,
-          "rel": 9.3
+          "rank": 32,
+          "rel": 8.9
         },
         {
-          "title": "New Massacre: Sudanese Army Drones Kill 35 Civilians",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80SkxIaWJ3V01hVnhHZFVDaFNZUTdOa1hYSC1tMkpZQTNRTEpVNUR4V0M1cEJFZ3Q1UTFHMVNqbmphVDNWMUYwX19HaERMSW1mbkxxZA?oc=5",
-          "domain": "Yemen Online",
+          "title": "#Daily_Brief: #Sudan’s #Burhan rules out reconciliation with RSF, demands disarmament or military defeat Addis Abeba — Sudan’s military leader Abdel Fattah al-Burhan has ruled out reconciliation with the paramilitary Rapid Support Forces (#RSF), saying the war can end only if the group surrenders and disarms or is defeated militarily. https://addisstandard.com/brief/n-61820/",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVdobVVGU19JOTk4QmhQV3h3aG9aOGtDbG5GaVdrLXNrdkJaeFRwUjhhRWliNl9fdF92d1RoRlBodVJoX0R3QUJILURVT282bWRrQnRNT1k5WnEwZ3h4TXVBcWt0NHlaNURhcTdmVzMzT2lWRVd2cXVRODZCaTlfMUhxWm9RdzVPTmZIMzZKUnB4UHBLNUVHLWR6VDJDOUNLU1VkcDFIYlRMdXB5ZzFEVjdrdGhwWmlOT1J5QUJFZ3FlS0lVVVBpWDNIT2dvN1VUZEV2bFhHZlBGZU5kdWc?oc=5",
+          "domain": "Facebook",
           "country": "",
-          "date": "2026-12-06",
-          "ts": "2026-12-06T10:24:29.000Z",
-          "rank": 75,
-          "rel": 9.3
+          "date": "2026-12-08",
+          "ts": "2026-12-08T06:51:44.000Z",
+          "rank": 41,
+          "rel": 8.9
         },
         {
-          "title": "Satellite Images Reveal Evidence of Sudanese Army Strike on Cargo Plane at Nyala Airport",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXp1cGQ3N21kQ3lQVWJZM0V4YkhQRnhCUmtvUnVNeGNpVV9hLXVCYTREemgzVGNEZTZZX0lHVGlQXzEzNjlhbXhYU3BwRURNU3NodzNBdFd5M2NMZkw3c2M3ZGVrVkVlLUJQaTRSYXByZ0dmREtHQVpOUmpZT1VuVmtabndjLUdyVmF4WGZZeTRIY3kzYUVSWWtSUFR3blh4SVZjV0FnOVA0MkYxZGtOUEtoY3E1NlctVUxnZVkyMjBLZnBF?oc=5",
-          "domain": "موقع مسبار",
+          "title": "Sudanese Army Regains Control of Abu Zaimah Area in North Kordofan",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90VEVxVFJPWWZSWG95RFp2OHlkVlFTSDRSdWZEZGJmWXBNcF9NWkVSUVpwZG5Wd21xZTV3dHVTMEpGdVpyRFBKQktDWFVUaTkt?oc=5",
+          "domain": "شبكة يافا الإخبارية",
           "country": "",
-          "date": "2026-12-07",
-          "ts": "2026-12-07T16:27:41.000Z",
-          "rank": 45,
-          "rel": 8.6
+          "date": "2026-12-08",
+          "ts": "2026-12-08T19:17:13.000Z",
+          "rank": 14,
+          "rel": 8.7
         },
         {
           "title": "Drone strike kills 23 in Sudan's West Kordofan: rights group",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlltNmZrQkFXaklhcVFQMl9WelBUd2xDdm5UeGh2UEhaZVBzTFZDWDdMb2xQbnplb0dMWFhqX3RESnR0YjRsQ0lSbVNmUnVvdzhTQ2FsclFKNGVxUHBrdGhNUjVPcVVMM0JUWm91NmdPUjRHTld1Unk0Q3JTRnVralVHMW03UEEzNGlKdnNJc3BRQdIBkgFBVV95cUxORlltNmZrQkFXaklhcVFQMl9WelBUd2xDdm5UeGh2UEhaZVBzTFZDWDdMb2xQbnplb0dMWFhqX3RESnR0YjRsQ0lSbVNmUnVvdzhTQ2FsclFKNGVxUHBrdGhNUjVPcVVMM0JUWm91NmdPUjRHTld1Unk0Q3JTRnVralVHMW03UEEzNGlKdnNJc3BRQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGhTaGxwSUMzNzkyX1ZPTGtEa0RJUWZQRnVwNG5tZTk0NzRLM0stRnBJRjN5U283eHZyVWNPbUtIcUd2d1BYcUo0QjFralB3dG1YMmJPOGNoVExnYmx1RHZGbXdjRmxjOERvRUVvSWxYMHNSblNMY1dHejNhcjFWWU4wNF9OT1ozQnpVMtIBkgFBVV95cUxORlltNmZrQkFXaklhcVFQMl9WelBUd2xDdm5UeGh2UEhaZVBzTFZDWDdMb2xQbnplb0dMWFhqX3RESnR0YjRsQ0lSbVNmUnVvdzhTQ2FsclFKNGVxUHBrdGhNUjVPcVVMM0JUWm91NmdPUjRHTld1Unk0Q3JTRnVralVHMW03UEEzNGlKdnNJc3BRQQ?oc=5",
           "domain": "The New Arab",
           "country": "",
           "date": "2026-12-06",
-          "ts": "2026-12-06T21:39:07.000Z",
-          "rank": 38,
-          "rel": 8.5
+          "ts": "2026-12-06T21:39:24.000Z",
+          "rank": 29,
+          "rel": 8.7
         },
         {
-          "title": "Egypt issues warning after reports of Ethiopian military build-up on Sudan border",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnVWZnk1anUyQ3g0OTU4elVmeWJNbFZKQlEwUzlkbmJCQUM0Tl9CUHlkSnlNbUFheVhvbVB3c3h5a05QU2JJTElSTl9jTWNKcUk5RGRoOTdldGNRRDFNem1sMU9xeHVNLWx4Z29WczZLVDB3dDF2cnpJZzdYNTd5Q0xtZUI4ZjE2b2JxZ1VTNTFvVk4wTGpGQkltQUpCcmktSDV6cEVud2hUNkhnUVNrbEd2b25hM1ZYeGlSTjFHN2paTk0xT002a2llVHlyWl85?oc=5",
-          "domain": "The National",
+          "title": "UN reports deaths and injuries from drone strikes in Sudan — Anadolu Agency",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFRkTmpXNnBMMHlqelVWQkVJUExZQ05NSkV3Y0xBSGtMdGY4MXdXeG1FN0M3Xy1TU0dwc01hTTR5LVVKMEFvZUpocXlvSUpzenNnQ0hvU0lvcGdBczZmUUhSNVowdDQtdlJmM2I2R1RxWWJETUNmNVlKMWNIeTNoWm5Rd3RZS0ZCejl3d0JUTnMxY3FwMm1DOThZVEE0LUtUTXVCZnJEakVrbnRDX2RpZ1M0NDZ1OTQ?oc=5",
+          "domain": "UA.NEWS",
           "country": "",
           "date": "2026-12-08",
-          "ts": "2026-12-08T13:47:53.000Z",
-          "rank": 22,
-          "rel": 8.5
+          "ts": "2026-12-08T11:27:27.000Z",
+          "rank": 52,
+          "rel": 8.6
         }
       ],
       "screen": {},
       "screened": false,
       "source": "rss-articles+unscreened+rss-counts",
-      "fetchedAt": "2026-12-08T21:40:30.239Z",
+      "fetchedAt": "2026-12-09T06:08:42.589Z",
       "count7d": 78,
-      "prev7d": 7,
+      "prev7d": 6,
       "capped": true,
       "surge": false
     }
